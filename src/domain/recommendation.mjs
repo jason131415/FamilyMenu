@@ -32,6 +32,15 @@ export function recommendMenu(catalog,options={}) {
  const structure=menuStructure(options.people)
  const slots=Object.entries(structure).flatMap(([role,n])=>Array(n).fill(role))
  const issues=[]
+ const shown=new Set((options.shownIds||[]).filter(id=>catalog.some(r=>r.id===id)))
+ const rotation=new Map()
+ for(const [role,needed] of Object.entries(structure)){
+  if(!needed)continue
+  const pool=eligible.filter(r=>mealRole(r)===role)
+  const fresh=pool.filter(r=>!shown.has(r.id))
+  const rollover=fresh.length<needed
+  rotation.set(role,{allowed:new Set((rollover?pool:fresh).map(r=>r.id)),requiredFresh:rollover?fresh.map(r=>r.id):[],rollover})
+ }
  const scored=eligible.map(r=>{
    let score=(hash(`${options.seed||'familymenu'}:${options.meal||'dinner'}:${options.round||0}:${r.id}`)%10000)/500
    if(easyToEat.has(r.id)) score+=options.seniors||options.children?16:8
@@ -45,11 +54,14 @@ export function recommendMenu(catalog,options={}) {
  const manualFamilies=new Set(catalog.filter(r=>manualIds.includes(r.id)).flatMap(majorFamilies))
  let beam=[{ids:[],score:0,families:manualFamilies}]
  // 同时比较多套完整组合，避免贪心先选一道后迫使其余菜重复主料；有界搜索适合本地运行。
- for(const role of slots){
-  const pool=scored.filter(v=>mealRole(v.r)===role)
+ for(const [slotIndex,role] of slots.entries()){
+  const cycle=rotation.get(role)
+  const remaining=slots.slice(slotIndex+1).filter(r=>r===role).length
+  const pool=scored.filter(v=>mealRole(v.r)===role&&cycle.allowed.has(v.r.id))
   const next=[]
   for(const candidate of beam)for(const item of pool){
    if(candidate.ids.includes(item.r.id))continue
+   if(cycle.requiredFresh.filter(id=>!candidate.ids.includes(id)&&id!==item.r.id).length>remaining)continue
    const overlap=item.families.filter(k=>candidate.families.has(k)).length
    next.push({ids:[...candidate.ids,item.r.id],score:candidate.score+item.score-overlap*90,families:new Set([...candidate.families,...item.families])})
   }
@@ -59,6 +71,11 @@ export function recommendMenu(catalog,options={}) {
   beam=[...unique.values()].sort((a,b)=>b.score-a.score||a.ids.join('|').localeCompare(b.ids.join('|'))).slice(0,48)
  }
  const chosen=beam[0]?.ids||[]
- return {generatedIds:chosen,manualIds:manualIds.filter(id=>catalog.some(r=>r.id===id)),complete:issues.length===0,missingRoles:issues}
+ const shownIds=[...shown].filter(id=>{
+  const recipe=catalog.find(r=>r.id===id)
+  return recipe&&!rotation.get(mealRole(recipe))?.rollover
+ })
+ for(const id of chosen)if(!shownIds.includes(id))shownIds.push(id)
+ return {generatedIds:chosen,manualIds:manualIds.filter(id=>catalog.some(r=>r.id===id)),complete:issues.length===0,missingRoles:issues,shownIds}
 }
 export function defaultMeal(hour) { return hour<14 ? 'lunch' : 'dinner' }

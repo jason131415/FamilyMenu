@@ -2,7 +2,7 @@
 
 设计为暖白背景、番茄橙强调、紧凑图文菜谱和清楚的家庭人数控制。四个主入口保留，菜谱改独立详情；内部审核记录不进入读者界面。正文做法18px、主要操作区域至少44px；未宣称完整无障碍合规。
 
-`src/static/images/family-table-v2.jpg`是内建imagegen工具生成的菜品示意图，已在界面标注AI示意，不是实际试做照片。最终项目素材已落入src/static，不依赖用户电脑中的临时目录。传输版本以JPEG压缩，约222KB；没有改变画面内容。
+`docs/assets/family-table-v2.jpg`是内建imagegen工具生成的菜品示意图，已在界面标注AI示意，不是实际试做照片。备用素材已保留到docs/assets，不依赖用户电脑中的临时目录。传输版本以JPEG压缩，约222KB；没有改变画面内容。
 
 `src/static/ui`和`src/static/tab`中的盘子、空状态及线性导航图标为本项目程序绘制的原创界面图形，不是第三方菜谱照片。
 
@@ -12,4 +12,4 @@ Use case: photorealistic-natural. Asset type: hero photograph for a Chinese fami
 
 生产方式为内建imagegen，不是CLI或另行调用付费Provider。使用来源、素材说明与提示词保留于本文件，新增部分发行许可仍按项目LICENSE-STATUS处理。
 
-当前推荐优先首页已移除独立菜品展示区，只显示当餐一份方案与分类插图；family-table-v2.jpg保留为备用素材，不冒充当前推荐的实拍图。
+当前推荐优先首页已移除独立菜品展示区，只显示当餐一份方案与分类插图；family-table-v2.jpg保留在docs/assets作为备用素材，不随小程序打包，不冒充当前推荐的实拍图。

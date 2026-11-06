@@ -8,9 +8,9 @@ import type { Meal } from '../domain/recommendation.mjs'
 import { useHousehold } from './household'
 
 type ShoppingScope=Meal|'day'
-interface Plan {generatedIds:string[];manualIds:string[];confirmed:boolean;round:number;missingRoles:string[];people:number}
+interface Plan {generatedIds:string[];manualIds:string[];shownIds:string[];confirmed:boolean;round:number;missingRoles:string[];people:number}
 interface DayBook {schemaVersion:2;date:string;activeMeal:Meal;shoppingScope:ShoppingScope;lunch:Plan;dinner:Plan;checked:Record<ShoppingScope,string[]>}
-const blankPlan=():Plan=>({generatedIds:[],manualIds:[],confirmed:false,round:0,missingRoles:[],people:0})
+const blankPlan=():Plan=>({generatedIds:[],manualIds:[],shownIds:[],confirmed:false,round:0,missingRoles:[],people:0})
 const state=reactive<DayBook>({schemaVersion:2,date:'',activeMeal:'dinner',shoppingScope:'dinner',lunch:blankPlan(),dinner:blankPlan(),checked:{lunch:[],dinner:[],day:[]}})
 const saveError=ref(''),notice=ref('')
 const validIds=recipes.map(r=>r.id)
@@ -22,7 +22,7 @@ function selectedIds(plan:Plan){return normalizeMenuIds([...plan.generatedIds,..
 function sanitizePlan(value:unknown):Plan|null {
  if(!value||typeof value!=='object'||!Array.isArray((value as Plan).generatedIds)||!Array.isArray((value as Plan).manualIds)) return null
  const v=value as Plan,generatedIds=normalizeMenuIds(v.generatedIds,validIds)
- return {generatedIds,manualIds:normalizeMenuIds(v.manualIds,validIds).filter(id=>!generatedIds.includes(id)),confirmed:v.confirmed===true,round:Number.isInteger(v.round)&&v.round>=0?Math.min(v.round,1000000):0,missingRoles:Array.isArray(v.missingRoles)?v.missingRoles.filter(s=>typeof s==='string'):[],people:Number.isInteger(v.people)?v.people:0}
+ return {generatedIds,manualIds:normalizeMenuIds(v.manualIds,validIds).filter(id=>!generatedIds.includes(id)),shownIds:normalizeMenuIds([...(Array.isArray(v.shownIds)?v.shownIds:[]),...generatedIds],validIds),confirmed:v.confirmed===true,round:Number.isInteger(v.round)&&v.round>=0?Math.min(v.round,1000000):0,missingRoles:Array.isArray(v.missingRoles)?v.missingRoles.filter(s=>typeof s==='string'):[],people:Number.isInteger(v.people)?v.people:0}
 }
 function save(){
  try{uni.setStorageSync(`familymenu:plans:v2:${state.date}`,JSON.parse(JSON.stringify(state)));saveError.value=''}
@@ -36,10 +36,10 @@ function recentIds(){
  }
  return ids
 }
-function build(meal:Meal,round:number,currentIds:string[]=[],manualIds:string[]=[]):Plan {
+function build(meal:Meal,round:number,currentIds:string[]=[],manualIds:string[]=[],shownIds:string[]=[]):Plan {
  const other=meal==='lunch'?'dinner':'lunch'
  const {profile}=useHousehold(),people=householdTotal(profile)
- const result=recommendMenu(recipes,{seed:state.date,meal,round,people,seniors:profile.seniors,children:profile.children,currentIds,manualIds,otherMealIds:selectedIds(state[other]),recentIds:recentIds()})
+ const result=recommendMenu(recipes,{seed:state.date,meal,round,people,seniors:profile.seniors,children:profile.children,currentIds,manualIds,shownIds,otherMealIds:selectedIds(state[other]),recentIds:recentIds()})
  return {...result,confirmed:false,round,people}
 }
 function restore(){
@@ -90,7 +90,7 @@ export function useTodayMenu(){
  const isAdded=(id:string)=>selectedIds(plan.value).includes(id)
  function selectMeal(meal:Meal){restore();state.activeMeal=meal;state.shoppingScope=meal;notice.value='';save()}
  function selectShoppingScope(s:ShoppingScope){restore();state.shoppingScope=s;save()}
- function regenerate(){restore();const meal=state.activeMeal,previous=selectedIds(plan.value);state[meal]=build(meal,plan.value.round+1,previous,[...plan.value.manualIds]);clearChecks(meal);notice.value=plan.value.manualIds.length?'手动加的菜已保留，其余重新搭配。':'';save()}
+ function regenerate(){restore();const meal=state.activeMeal,previous=selectedIds(plan.value);state[meal]=build(meal,plan.value.round+1,previous,[...plan.value.manualIds],normalizeMenuIds([...plan.value.shownIds,...plan.value.generatedIds],validIds));clearChecks(meal);notice.value=plan.value.manualIds.length?'手动加的菜已保留，其余重新搭配。':'';save()}
  function addRecipe(id:string){restore();if(!validIds.includes(id)||isAdded(id))return;plan.value.manualIds.push(id);plan.value.confirmed=false;notice.value='';clearChecks(state.activeMeal);save()}
  function removeRecipe(id:string){restore();plan.value.generatedIds=plan.value.generatedIds.filter(v=>v!==id);plan.value.manualIds=plan.value.manualIds.filter(v=>v!==id);plan.value.confirmed=false;notice.value='';clearChecks(state.activeMeal);save()}
  function changeDish(id:string){
@@ -99,7 +99,8 @@ export function useTodayMenu(){
   const alternatives=build(state.activeMeal,plan.value.round+1,current,current.filter(v=>v!==id)).generatedIds
   const replacement=alternatives.find(v=>mealRole(recipes.find(r=>r.id===v)!)===mealRole(old)&&!isAdded(v))
   if(!replacement){notice.value='暂时没有合适的替换，可以从菜谱里挑一道。';return}
-  plan.value.generatedIds=plan.value.generatedIds.map(v=>v===id?replacement:v);plan.value.manualIds=plan.value.manualIds.map(v=>v===id?replacement:v);plan.value.round++;plan.value.confirmed=false;clearChecks(state.activeMeal);notice.value='';save()
+  plan.value.generatedIds=plan.value.generatedIds.map(v=>v===id?replacement:v);plan.value.manualIds=plan.value.manualIds.map(v=>v===id?replacement:v);plan.value.round++;plan.value.confirmed=false;clearChecks(state.activeMeal);notice.value=''
+  plan.value.shownIds=normalizeMenuIds([...plan.value.shownIds,replacement],validIds);save()
  }
  function confirm(){restore();if(selectedRecipes.value.length){plan.value.confirmed=true;state.shoppingScope=state.activeMeal;notice.value='';save()}}
  function toggleChecked(k:string){restore();const current=state.checked[state.shoppingScope];state.checked[state.shoppingScope]=current.includes(k)?current.filter(v=>v!==k):[...current,k];save()}

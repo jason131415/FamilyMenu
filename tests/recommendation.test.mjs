@@ -49,3 +49,42 @@ test('人数决定菜数：1人两菜、2至3人两菜一汤、4至5人三菜一
   for(const role of ['main','vegetable','soup'])assert.equal(result.generatedIds.filter(id=>mealRole(recipes.find(r=>r.id===id))===role).length,structure[role])
  }
 })
+test('连续换12套不会因另一餐占用一种汤而落入两汤来回循环',()=>{
+ const lunch=recommendMenu(recipes,{seed:'2026-11-06',meal:'lunch',people:2})
+ let current=[],shown=[]
+ const soups=[]
+ for(let round=0;round<12;round++){
+  const next=recommendMenu(recipes,{seed:'2026-11-06',meal:'dinner',people:2,round,currentIds:current,shownIds:shown,otherMealIds:lunch.generatedIds})
+  assert.equal(next.complete,true)
+  current=next.generatedIds
+  shown=JSON.parse(JSON.stringify(next.shownIds))
+  soups.push(current.find(id=>mealRole(recipes.find(r=>r.id===id))==='soup'))
+ }
+ for(let start=0;start<12;start+=3)assert.equal(new Set(soups.slice(start,start+3)).size,3)
+ for(let i=1;i<soups.length;i++)assert.notEqual(soups[i],soups[i-1])
+})
+test('轮换不会为了凑第三种而放宽45分钟范围、过敏原或人工保留项',()=>{
+ let current=[],shown=[]
+ for(let round=0;round<8;round++){
+  const next=recommendMenu(recipes,{seed:'constrained',round,manualIds:['fm-047'],excludedAllergens:['鸡蛋'],shownIds:shown,currentIds:current})
+  assert.ok(next.missingRoles.includes('soup'))
+  assert.deepEqual(next.manualIds,['fm-047'])
+  assert.ok(next.generatedIds.every(id=>{const r=recipes.find(r=>r.id===id);return r.minutes<=45&&!r.allergens.includes('鸡蛋')&&id!=='fm-047'}))
+  current=next.generatedIds;shown=next.shownIds
+ }
+})
+test('多人同类菜候选数不整除时，尾部未出现的候选仍必须被轮到',()=>{
+ const mains=recipes.filter(r=>mealRole(r)==='main'&&r.minutes<=45).slice(0,3)
+ const vegetables=recipes.filter(r=>mealRole(r)==='vegetable').slice(0,3)
+ const soups=recipes.filter(r=>mealRole(r)==='soup'&&r.minutes<=45)
+ const catalog=[...mains,...vegetables,...soups]
+ let current=[],shown=[]
+ const observed=new Set()
+ for(let round=0;round<2;round++){
+  const next=recommendMenu(catalog,{people:6,round,currentIds:current,shownIds:shown})
+  assert.equal(next.complete,true)
+  next.generatedIds.filter(id=>mains.some(r=>r.id===id)).forEach(id=>observed.add(id))
+  current=next.generatedIds;shown=next.shownIds
+ }
+ assert.equal(observed.size,3)
+})

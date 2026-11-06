@@ -11,10 +11,11 @@
     "prepare:batch": "node scripts/catalog.mjs --export",
     "check:docs": "node scripts/check-docs.mjs",
     "test": "node --test tests/*.test.mjs",
-    "verify": "npm run type-check && npm test && npm run check:recipes && npm run check:catalog && npm run check:docs && npm run build:mp-weixin && npm run build:h5",
+    "verify": "npm run type-check && npm test && npm run check:recipes && npm run check:catalog && npm run check:docs && npm run build:mp-weixin && npm run check:mp-package && npm run build:h5",
     "docs:batch": "node scripts/batch01.mjs --write",
     "check:catalog": "node scripts/catalog.mjs",
-    "check:archive": "node scripts/batch01.mjs"
+    "check:archive": "node scripts/batch01.mjs",
+    "check:mp-package": "node scripts/check-mp-package.mjs"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5030420261029002",

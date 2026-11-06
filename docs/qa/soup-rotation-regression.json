@@ -1,0 +1,20 @@
+{
+  "scope": "Node regression with actual 50-recipe catalog; not browser acceptance",
+  "date": "2026-11-06",
+  "rounds": 12,
+  "soups": [
+    "菠菜豆腐汤",
+    "番茄蛋汤",
+    "紫菜蛋花汤",
+    "菠菜豆腐汤",
+    "番茄蛋汤",
+    "紫菜蛋花汤",
+    "菠菜豆腐汤",
+    "番茄蛋汤",
+    "紫菜蛋花汤",
+    "菠菜豆腐汤",
+    "番茄蛋汤",
+    "紫菜蛋花汤"
+  ],
+  "distinct": 3
+}
