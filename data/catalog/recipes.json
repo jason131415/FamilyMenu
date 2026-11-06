@@ -8299,5 +8299,8981 @@
         "relation": "只参考番茄土豆洋葱组合及炒香后入汤技法；去牛肉高汤红肠等形成素汤"
       }
     ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-058",
+    "revision": 1,
+    "batch": 2,
+    "name": "小炒肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork_belly",
+        "name": "五花肉",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 4,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "douchi",
+        "name": "豆豉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "dark_soy",
+          "starch"
+        ],
+        "text": "把肉放入器皿内，加入淀粉、老抽、盐搅拌腌制半小时。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_belly",
+          "oil"
+        ],
+        "text": "油热后加入五花肉煸炒。炒至变色后盛出来。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "douchi",
+          "garlic"
+        ],
+        "text": "向锅中加蒜，煸出香味，加入豆豉，翻炒均匀。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "加入炒好的五花肉继续的翻炒均匀。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "chili_fresh"
+        ],
+        "text": "加入小米椒、朝天椒、葱段翻炒 40 秒。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/小炒肉.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%82%92%E8%82%89.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "小炒肉",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-059",
+    "revision": 1,
+    "batch": 2,
+    "name": "小米辣炒肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 60,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "doubanjiang",
+        "name": "豆瓣酱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chili_fresh"
+        ],
+        "text": "将小米辣洗净，斜刀切大一点。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "light_soy",
+          "oyster_sauce"
+        ],
+        "text": "肉的话，想切丝切丝，想切片切片，倒入调料（生抽、蚝油、盐）腌制 5 分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "热锅倒油，先把肉炒好盛起。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chili_fresh",
+          "pork",
+          "light_soy",
+          "doubanjiang",
+          "msg",
+          "sugar"
+        ],
+        "text": "姜蒜爆香，倒入豆瓣酱翻炒，到入切好的小米辣，再倒入瘦肉，翻炒一下，放点生抽、鸡精、盐、糖翻炒。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "调料可以根据自己的喜好放，也可以加老抽，老抽更香！"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/小米辣炒肉.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%B1%B3%E8%BE%A3%E7%82%92%E8%82%89.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "小米辣炒肉",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-060",
+    "revision": 1,
+    "batch": 2,
+    "name": "孜然牛肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "beef",
+        "name": "牛里脊",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 250,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "cumin",
+        "name": "孜然粉",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "根"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cumin",
+          "chili_fresh"
+        ],
+        "text": "首先将小米椒切碎，和孜然粒一起放入捣药罐捣碎成颗粒，这样更入味。如果时间紧张可跳过捣碎步骤。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pepper",
+          "scallion"
+        ],
+        "text": "青椒切头去籽（喜欢辣的可不去），切成丝。葱切段。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "beef"
+        ],
+        "text": "牛肉提前解冻，过一边水洗干净，晾干或用厨用纸吸干，将牛肉顺着纹理切成片。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "light_soy",
+          "starch",
+          "oil"
+        ],
+        "text": "然后进行腌肉，加入生抽，淀粉，油，均匀搅拌，静止 30 分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "beef",
+          "oil",
+          "scallion"
+        ],
+        "text": "热锅下油，放入葱，爆出香味后放入腌好的牛肉煸炒。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "beef",
+          "cumin"
+        ],
+        "text": "牛肉变色后均匀放入孜然辣椒颗粒并炒熟。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "然后下入青椒丝，断生后放盐。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [],
+        "text": "大火炒 1 分钟后关火再翻炒 30 秒保证受热均匀即可出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/孜然牛肉.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AD%9C%E7%84%B6%E7%89%9B%E8%82%89.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "孜然牛肉",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-061",
+    "revision": 1,
+    "batch": 2,
+    "name": "山西过油肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "garlic_sprout",
+        "name": "蒜苔",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 150,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 150,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 1,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "wood_ear",
+        "name": "木耳",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "wood_ear"
+        ],
+        "text": "木耳提前泡发好，如果着急可以用热水泡发。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork",
+          "oil",
+          "light_soy",
+          "egg",
+          "starch"
+        ],
+        "text": "猪里脊切片放入碗中，加 20ml 生抽、料酒、花椒粉，打入一个鸡蛋，拿自己的小手搅拌均匀，加入淀粉（建议红薯淀粉）拌匀，倒入 45ml 食用油封浆，腌制 15 分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "garlic_sprout"
+        ],
+        "text": "蒜苔切段大约 3cm，葱头切菱形块备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "起锅烧油油要多一点，油温五成热，下入腌制好的肉片，将肉片打散，捞出控油备用。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "将锅中多余油倒出，留 10ml 油炒菜，油温七成热。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "garlic_sprout",
+          "light_soy",
+          "wood_ear"
+        ],
+        "text": "下入葱姜蒜爆香，先下蒜苔炒至断生，再下入木耳葱头，加入生抽，花椒粉，翻炒几下将之前炸好的肉片下入翻炒。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加 6g 的盐，起锅前加 10ml 的醋和鸡精，起锅装盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鸡蛋"
+    ],
+    "tips": [
+      "炸肉片时，表面微焦即可，注意控制火候。",
+      "起锅前也可以打个薄薄的水淀粉，口感更佳。"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/山西过油肉.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B1%B1%E8%A5%BF%E8%BF%87%E6%B2%B9%E8%82%89.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "山西过油肉",
+        "relation": "简化版本"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-062",
+    "revision": 1,
+    "batch": 2,
+    "name": "广式萝卜牛腩",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 90,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "beef_braise",
+        "name": "牛腩",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "radish",
+        "name": "白萝卜",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 40,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 8,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 25,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "star_anise",
+        "name": "八角",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "chili",
+        "name": "干辣椒",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "bay_leaf",
+        "name": "香叶",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "fermented_tofu",
+        "name": "腐乳",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ],
+        "_raw": {
+          "amount": 1,
+          "unit": "块"
+        }
+      },
+      {
+        "key": "chu_hou_sauce",
+        "name": "柱侯酱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "rock_sugar",
+        "name": "冰糖",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "beef_braise",
+          "ginger"
+        ],
+        "text": "牛腩整块焯水，加入 6g姜和一把葱结，等水开之后煮 5-10 分钟，然后捞出切件。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "beef_braise"
+        ],
+        "text": "将牛腩切块，切成自己喜欢的大小（牛腩焯过水，待会儿焖的时候基本不会缩水了，大块的会焖相对就一点的时间）。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "beef_braise",
+          "fermented_tofu",
+          "chu_hou_sauce",
+          "rock_sugar",
+          "salt"
+        ],
+        "text": "准备焖牛腩的酱料，将南乳、柱侯酱、酱油、蚝油、糖、盐按上面的量调和（冰糖刚刚没了换成了白糖）。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "beef_braise",
+          "ginger",
+          "garlic"
+        ],
+        "text": "热锅下油，将姜蒜爆香，放入牛腩，炒至干身，加入调好的酱料，炒香，如果喜欢色泽浓一点的可以加一点老抽润色一下。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [],
+        "text": "调料充分混合之后倒入热水。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "beef_braise",
+          "star_anise",
+          "chili",
+          "bay_leaf"
+        ],
+        "text": "将牛腩换到汤锅中，放入桂皮、八角、香叶和干辣椒，焖大概 2 个小时。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "beef_braise",
+          "radish"
+        ],
+        "text": "牛腩焖到半软之后加入白萝卜继续焖 30 分钟。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "beef_braise",
+          "radish"
+        ],
+        "text": "等到萝卜焖软之后就完成，一锅浓香的萝卜牛腩就完成了。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "广式萝卜牛腩",
+        "relation": "简化版本"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-063",
+    "revision": 1,
+    "batch": 2,
+    "name": "糖醋里脊",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "tomato_paste",
+        "name": "番茄酱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "pepper_powder",
+        "name": "白胡椒粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork",
+          "light_soy",
+          "pepper_powder",
+          "salt"
+        ],
+        "text": "腌肉：将猪里脊肉先切厚片，用刀背拍一拍，把肉拍松一点。切成一个手指头粗的条，加料酒，生抽，蚝油，食盐，白胡椒粉，一个鸡蛋，将肉用手抓匀，腌制 20 分钟以上。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "sugar",
+          "tomato_paste"
+        ],
+        "text": "调酱：番茄酱+6g 醋+30g 白糖+150ml 清水，搅拌至糖融化，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "starch"
+        ],
+        "text": "裹粉：先把粉全部裹好再来炸，这样在炸的时候就不会手忙脚乱。准备一个大碗，里面放淀粉，把每一根肉条都满满裹上淀粉。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [],
+        "text": "炸制：油温 160 摄氏度下里脊，可以拿一个干筷子放在油里面试一下，周围冒小泡就可以下锅。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [],
+        "text": "炸到表面微黄可以捞出，全程中火。然后等油温升高到 200 摄氏度，把里脊倒进去重新炸一次，只需 40 秒，表皮就会很脆，马上捞出。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "裹酱：另外拿一个锅，锅里放底油，把调好的酱汁倒进去，煮到冒泡，把炸好的里脊放进去，翻炒，让每一根都裹上酱汁。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "pork"
+        ],
+        "text": "下炸好的里脊肉翻炒，关火盛出。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "里脊要多炸几遍，注意火候，否则达不到外焦里嫩的效果！"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/糖醋里脊.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "crisp",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%B3%96%E9%86%8B%E9%87%8C%E8%84%8A.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "糖醋里脊",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-064",
+    "revision": 1,
+    "batch": 2,
+    "name": "蚂蚁上树",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "bean_thread",
+        "name": "粉丝",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pork_mince",
+        "name": "猪肉末",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 150,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 300,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "bean_thread",
+          "water"
+        ],
+        "text": "红薯粉丝提前泡软，泡水时间为 20 分钟，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "ginger"
+        ],
+        "text": "锅烧热，加入 10ml 食用油，加入蒜末、姜末炒香。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pork_mince",
+          "oil"
+        ],
+        "text": "加入猪肉末翻炒至肉色发白且微微出油。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "加入郫县豆瓣酱，炒至红油析出。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy"
+        ],
+        "text": "加入生抽和老抽，翻炒均匀。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "water"
+        ],
+        "text": "倒入 300ml 清水，煮沸。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "bean_thread"
+        ],
+        "text": "放入泡软沥干的粉丝，用筷子轻轻拨动防止粘连。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "bean_thread"
+        ],
+        "text": "中小火煮约 5 分钟，直至粉丝完全吸收汤汁、呈现微微收干状态。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [],
+        "text": "依据口味可撒入小葱末，关火装盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "粉丝不建议煮太久，易断且口感变差；若时间过长汤汁应适当减少",
+      "郫县豆瓣酱含盐量较高，可根据口味酌情减少生抽用量",
+      "可加入 0.5g 白胡椒粉调味，风味更佳"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/蚂蚁上树.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蚂蚁上树",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-065",
+    "revision": 1,
+    "batch": 2,
+    "name": "蒜苔炒肉丝",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork_belly",
+        "name": "五花肉",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic_sprout",
+        "name": "蒜苔",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "garlic_sprout",
+          "garlic"
+        ],
+        "text": "蒜苔切成 5cm 小段，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "五花肉切成 5mm × 5cm 丝状，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "热锅，锅内放入 10ml 食用油。等待 10 秒让油温升高。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "garlic"
+        ],
+        "text": "放入蒜末，中火翻炒 10 秒 将蒜末炒出香味。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork_belly",
+          "light_soy"
+        ],
+        "text": "放入五花肉和 5ml 生抽，中火翻炒 30 秒 将肉炒熟并上色。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "garlic_sprout",
+          "garlic",
+          "light_soy"
+        ],
+        "text": "将蒜苔放入锅内并加入 10ml 生抽，翻炒 30 秒。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "garlic_sprout",
+          "garlic"
+        ],
+        "text": "锅内加入 20g 水，中火翻炒 5 分钟 将蒜苔炒至稍稍变软。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "最后加入 2g 食盐，中火翻炒 30 秒，即可出锅装盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "加入食盐前可尝一下咸淡，自行决定是否增减盐量",
+      "选用五花肉薄片是因为切肉简单且不用腌制即可入味"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/蒜苔炒肉末.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%92%9C%E8%8B%94%E7%82%92%E8%82%89%E6%9C%AB.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蒜苔炒肉丝",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-066",
+    "revision": 1,
+    "batch": 2,
+    "name": "梅菜扣肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 90,
+    "difficulty": "较难",
+    "ingredients": [
+      {
+        "key": "pork_belly",
+        "name": "五花肉",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "preserved_vegetable",
+        "name": "梅干菜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "five_spice",
+        "name": "五香粉",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "preserved_vegetable"
+        ],
+        "text": "梅菜放到清水中，浸泡 1 小时。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_belly",
+          "oil"
+        ],
+        "text": "锅中倒入 50 ml 食用油，将整个五花肉猪皮朝下，放到锅中 1 分钟 ，取出挂掉猪皮 【可选】。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "锅中加入开水，放入五花肉，大火煮 20 分钟 （筷子可以插进五花肉），取出五花肉。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pork_belly",
+          "five_spice",
+          "sugar",
+          "dark_soy"
+        ],
+        "text": "在五花肉表面涂抹均匀老抽、五香粉、白砂糖，放置 15 分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork_belly",
+          "oil"
+        ],
+        "text": "起锅烧油，加入五花肉，中火油炸直至两面金黄色（3-5 分钟）。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "preserved_vegetable",
+          "oil",
+          "chili_fresh",
+          "garlic",
+          "salt",
+          "msg"
+        ],
+        "text": "起锅烧油，倒入梅菜，加上小米椒、蒜蓉、鸡精、食用盐后翻炒，直至炒干梅干菜水分。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "pork_belly",
+          "preserved_vegetable"
+        ],
+        "text": "五花肉切片（后端 0.5-1 cm）,放在大碗中，散上梅干菜。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "拿个盘子倒盖在五花肉大碗中，将五花肉倒在盘子中。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "制作过程中发现，脆皮五花肉真香 Orz~",
+      "不喜欢吃甜的可以去掉白砂糖，不影响主流程",
+      "倒数第二个步骤，可以根据个人喜好调整时间"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "梅菜扣肉",
+        "relation": "简化版本"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-067",
+    "revision": 1,
+    "batch": 2,
+    "name": "酱排骨",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 60,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork_ribs",
+        "name": "猪排骨",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "five_spice",
+        "name": "五香粉",
+        "amount": 8,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "片"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork_ribs",
+          "cooking_wine",
+          "oil",
+          "ginger"
+        ],
+        "text": "起锅烧热水，放入排骨、姜片、料酒，煮开后用勺子舀去白色油沫，2-3 分钟后出锅。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_ribs"
+        ],
+        "text": "冷水清洗排骨，清洗 2-3 遍。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "sugar"
+        ],
+        "text": "小火起锅，加入食用油，加入白砂糖 ，轻轻搅拌到糖水变成黄色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pork_ribs",
+          "five_spice",
+          "oil",
+          "light_soy",
+          "oyster_sauce",
+          "chili_fresh"
+        ],
+        "text": "倒入排骨翻炒 30 S 后，加入生抽、蚝油、五香粉、蒜、小米椒后翻炒 30 S 后，加入清水没过排骨。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "dark_soy"
+        ],
+        "text": "大火煮 30 分钟，加入老抽上色，再煮 10 分钟。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "增加味道的可以考虑加入豆瓣酱、番茄酱等",
+      "大火煮时间可以根据每个人情况做调整",
+      "煮排骨期间，可以顺道放入 2-3 个 鸡蛋一起煮，做成简易版卤蛋"
+    ],
+    "safetyNotes": [
+      "生熟刀板和筷子分开，处理生肉后洗手。",
+      "肉块中心要完全变色，厚块炖到能轻松插入筷子。",
+      "剩菜冷藏不超过一天，复热要彻底滚开。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/酱排骨/酱排骨.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/%E9%85%B1%E6%8E%92%E9%AA%A8.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "酱排骨",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-068",
+    "revision": 1,
+    "batch": 2,
+    "name": "姜炒鸡",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken",
+        "name": "带骨鸡块",
+        "amount": 600,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "只"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 250,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken",
+          "light_soy"
+        ],
+        "text": "鸡尽量剁成 1cm 的小块，洗净后滤干，再放生抽腌和料酒腌制 30 分钟。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "大先热锅到微微冒烟，放入食用油，等 5 秒。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "ginger"
+        ],
+        "text": "下入姜片后转中火炒 30 秒，。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken",
+          "oil"
+        ],
+        "text": "下入鸡块翻炒 3 分钟，炒干水分，炒出鸡油。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "dark_soy",
+          "salt"
+        ],
+        "text": "放入各种剁碎的辣椒和大蒜子，加盐和老抽继续翻炒 30 秒。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "倒入啤酒，中小火焖 2 分钟。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "姜炒鸡",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-069",
+    "revision": 1,
+    "batch": 2,
+    "name": "姜葱捞鸡",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "chicken",
+        "name": "带骨鸡块",
+        "amount": 600,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 600,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 50,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 35,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 35,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken"
+        ],
+        "text": "四个鸡腿清洗干净，放入碗中。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken",
+          "salt",
+          "oil"
+        ],
+        "text": "碗中加入盐焗鸡粉和 5ml 油，搅拌均匀。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "chicken"
+        ],
+        "text": "让鸡腿静置腌制 15 分钟， 同时准备蒸锅并把水煮开。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken"
+        ],
+        "text": "鸡腿腌制完成后， 放入水开后的蒸锅中，蒸制 20 分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "ginger"
+        ],
+        "text": "将姜根据个人口味切成 1）姜蓉或 2）姜丝或 3）姜粒。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "将葱切成 0.5cm 小段。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "ginger",
+          "scallion",
+          "salt",
+          "sugar"
+        ],
+        "text": "将葱姜放入蘸料碗，并加入盐和糖。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "将剩余的油倒入另一个锅中加热至六至七层热。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "chicken"
+        ],
+        "text": "鸡腿蒸好后将其撕碎成鸡丝，不需要特别细，大概 1cm 粗就可以。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "chicken",
+          "ginger",
+          "scallion",
+          "oil"
+        ],
+        "text": "姜葱姜油淋在鸡丝上，搅拌均匀即可。"
+      }
+    ],
+    "allergens": [],
+    "tips": [],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "姜葱捞鸡",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-070",
+    "revision": 1,
+    "batch": 2,
+    "name": "香菇滑鸡",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1.5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1.5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sesame_oil",
+        "name": "香油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "ginger",
+          "scallion",
+          "garlic"
+        ],
+        "text": "姜切小块，葱切段，蒜对半切小粒。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "鸡腿去骨（不去骨也可，只是略影响程序员吃饭的效率而已），切成小块。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [],
+        "text": "泡发的香菇一分为四，香菇水留着备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "鸡腿肉焯水 1 分钟，去除血沫和杂质。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "chicken_leg",
+          "cooking_wine",
+          "light_soy",
+          "salt",
+          "dark_soy"
+        ],
+        "text": "鸡腿肉中加料酒 15ml、生抽 15ml、盐 1.5g、老抽 15ml，抓匀。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "油温 3 成，下入鸡腿肉煸炒，等鸡腿肉金黄后盛出备用。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "ginger",
+          "scallion",
+          "garlic"
+        ],
+        "text": "锅留底油，下入葱、姜、蒜炒香，香菇入锅，大火翻匀。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "chicken_leg",
+          "light_soy",
+          "sugar"
+        ],
+        "text": "等待 20 秒会有香菇香味从锅中飘出，此时下入煸炒过的鸡腿肉，下入香菇水（全部，本程序员认为的灵魂操作）、糖 15ml、生抽 30ml。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "scallion",
+          "sesame_oil"
+        ],
+        "text": "转中火不盖盖，咕嘟 2 分钟收浓汤汁，淋入香油 5ml，撒上葱花后即可关火、装盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "芝麻"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "香菇滑鸡",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-071",
+    "revision": 1,
+    "batch": 2,
+    "name": "黄焖鸡",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 45,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "pepper_powder",
+        "name": "白胡椒粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "个"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "鸡腿洗净，剁成4cm大小的块。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [],
+        "text": "生姜切片、干辣椒切成小圈。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "香菇切片，青椒切成细长的马蹄状，若为干香菇，洗净灰尘后泡一晚上并留香菇水备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "potato"
+        ],
+        "text": "若有土豆，切为与鸡肉大小类似的滚刀块。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "sugar"
+        ],
+        "text": "炒糖色：锅里倒入底油，冷油时放入白糖（有一定难度，新手可跳至鸡肉炒制并使用老抽替代）。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "sugar"
+        ],
+        "text": "小火慢慢加热，待油温逐渐升高，白糖开始融化并变成较深的棕色（期间要不断搅拌，防止糊锅）。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "cooking_wine"
+        ],
+        "text": "迅速倒入鸡块，转大火，快速翻炒！烹入料酒，继续翻炒片刻。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [],
+        "text": "倒入香菇水或清水，以能淹住鸡肉为准。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "salt",
+          "pepper_powder",
+          "potato"
+        ],
+        "text": "倒入香菇片，白胡椒粉，盐，土豆。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [],
+        "text": "翻炒均匀后，盖上锅盖焖煮，转中小火15——20分钟，有条件可以转至砂锅。"
+      },
+      {
+        "order": 11,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "待鸡肉软烂，汤汁浓稠后（汤汁不要收的太干），最后放入青椒。"
+      },
+      {
+        "order": 12,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "放入味精，兜炒均匀后，关火！青椒基本断生即可，不要炒时间久了。"
+      }
+    ],
+    "allergens": [],
+    "tips": [],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/黄焖鸡.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "黄焖鸡",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-072",
+    "revision": 1,
+    "batch": 2,
+    "name": "啤酒鸭",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 55,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "duck",
+        "name": "带骨鸭块",
+        "amount": 600,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "只"
+        }
+      },
+      {
+        "key": "beer",
+        "name": "啤酒",
+        "amount": 800,
+        "unit": "ml",
+        "allergens": [
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 800,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 25,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili",
+        "name": "干辣椒",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 25,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 8,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "star_anise",
+        "name": "八角",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "bay_leaf",
+        "name": "香叶",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "doubanjiang",
+        "name": "豆瓣酱",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "duck",
+          "ginger",
+          "cooking_wine"
+        ],
+        "text": "把鸭子切成 3 cm 小块，鸭肉冷水下锅，加姜片、料酒，焯一遍水，盛出沥干水分，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "duck"
+        ],
+        "text": "炒锅烧热，放入约 100ml 食用油，大火待油烧开，鸭肉入锅翻炒至上色。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "duck",
+          "doubanjiang"
+        ],
+        "text": "待鸭肉完全变色（肉眼可见泛白），将鸭肉拨到锅的一边，倒入豆瓣酱和糖，小火翻炒出香味和糖色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "garlic",
+          "chili",
+          "star_anise",
+          "bay_leaf"
+        ],
+        "text": "加入丁香、八角、香叶、干辣椒、生抽、老抽、蒜，翻炒出香味。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "duck",
+          "beer",
+          "salt",
+          "msg"
+        ],
+        "text": "倒入啤酒，没过鸭肉，加入盐、鸡精，然后中火将鸭子烧 30 分钟（牙口不好的话可以再多烧 5 分钟）。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "啤酒的量一定要足够把所有鸭肉没过，啤酒最好选择清香型的。"
+    ],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "啤酒鸭",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-073",
+    "revision": 1,
+    "batch": 2,
+    "name": "香辣鸡爪煲",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "star_anise",
+        "name": "八角",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "chicken_feet",
+        "name": "鸡爪",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "bay_leaf",
+        "name": "香叶",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "根"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_feet"
+        ],
+        "text": "给鸡爪剪去指甲。如果买的鸡爪只有脚掌部分，对半切开即可。 如果是整只鸡爪，需要去骨。清水洗干净。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken_feet",
+          "ginger",
+          "scallion"
+        ],
+        "text": "鸡爪冷水下锅，葱姜料酒焯水，水开，撇去浮沫。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "star_anise",
+          "light_soy",
+          "dark_soy",
+          "bay_leaf"
+        ],
+        "text": "加入香叶、八角、生抽、老抽，盖盖小火慢煮三十分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_feet"
+        ],
+        "text": "捞出鸡爪，留一碗鸡汤备用。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy",
+          "chili_fresh",
+          "ginger",
+          "garlic"
+        ],
+        "text": "起锅烧油，用小火炒香姜末、蒜末、小米椒，能吃辣再放点辣椒面。加入生抽、老抽、蚝油、五香粉、盐，炒出酱香味。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "chicken_feet"
+        ],
+        "text": "放入鸡爪，放一点盐调味，翻炒一两分钟，再倒入鸡汤，边炒边搅动。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "放入鸡精提鲜，撒入葱段搅拌均匀即可出锅。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "chicken_feet"
+        ],
+        "text": "注：如果需要加入配菜，请在放入鸡爪之前，底料炒香之后执行。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "禽肉必须全熟，骨头附近不见血水。",
+      "生禽和熟食分开处理，接触过的台面要清洗。",
+      "冷藏腌制不超过一天，常温解冻不隔夜。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "香辣鸡爪煲",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-074",
+    "revision": 1,
+    "batch": 2,
+    "name": "红烧鱼",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "fish",
+        "name": "鲜鱼",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [],
+        "text": "加入 30-50ml 油，等待锅热。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "放入擦干水分的鱼（不想被热油溅一身的话），然后晃动锅，用热油煎鱼，注意这过程一定要小火。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "将鱼翻面，重复上面油煎过程。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "ginger",
+          "garlic"
+        ],
+        "text": "放入姜蒜辣椒，翻炒出香味。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "cooking_wine"
+        ],
+        "text": "倒入料酒，稍微多一点，此过程注意安全，会起大量油烟。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "vinegar"
+        ],
+        "text": "倒入醋（喜欢醋可以多放一点）。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "light_soy",
+          "sugar"
+        ],
+        "text": "然后放入白砂糖，酱油（老抽)。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "加入冷水，以刚好淹没鱼身为宜，然后调成中火，盖上锅盖，大概 1 分钟后将鱼翻身，继续盖上锅盖。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "salt",
+          "msg"
+        ],
+        "text": "3-4 分钟后，加入盐、小米椒、蚝油（味精、鸡精等），然后继续盖上锅盖，后续继续要翻身。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "当锅内汤汁收汁到鱼的脊背线上的鱼鳍下面一点点的时候（或者汤汁不多的时候），转小火，加入香菜，葱花，然后盖上锅盖 20 秒，关火。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鱼类"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/红烧鱼.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B1%BC.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "红烧鱼",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-075",
+    "revision": 1,
+    "batch": 2,
+    "name": "水煮鱼",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "cauliflower",
+        "name": "菜花",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "lettuce",
+        "name": "生菜",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "fish",
+        "name": "鲜鱼",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "doubanjiang",
+        "name": "豆瓣酱",
+        "amount": 40,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 40,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "douchi",
+        "name": "豆豉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 25,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 25,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "pepper_powder",
+        "name": "白胡椒粉",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "准备：巴沙鱼若是从冷冻柜里取出，需要放室温自然解冻 5 小时再做切片处理。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "切片：巴沙鱼撇成薄片，约 5cm 长，3cm 宽。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "腌制：将切好片的巴沙鱼放入大不锈钢碗中。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "doubanjiang",
+          "oil",
+          "pepper_powder",
+          "salt"
+        ],
+        "text": "加入 30g 豆瓣酱，3g 盐，10ml 藤椒油，3g 白胡椒粉。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "用手抓匀后加入 5ml 菜籽油收尾封住口味。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "常温静置至少 30 分钟入味。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "cauliflower",
+          "lettuce",
+          "garlic"
+        ],
+        "text": "备菜：大蒜切成蒜末。以 300g 花菜，200g 生菜为例，将花菜与生菜洗净。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "cauliflower",
+          "lettuce",
+          "oil"
+        ],
+        "text": "焯水与炒菜：花菜开水锅焯水备用；将生菜洗净晾干，炒熟备用（不用放油）。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "doubanjiang",
+          "douchi",
+          "oil",
+          "garlic"
+        ],
+        "text": "炒豆瓣酱：热锅冷油（菜籽油 20ml），加入 10g 豆瓣酱，10g 豆豉（可选），加入蒜末，中火慢炒。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "fish",
+          "salt",
+          "sugar"
+        ],
+        "text": "汆鱼片：加入 150ml 热水，水很快开后加入腌制好的鱼片，轻轻翻动让鱼片在水中散开，加入 2g 盐和 2g 糖调味（此时可根据个人口味调整盐的用量）。水再次沸腾后即可盛盘。"
+      },
+      {
+        "order": 11,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "盛盘：先将熟的蔬菜盛至大碗中，然后将热的鱼片盛在蔬菜上面，浇上锅中剩余热汤即可！。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鱼类"
+    ],
+    "tips": [
+      "红油豆瓣酱（辣度）以及盐的用量可根据个人口味调整。",
+      "注意切鱼片的时候可以垂直于鱼片长条的方向先剁成 5cm 的鱼块，然后翻转 90 度斜着撇成薄片。"
+    ],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/水煮鱼.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 1,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E6%B0%B4%E7%85%AE%E9%B1%BC.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "水煮鱼",
+        "relation": "简化版本"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-076",
+    "revision": 1,
+    "batch": 2,
+    "name": "黄油煎虾",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "shrimp",
+        "name": "虾仁",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "黄油",
+        "amount": 7,
+        "unit": "g",
+        "allergens": [
+          "奶类"
+        ],
+        "_raw": {
+          "amount": 7,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 45,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2.5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2.5,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "shrimp"
+        ],
+        "text": "鲜虾摘除头部，顺带扯出虾线（这步处理不好可在下一步开背时取出虾线），使用剪刀剪开或菜刀片开虾背，沥干水分备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "light_soy",
+          "sugar",
+          "salt"
+        ],
+        "text": "调制酱汁：小碗放入上述量的全部生抽、米酒、白糖、盐搅匀备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "中大火热锅，热锅内放入食用油，等待 10 秒让油温升高。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "shrimp"
+        ],
+        "text": "虾全部放入锅中，开始瓶磨黑胡椒，均匀地撒在虾上翻炒。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "shrimp",
+          "butter",
+          "oil"
+        ],
+        "text": "虾变色后加入黄油，黄油完全融化后倒入调制酱汁，继续翻炒。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "大火翻炒 15 秒收汁即可装盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "奶类",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "虾开背才更好入味，不过处理时切记切记小心用刀，新手容易伤到手"
+    ],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/黄油煎虾/黄油煎虾.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "黄油煎虾",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-077",
+    "revision": 1,
+    "batch": 2,
+    "name": "鲤鱼炖白菜",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 75,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "fish",
+        "name": "鲜鱼",
+        "amount": 600,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ],
+        "_raw": {
+          "amount": 600,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "napa_cabbage",
+        "name": "大白菜",
+        "amount": 800,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 13,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 3,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 6,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 6,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "cinnamon",
+        "name": "桂皮",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "块"
+        }
+      },
+      {
+        "key": "star_anise",
+        "name": "八角",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "鲤鱼清洗干净，改刀（在鱼身上多划几个伤口，方便入味）。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "napa_cabbage"
+        ],
+        "text": "娃娃菜清洗干净放入盘中备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "garlic",
+          "cinnamon",
+          "star_anise"
+        ],
+        "text": "锅中加油，等油热放入“少盐” “姜” “蒜” “郫县豆瓣酱” “桂皮” “八角” 炒出香味。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "fish"
+        ],
+        "text": "把鱼放锅里煎（3 分钟）每（30 秒）需要翻面。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "fish",
+          "napa_cabbage",
+          "dark_soy",
+          "light_soy"
+        ],
+        "text": "加入“水”（水量尽量和鱼平齐，可以少一点点） 放入 “生抽” “老抽” “娃娃菜”。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "大火炖 15-20 分钟，汤汁快干时添加 “盐” 即可出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鱼类"
+    ],
+    "tips": [
+      "也可以放一些粉条，粉条先凉水/热水，需要泡软，可以和娃娃菜一起放入"
+    ],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "鲤鱼炖白菜",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-078",
+    "revision": 1,
+    "batch": 2,
+    "name": "蛏抱蛋",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "razor_clam",
+        "name": "蛏子",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "razor_clam"
+        ],
+        "text": "烧开水，将蛏子放入水中，水煮 2 分钟后，捞上来去壳，放入大碗。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "onion",
+          "starch",
+          "light_soy",
+          "msg",
+          "cooking_wine"
+        ],
+        "text": "往大碗中加入洋葱、生抽、料酒、鸡精、生粉后，充分搅拌。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "往大碗中打入 2 个 鸡蛋，继续搅拌。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "razor_clam",
+          "oil"
+        ],
+        "text": "起锅烧油，倒入碗中蛏子，煎炸至单面金黄后，翻面继续煎炸。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类",
+      "鸡蛋"
+    ],
+    "tips": [
+      "更多情况下，福州当地会选用马蹄（解腻）和马铃薯（洗油），因为疫情期间买不到，所以选用了凤梨",
+      "闽菜以甜为主，如果吃不惯的可以放弃白糖",
+      "可以通过勺子敲打瘦肉块，听到声响来判断是否炸透瘦肉"
+    ],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E8%9B%8F%E6%8A%B1%E8%9B%8B/%E8%9B%8F%E6%8A%B1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蛏抱蛋",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-079",
+    "revision": 1,
+    "batch": 2,
+    "name": "干煎阿根廷红虾",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "shrimp",
+        "name": "虾仁",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "white_wine",
+        "name": "白葡萄酒",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "cilantro",
+        "name": "香菜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "lemon",
+        "name": "柠檬",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "shrimp"
+        ],
+        "text": "阿根廷红虾解冻，最好是提前 1 天从速冻取出放到冷藏里自然解冻，能更好保持风味和口感。可买已经开背去虾线的，节省了不少时间。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "shrimp"
+        ],
+        "text": "解冻好的红虾洗净擦干备用，注意这里一定要沥干水分，赶时间可以用厨房用纸吸干水分。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "cilantro",
+          "onion",
+          "ginger",
+          "garlic"
+        ],
+        "text": "生姜切片，洋葱切小方块，香菜洗干净后，叶茎分离，把香菜叶切碎，大蒜压碎切成小块碎末。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "cilantro",
+          "onion",
+          "ginger"
+        ],
+        "text": "大火热锅，热锅后倒入两调羹橄榄油，等油温升高后，放入生姜片，洋葱块和香菜茎煸炒。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "cilantro",
+          "onion",
+          "ginger"
+        ],
+        "text": "约 1 分钟后取出生姜，洋葱和香菜茎，弃用。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "shrimp"
+        ],
+        "text": "调中大火，放入红虾开始煎，注意所有虾需要单面都完整接触平底锅，煎约 2 分钟，同时给每只虾刷上一层油。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "shrimp",
+          "garlic"
+        ],
+        "text": "待底面虾壳有微微焦黄时翻面，并撒入大蒜碎末，轻微晃动平底锅使得受热均匀。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "white_wine"
+        ],
+        "text": "约 1 分钟后添加 20ml 白葡萄酒。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "再煎 1 分钟后调中小火，均匀撒上一层盐和黑胡椒。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "lemon"
+        ],
+        "text": "切好柠檬片，摆放到盘边即可。"
+      }
+    ],
+    "allergens": [
+      "甲壳类"
+    ],
+    "tips": [
+      "柠檬可提升虾的口感，但偏酸，可以根据喜好添加，也可以不用"
+    ],
+    "safetyNotes": [
+      "虾蟹贝类要彻底加热，不食用死蟹死贝。",
+      "鱼类去净内脏和黑膜，生熟工具分开。",
+      "吃不完的海鲜当天冷藏，隔天彻底复热。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "干煎阿根廷红虾",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-080",
+    "revision": 1,
+    "batch": 2,
+    "name": "乾隆白菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "napa_cabbage",
+        "name": "大白菜",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sesame_paste",
+        "name": "芝麻酱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 40,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 45,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sesame_oil",
+        "name": "香油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "napa_cabbage"
+        ],
+        "text": "大白菜只取内部嫩叶（黄色部分），去除菜帮，用手撕成半个巴掌大的块，不要用刀切（手撕截面粗糙更易挂酱）。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "napa_cabbage"
+        ],
+        "text": "将撕好的白菜叶冲洗干净，充分控干水分，水分残留会导致酱汁无法挂附。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "sesame_paste",
+          "vinegar"
+        ],
+        "text": "碗中加入 30g 芝麻酱，先加入 40ml 陈醋，沿同一方向搅拌，将麻酱慢慢稀释开，直至成细线状滴落为止（切勿来回搅拌，会导致芝麻酱\"走油\"）。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "sugar",
+          "sesame_oil",
+          "salt"
+        ],
+        "text": "向麻酱汁中加入 5g 白糖，搅拌均匀；再加入 1g 食盐，搅拌均匀；最后加入 5ml 香油，搅拌均匀（各调料需分次加入并分别搅拌，边加边感受稀稠度）。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "napa_cabbage"
+        ],
+        "text": "将调好的麻酱汁均匀淋在白菜叶上，用手轻轻抓拌，使每片菜叶都裹上酱汁。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "撒上熟白芝麻，装盘即可食用；若时间充裕，可静置 5 分钟待其入味后再食用。"
+      }
+    ],
+    "allergens": [
+      "芝麻"
+    ],
+    "tips": [
+      "白菜控水是关键，越干越好；湿菜叶挂不住麻酱，整道菜口味会被稀释。",
+      "调麻酱汁时必须先用醋\"解\"酱，再依次加入其他调料，切勿一次全部倒入。",
+      "陈醋优先选用镇江香醋，颜色与酸香均最为适宜；不建议使用米醋（太淡）或白醋（色浅且味薄）。"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "crisp",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "乾隆白菜",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-081",
+    "revision": 1,
+    "batch": 2,
+    "name": "蒜蓉空心菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 12,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "water_spinach",
+        "name": "空心菜",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 45,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 8,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "water_spinach"
+        ],
+        "text": "空心菜洗净，去掉烂叶或者老梗，均匀切成 2 段或者 3 段（防止过长不好炒）。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "锅里先倒少量油，烧至微微冒烟，此时拿起锅将国内的热油向四周浸润，让油均匀覆盖锅底，然后再倒入剩余的油（热锅凉油法）。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "garlic"
+        ],
+        "text": "放入蒜末，小火炒 10 到 15 秒煸香。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "water_spinach"
+        ],
+        "text": "尽快均匀地放入空心菜，开大火，左手拿铲子，右手拿筷子，配合将空心菜不停翻动，直至软化变绿。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "water_spinach",
+          "salt",
+          "sugar",
+          "light_soy"
+        ],
+        "text": "接着不需使用筷子，而是使用铲子快速翻炒已软化的空心菜 15 - 20 秒，使之受热更均匀，撒入盐 2 g ，白糖 3 g，生抽 8 ml。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "继续大火翻炒 10 秒，即可出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "空心菜尽量选择新鲜，鲜嫩的，否则炒出来口感可能会比较老",
+      "炒空心菜时，一定要开大火，这样空心菜才能快速变软的同时保持脆嫩的口感，大火也有利于炒出生抽的香味。"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蒜蓉空心菜",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-082",
+    "revision": 1,
+    "batch": 2,
+    "name": "素炒豆角",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "green_bean",
+        "name": "豆角",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 250,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 6,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 6,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 2,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 2,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 6,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "oil",
+          "light_soy",
+          "dark_soy",
+          "salt"
+        ],
+        "text": "生抽、老抽、耗油、盐混合调料汁，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "green_bean"
+        ],
+        "text": "豆角去筋，45° 斜切4-10cm小段，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "chili_fresh"
+        ],
+        "text": "起锅烧油(10ml - 15ml)，冒烟后放入葱、小米椒，翻炒至闻到香味；。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "green_bean"
+        ],
+        "text": "加入豆角，翻炒30s,。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [],
+        "text": "加入料汁，开大火翻炒2分钟。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "转中小火，盖上锅盖焖制 8-10 分钟。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "切豆角需要一定的刀工，不会的可以使用剪刀"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/素炒豆角.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%B4%A0%E7%82%92%E8%B1%86%E8%A7%92.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "素炒豆角",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-083",
+    "revision": 1,
+    "batch": 2,
+    "name": "红烧冬瓜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "winter_melon",
+        "name": "冬瓜",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 2,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "winter_melon"
+        ],
+        "text": "冬瓜去皮，切 边长不超过 2cm 小块。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "winter_melon",
+          "oil"
+        ],
+        "text": "起锅烧油，放入冬瓜，缓缓翻滚煎炸 2 分钟 ，直至冬瓜表面泛金黄色。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "light_soy",
+          "oyster_sauce"
+        ],
+        "text": "利用锅中的剩余油，依次放入姜末、生抽、蚝油，翻炒 15 S。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "winter_melon"
+        ],
+        "text": "重新倒入冬瓜，翻炒 30 S 后，加入开水，水要没过冬瓜表面，大火煮 10 分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "winter_melon",
+          "dark_soy"
+        ],
+        "text": "加入老抽上色，继续煮，直至冬瓜软糯（筷子可以轻松插近冬瓜）。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "winter_melon",
+          "cooking_wine",
+          "msg",
+          "scallion"
+        ],
+        "text": "加入鸡精、料酒、香葱翻炒后 30 S， 取出冬瓜到大碗中。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "winter_melon",
+          "starch"
+        ],
+        "text": "锅中剩余汤汁保留，倒入水淀粉，煮开后汤汁浇灌在冬瓜表面。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "红烧冬瓜",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-084",
+    "revision": 1,
+    "batch": 2,
+    "name": "干锅花菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "cauliflower",
+        "name": "菜花",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pork_belly",
+        "name": "五花肉",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cauliflower",
+          "salt"
+        ],
+        "text": "花菜朵朝下，没入淡盐水中浸泡 20 分钟。然后洗净用小刀拆成小朵。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [],
+        "text": "入开水锅中焯水 1 分钟，捞出立即用冷水冲淋至完全凉透，沥水备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "五花肉切成薄片，大蒜白色切下用刀背拍扁，小红辣椒切成段。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "锅烧热放油，油热下大葱白爆香。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork_belly",
+          "oil"
+        ],
+        "text": "下五花肉片入锅，用中火煸炒至表面全部变色，继续煸炒一会儿，把肥肉部分的油份逼出一部分。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "cauliflower"
+        ],
+        "text": "倒入红辣椒段和花菜，翻炒几下。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "sugar"
+        ],
+        "text": "再加入 5 g 白糖，转大火不断翻炒 1 分钟。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [],
+        "text": "把大蒜叶部分切成段，放入锅中，翻炒几下后，关火盖上盖子焖 1 分钟即可。"
+      }
+    ],
+    "allergens": [],
+    "tips": [],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "干锅花菜",
+        "relation": "简化版本"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-085",
+    "revision": 1,
+    "batch": 2,
+    "name": "虎皮青椒",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 4,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 4,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "去掉青椒蒂，用自来水冲洗干净。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "青椒切长片，平均一个青椒纵向切成 3-4 片即可。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [],
+        "text": "大蒜去皮，切成碎末，体积在 2mm x 2mm x 2mm 即可。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "调料 1：拿一个小碗倒入 20ml 油，将大蒜末放入其中。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "sugar",
+          "light_soy",
+          "vinegar",
+          "salt"
+        ],
+        "text": "调料 2：白糖、生抽、醋、盐全部倒入砵（碗）等容器，搅拌。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "将 调料 1 倒入锅中，开火加热 5 成放入青椒，青椒片不要叠在一起，单独成片放置锅中。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "用锅铲不停的按压青椒，合适的时候翻面。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "pepper"
+        ],
+        "text": "翻炒约 2 分钟，待青椒表皮出现褶皱时，倒入 调料 2。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [],
+        "text": "加大火候继续翻炒 30s 后即可出锅盛入盘中。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "虎皮青椒",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-086",
+    "revision": 1,
+    "batch": 2,
+    "name": "陕北熬豆角",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "green_bean",
+        "name": "豆角",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 6,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 6,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 6,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "five_spice",
+        "name": "五香粉",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 6,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 6,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "ginger",
+          "garlic"
+        ],
+        "text": "葱切花，蒜切沫，姜切丝，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "green_bean"
+        ],
+        "text": "豆角去筋，切2-10cm小段，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "potato"
+        ],
+        "text": "土豆去皮，切1cm³小块，备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "tomato"
+        ],
+        "text": "西红柿去皮，切1cm³小块，备用。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [],
+        "text": "辣椒去仔，切0.15cm 宽条，备用。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "ginger",
+          "garlic"
+        ],
+        "text": "起锅烧油(10ml - 15ml)，冒烟后放入葱姜蒜，翻炒至闻到葱姜蒜香味；。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "green_bean"
+        ],
+        "text": "加入豆角，翻炒至变色（青绿色变为翠绿色）；。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "potato"
+        ],
+        "text": "加入土豆块，翻炒 30s；。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "potato"
+        ],
+        "text": "加入热水（水面刚刚漫过菜），盖上锅盖熬至土豆变软（可以用筷子确认）；。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "tomato",
+          "salt",
+          "light_soy",
+          "five_spice",
+          "oyster_sauce"
+        ],
+        "text": "加入西红柿块，加入盐，生抽，蚝油，五香粉，辣椒，熬至西红柿成汁（注意搅拌，防止糊锅）；。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "加入西红柿后开始继续熬制后，需要偶尔翻搅防止糊底"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/陕北熬豆角.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%99%95%E5%8C%97%E7%86%AC%E8%B1%86%E8%A7%92.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "陕北熬豆角",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-087",
+    "revision": 1,
+    "batch": 2,
+    "name": "凉拌莴笋",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "asparagus_lettuce",
+        "name": "莴笋",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "radish",
+        "name": "白萝卜",
+        "amount": 90,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.3,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "片"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 25,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 25,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "asparagus_lettuce",
+          "radish",
+          "salt"
+        ],
+        "text": "莴笋削皮，切小条。萝卜切条，一起放入大碗，加入盐搅拌，放置 10 分钟。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "asparagus_lettuce"
+        ],
+        "text": "放置后的莴笋用水清洗 1-2 遍。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "asparagus_lettuce"
+        ],
+        "text": "起锅烧水，放入莴笋，水煮 1 分钟 捞出，沥干水分，放入大碗。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "asparagus_lettuce",
+          "chili_fresh",
+          "ginger",
+          "oil"
+        ],
+        "text": "起锅烧油，放入姜片、蒜粒、小米椒煸炒 30-45 S ，倒入莴笋中。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "萝卜非必须，只是为了增加菜色",
+      "端盘后，可以根据个人口味，额外增加生抽、白砂糖、香醋、芝麻等佐料",
+      "莴笋条的大小看个人口感决定，但莴笋皮要尽量多削点，不然真的影响口感"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "crisp",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "凉拌莴笋",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-088",
+    "revision": 1,
+    "batch": 2,
+    "name": "蒜蓉炒芹菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 12,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "celery",
+        "name": "芹菜",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "lard",
+        "name": "猪油",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "celery"
+        ],
+        "text": "芹菜摘去大部分叶子，只保留少量嫩叶。如果梗部较粗，纵向剖开一刀使其粗细一致，然后切成不超过 5 cm 的段（约大拇指长度，太长容易卡嗓子）。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "celery"
+        ],
+        "text": "芹菜段入锅前尽可能沥干水分，甩得越干越好。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "lard",
+          "salt"
+        ],
+        "text": "炒锅烧热，放入 15 ml 猪油，油热后先撒入 2 g 盐。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "garlic"
+        ],
+        "text": "放入蒜末，小火炒 10 秒煸香。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "celery"
+        ],
+        "text": "转大火，倒入芹菜段，快速翻炒 30 秒，立即出锅。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "celery"
+        ],
+        "text": "出锅标准：芹菜看起来半生不熟、颜色翠绿、没有炒软塌，这时的口感最脆。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "芹菜选香芹（细梗品种）最佳，口感最脆嫩。普通芹菜也可以，但梗粗的需要纵向切细",
+      "大火快炒是关键，芹菜下锅到出锅不超过 1 分钟。炒久了会变软变蔫，失去脆生的口感",
+      "芹菜下锅前一定要尽量沥干水，水分太多会降低锅温，导致变成「煮」而不是「炒」"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蒜蓉炒芹菜",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-089",
+    "revision": 1,
+    "batch": 2,
+    "name": "凉拌金针菇",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "enoki",
+        "name": "金针菇",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 150,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "sesame_oil",
+        "name": "香油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "chili_oil",
+        "name": "辣椒油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "enoki"
+        ],
+        "text": "将 金针菇 根部切除，用清水冲洗干净，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "将 小葱 洗净，切成葱花，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "garlic"
+        ],
+        "text": "将 大蒜 去皮，切成蒜末，备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [],
+        "text": "锅中加入 1000 ml 饮用水，大火烧开。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "enoki"
+        ],
+        "text": "放入 金针菇，煮 1-2 分钟，至金针菇变软。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "enoki"
+        ],
+        "text": "将 煮好的 金针菇 捞出，沥干水分，放入一个较大的碗中，备用。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "light_soy",
+          "vinegar",
+          "sugar",
+          "sesame_oil"
+        ],
+        "text": "在另一个干净的小碗中，加入 15 ml 生抽，10 ml 醋，3 g 白糖（可选），5 ml 香油（可选）。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "sugar"
+        ],
+        "text": "搅拌均匀，使 白糖 充分溶解，酱汁混合均匀。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "enoki"
+        ],
+        "text": "将制作好的酱汁均匀淋在 金针菇 上。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "chili_oil"
+        ],
+        "text": "根据个人喜好，淋上 5 ml 辣椒油（可选）。"
+      },
+      {
+        "order": 11,
+        "ingredientKeys": [],
+        "text": "用 筷子 轻轻拌匀，即可食用。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "芝麻"
+    ],
+    "tips": [
+      "金针菇焯水时间不宜过长，以免影响口感。",
+      "酱汁的比例可以根据个人口味喜好进行调整。",
+      "如果不喜欢吃辣，可以省略辣椒油。"
+    ],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/凉拌金针菇.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%87%91%E9%92%88%E8%8F%87.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "凉拌金针菇",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-090",
+    "revision": 1,
+    "batch": 2,
+    "name": "蚝油三鲜菇",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "crab_mushroom",
+        "name": "蟹味菇",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 150,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 50,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cooking_wine",
+        "name": "料酒",
+        "amount": 2,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "msg",
+        "name": "鸡精",
+        "amount": 3,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 3,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 350,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 350,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "broccoli",
+        "name": "西蓝花",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "crab_mushroom"
+        ],
+        "text": "蟹味菇、白玉菇 去掉根部泥土，掰散菌朵。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "shiitake"
+        ],
+        "text": "香菇切片（每片厚度 0.5-1 cm，厚点相对薄点更有嚼劲）。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "starch",
+          "water"
+        ],
+        "text": "生粉倒入小碗中，加入 50ml 水，搅拌生粉直至融化没有颗粒（即水淀粉）备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "water",
+          "broccoli"
+        ],
+        "text": "水开，放入西蓝花，清水煮 3 分钟，放入碗中备用。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "crab_mushroom",
+          "shiitake",
+          "salt",
+          "water"
+        ],
+        "text": "洗锅烧开水，加入 5 g 食用盐，倒入蟹味菇、白玉菇、香菇，水煮 1 分钟。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "water"
+        ],
+        "text": "1 分钟后，捞出沥干水分。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "chili_fresh",
+          "pepper",
+          "oil"
+        ],
+        "text": "起锅烧油，待油开始冒小泡，放入姜末、小米辣、菜椒 煸炒 30 S。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "oil",
+          "starch",
+          "light_soy",
+          "msg",
+          "oyster_sauce",
+          "water"
+        ],
+        "text": "倒入三鲜菇，然后依次倒入生抽、蚝油、鸡精，翻炒均匀后，倒入水淀粉。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "cooking_wine",
+          "scallion"
+        ],
+        "text": "中火烧干汁，加入料酒、葱花 出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "豆角、四季豆必须彻底炒熟，避免生食中毒。",
+      "叶菜先洗后切，减少农残和泥沙。",
+      "凉拌菜现做现吃，不常温久放。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蚝油三鲜菇",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-091",
+    "revision": 1,
+    "batch": 2,
+    "name": "菠菜炒鸡蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "spinach",
+        "name": "菠菜",
+        "amount": 350,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 350,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "spinach"
+        ],
+        "text": "菠菜去根，洗净，放在篮子里，焯水。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "热锅，加入 10ml 油。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg",
+          "oil"
+        ],
+        "text": "油热后，倒入鸡蛋液，中火翻炒 15 秒，先煎成蛋饼，然后再用锅铲切成小块。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "关火，将鸡蛋块 盛到盘子中，不要洗锅。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "spinach",
+          "egg",
+          "oil"
+        ],
+        "text": "重新开火，倒入 5ml 油，油热后，放入菠菜，大火 翻炒 15 秒后，倒入鸡蛋块，翻炒均匀。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加入 5g 盐、100ml 饮用水，大火 翻炒 10 秒。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "菠菜炒鸡蛋",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-092",
+    "revision": 1,
+    "batch": 2,
+    "name": "西葫芦炒鸡蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "zucchini",
+        "name": "西葫芦",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 500,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 100,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 100,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 3,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 6,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 6,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "tomato"
+        ],
+        "text": "西红柿洗净，切成小块，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "zucchini"
+        ],
+        "text": "西葫芦洗净，切成边长约为 4cm 的菱形，备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "打三个鸡蛋到碗里，打散搅匀，备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [],
+        "text": "热锅，锅内放入 5ml - 10ml 食用油。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "倒入鸡蛋，保持翻炒至鸡蛋成固体，用锅铲分成小块后盛到碗里，备用。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "tomato"
+        ],
+        "text": "锅内放入 5ml - 10ml 食用油，倒入西红柿，炒至变软。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "zucchini",
+          "salt"
+        ],
+        "text": "倒入西葫芦一起翻炒均匀，放入 6g 食用盐，将火调小然后等待 4 - 5 分钟。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "倒入备用的鸡蛋，中火翻炒 15 秒。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "西葫芦炒鸡蛋",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-093",
+    "revision": 1,
+    "batch": 2,
+    "name": "皮蛋豆腐",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "century_egg",
+        "name": "皮蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 3,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "tofu",
+        "name": "豆腐",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2.5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2.5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sesame_oil",
+        "name": "香油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "chili_oil",
+        "name": "辣椒油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "century_egg"
+        ],
+        "text": "先把皮蛋剥壳，切成四瓣。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "tofu"
+        ],
+        "text": "嫩豆腐切块或者切片放中间。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "light_soy",
+          "sugar",
+          "vinegar",
+          "sesame_oil",
+          "chili_oil"
+        ],
+        "text": "将生抽、白砂糖、醋、香油、辣椒油调成酱汁，淋上去。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "最后可选撒上花生碎、葱花、香菜。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "芝麻",
+      "鸡蛋"
+    ],
+    "tips": [
+      "豆腐先焯水去豆腥味可以去除豆腥味",
+      "皮蛋切瓣时刀上可以抹点香油防止粘刀"
+    ],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/皮蛋豆腐.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "皮蛋豆腐",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-094",
+    "revision": 1,
+    "batch": 2,
+    "name": "包菜炒鸡蛋粉丝",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "cabbage",
+        "name": "包菜",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "bean_thread",
+        "name": "粉丝",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 60,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 0.5,
+          "unit": "根"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "bean_thread"
+        ],
+        "text": "粉丝先用冷水浸泡 1 小时，然后将粉丝放入锅中，加入开水烧至粉丝烫软捞出备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "egg",
+          "salt"
+        ],
+        "text": "鸡蛋打入碗中，加入盐后搅拌 15 秒。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "葱、蒜、辣椒切成小粒备用。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg",
+          "oil"
+        ],
+        "text": "起锅烧油，倒入鸡蛋，打散炒熟盛出。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "oil",
+          "scallion"
+        ],
+        "text": "再倒入油，放入葱、蒜、干辣椒翻炒 8 秒。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "cabbage",
+          "carrot"
+        ],
+        "text": "下胡萝卜、包菜丝儿翻炒 30 秒。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy",
+          "oyster_sauce",
+          "oil",
+          "salt"
+        ],
+        "text": "放调料，生抽 15 ml，老抽 10 ml，蚝油 10 ml，盐 2 克。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "放入之前炒好的鸡蛋，翻炒约 15 秒。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类",
+      "鸡蛋"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "包菜炒鸡蛋粉丝",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-095",
+    "revision": 1,
+    "batch": 2,
+    "name": "凉拌豆腐",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "tofu",
+        "name": "豆腐",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ],
+        "_raw": {
+          "amount": 250,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sesame_oil",
+        "name": "香油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "芝麻"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_oil",
+        "name": "辣椒油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "tofu"
+        ],
+        "text": "将 豆腐 切成 2 cm 见方的小块，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [],
+        "text": "锅中加入 500 ml 饮用水，大火烧开。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "tofu"
+        ],
+        "text": "放入 豆腐 块，煮 1-2 分钟，以去除豆腥味并使豆腐口感更紧实。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "tofu"
+        ],
+        "text": "将 煮好的 豆腐 块捞出，沥干水分，放入碗中，备用。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "将 小葱 洗净，切成葱花，备用。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [],
+        "text": "将 大蒜 去皮，切成蒜末，备用。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "light_soy",
+          "sesame_oil",
+          "vinegar",
+          "sugar"
+        ],
+        "text": "在一个干净的小碗中，加入 15 ml 生抽，5 ml 香油，5 ml 醋（可选），2 g 白糖（可选）。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "sugar"
+        ],
+        "text": "搅拌均匀，使 白糖 充分溶解，酱汁混合均匀。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "tofu"
+        ],
+        "text": "将制作好的酱汁均匀淋在 豆腐 块上。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "chili_oil"
+        ],
+        "text": "根据个人喜好，淋上 5 ml 辣椒油（可选）。"
+      },
+      {
+        "order": 11,
+        "ingredientKeys": [],
+        "text": "用 筷子 或勺子轻轻拌匀，即可食用。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "芝麻"
+    ],
+    "tips": [
+      "制作凉拌豆腐时，建议选用质地较硬的北豆腐或老豆腐，不易碎裂，口感更佳。",
+      "如果喜欢更清淡的口感，可以省略醋和辣椒油。",
+      "酱汁的比例可以根据个人口味进行调整。"
+    ],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/凉拌豆腐.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%B1%86%E8%85%90.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "凉拌豆腐",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-096",
+    "revision": 1,
+    "batch": 2,
+    "name": "金钱蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 4,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 4,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 40,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili_fresh",
+        "name": "小米辣",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "doubanjiang",
+        "name": "豆瓣酱",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "鸡蛋冷水下锅，大火煮开转小火煮 8 分钟。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chili_fresh",
+          "garlic"
+        ],
+        "text": "蒜切沫（粒径不大于 1 mm），线椒和小米辣切小粒（约 2-3 mm）。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "每个熟鸡蛋沿短轴切成体积类似的 4 份。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg",
+          "starch"
+        ],
+        "text": "如果打算沾淀粉，每片鸡蛋粘上淀粉，抖掉多余的淀粉。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "egg",
+          "starch"
+        ],
+        "text": "锅内放入 25 ml 油（如果不沾淀粉，放 20 ml），放入熟鸡蛋片。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "starch"
+        ],
+        "text": "煎至微焦黄后，补 10 ml 油（如果不沾淀粉，补 10 ml），翻面。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "chili_fresh",
+          "garlic"
+        ],
+        "text": "第二面微黄后，加入线椒、小米辣、蒜末煎制约一分钟，翻面。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "doubanjiang"
+        ],
+        "text": "接着加豆瓣酱煎制约几十秒，翻面。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "light_soy",
+          "sugar"
+        ],
+        "text": "生抽、耗油、糖调成汁，轻轻颠锅后即可出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鸡蛋"
+    ],
+    "tips": [
+      "原汁原味的做法建议放 15 g，不能吃辣的减少到 6 g，还可以剔除辣椒籽",
+      "推荐使用不粘锅，使用不粘锅时初次放油可以减少 5 ml",
+      "应确保鸡蛋剥皮时已经完全凝固"
+    ],
+    "safetyNotes": [
+      "蛋类做全熟，老人儿童不吃溏心蛋。",
+      "豆制品当天吃完，发黏发酸就丢掉。",
+      "煎炸时油温不要过高，避免外焦内生。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/vegetable_dish/金钱蛋.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%87%91%E9%92%B1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "金钱蛋",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-097",
+    "revision": 1,
+    "batch": 2,
+    "name": "可乐炒饭",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "大米",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "cola",
+        "name": "可乐",
+        "amount": 160,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 160,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 3,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 25,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 25,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 7.5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 7.5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "doubanjiang",
+        "name": "豆瓣酱",
+        "amount": 7.5,
+        "unit": "g",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 7.5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oyster_sauce",
+        "name": "蚝油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "甲壳类"
+        ],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "pepper_powder",
+        "name": "白胡椒粉",
+        "amount": 1,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "egg",
+          "oil"
+        ],
+        "text": "将锅烧热后，加入 25 ml 油，放两个鸡蛋，煎至底部完全凝固。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "关火，将鸡蛋取出，剪成 2-5 cm² 的小块后放回锅中（也可以直接用锅铲铲碎）。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "cola",
+          "oil",
+          "light_soy",
+          "dark_soy",
+          "doubanjiang",
+          "oyster_sauce"
+        ],
+        "text": "重新开火，倒入可乐、生抽、老抽、豆瓣酱、蚝油，搅拌均匀。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "rice"
+        ],
+        "text": "加热到锅内液体剩 1/3，倒入米饭和火腿肠翻炒。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "翻炒均匀后，改小火，锅内食物中心挖一个洞，打入 1 个鸡蛋，盖上锅盖，焖 2 分钟。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "egg",
+          "scallion",
+          "pepper_powder"
+        ],
+        "text": "开盖翻炒至第三颗鸡蛋熟透，撒上葱花和胡椒粉，出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类",
+      "鸡蛋"
+    ],
+    "tips": [
+      "含糖可乐口感更好",
+      "如果喜欢干一点，多炒一会儿",
+      "如果嫌麻烦，可以在第一步直接放 3 个鸡蛋，取消挖洞打另一个鸡蛋的步骤"
+    ],
+    "safetyNotes": [
+      "剩饭剩面冷藏保存，复热要彻底。",
+      "面食煮透无硬芯，米饭蒸熟不夹生。",
+      "拌面拌饭的酱料现调现用。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/staple/可乐炒饭.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E5%8F%AF%E4%B9%90%E7%82%92%E9%A5%AD.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "可乐炒饭",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-098",
+    "revision": 1,
+    "batch": 2,
+    "name": "蛋包饭",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 2,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "rice",
+        "name": "大米",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 200,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "tomato_paste",
+        "name": "番茄酱",
+        "amount": 20,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "milk",
+        "name": "牛奶",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "奶类"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "onion",
+          "carrot"
+        ],
+        "text": "洋葱、胡萝卜、火腿肠或鸡胸肉切成小丁，备用。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "热锅，锅中倒入 10ml 食用油，等待 10 秒加热。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "onion",
+          "carrot"
+        ],
+        "text": "先放入洋葱丁翻炒 1 分钟，出香味后加入胡萝卜、玉米粒、青豆继续翻炒 2 分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [],
+        "text": "加入火腿肠或鸡胸肉丁，炒至变色。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "rice",
+          "tomato_paste"
+        ],
+        "text": "加入米饭炒散后，加入番茄酱 20ml，翻炒均匀，炒饭完成，盛出备用。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "egg",
+          "milk"
+        ],
+        "text": "鸡蛋打散，加入 10ml 牛奶搅匀。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "egg",
+          "oil"
+        ],
+        "text": "锅中放入 5ml 食用油，倒入蛋液，轻晃锅底让蛋液均匀铺满锅面。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "用小火加热，待蛋液表面半熟状态时，将炒饭放入蛋液中央。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "egg",
+          "rice"
+        ],
+        "text": "用铲子将蛋皮折叠包住米饭，形成椭圆形状。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "tomato_paste"
+        ],
+        "text": "用锅铲轻轻推至盘中，整理外形，可在表面挤上少量番茄酱装饰。"
+      }
+    ],
+    "allergens": [
+      "奶类",
+      "鸡蛋"
+    ],
+    "tips": [
+      "炒饭用隔夜饭不易粘锅，口感更好。",
+      "打蛋时加入牛奶可以让蛋皮更加嫩滑。",
+      "操作蛋皮时火力需小，避免底部焦糊。"
+    ],
+    "safetyNotes": [
+      "剩饭剩面冷藏保存，复热要彻底。",
+      "面食煮透无硬芯，米饭蒸熟不夹生。",
+      "拌面拌饭的酱料现调现用。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/staple/蛋包饭.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "蛋包饭",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-099",
+    "revision": 1,
+    "batch": 2,
+    "name": "陕西油泼面",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "noodle",
+        "name": "小麦挂面",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 400,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 2,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 1,
+          "unit": "根"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 30,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 75,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "chili",
+        "name": "干辣椒",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 45,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 5,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "pakchoi",
+        "name": "小油菜",
+        "amount": 50,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "bean_sprout",
+        "name": "豆芽",
+        "amount": 50,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 50,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [],
+        "text": "扯面的话，用擀面杖（没有擀面杖，用手也行）上下两边轻压，两手拽住左侧和右侧两端，轻轻拉开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "scallion",
+          "garlic"
+        ],
+        "text": "葱切成葱花，蒜切成蒜末备用。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pakchoi",
+          "bean_sprout"
+        ],
+        "text": "青菜洗净，豆芽洗净备用（如使用）。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "锅中加入足量清水，大火烧开后加入 1g 盐。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "noodle"
+        ],
+        "text": "放入面条，用筷子轻轻搅动防止粘连，煮至面条浮起后再煮 1-2 分钟。"
+      },
+      {
+        "order": 6,
+        "ingredientKeys": [
+          "pakchoi",
+          "bean_sprout"
+        ],
+        "text": "在煮面的最后 1 分钟，放入青菜和豆芽焯水。"
+      },
+      {
+        "order": 7,
+        "ingredientKeys": [
+          "noodle",
+          "pakchoi",
+          "bean_sprout"
+        ],
+        "text": "将煮好的面条和青菜、豆芽捞出，沥干水分后放入碗中。"
+      },
+      {
+        "order": 8,
+        "ingredientKeys": [
+          "noodle",
+          "scallion",
+          "garlic",
+          "chili",
+          "light_soy",
+          "vinegar"
+        ],
+        "text": "在面条上依次加入生抽、香醋、葱花、蒜末和干辣椒面, 也可放点芝麻。"
+      },
+      {
+        "order": 9,
+        "ingredientKeys": [
+          "oil"
+        ],
+        "text": "炒锅中倒入食用油，同时放入花椒、八角、桂皮、香叶（如使用），小火炸出香味后捞出香料。"
+      },
+      {
+        "order": 10,
+        "ingredientKeys": [
+          "chili",
+          "oil"
+        ],
+        "text": "待油温升至七成热（微微冒烟）时，迅速均匀地泼在碗中的干辣椒面上，听到“滋啦”声即可。"
+      },
+      {
+        "order": 11,
+        "ingredientKeys": [
+          "noodle"
+        ],
+        "text": "用筷子将所有调料和面条充分拌匀即可食用。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [],
+    "safetyNotes": [
+      "剩饭剩面冷藏保存，复热要彻底。",
+      "面食煮透无硬芯，米饭蒸熟不夹生。",
+      "拌面拌饭的酱料现调现用。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/staple/陕西油泼面/陕西油泼面.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "medium",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "陕西油泼面",
+        "relation": "做法参考"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-100",
+    "revision": 1,
+    "batch": 2,
+    "name": "肉蛋盖饭",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "大米",
+        "amount": 240,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 240,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 4,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ],
+        "_raw": {
+          "amount": 4,
+          "unit": "个"
+        }
+      },
+      {
+        "key": "pork_mince",
+        "name": "猪肉末",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 300,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 10,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 25,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ],
+        "_raw": {
+          "amount": 25,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "米醋",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 20,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 10,
+          "unit": "g"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": [],
+        "_raw": {
+          "amount": 30,
+          "unit": "ml"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 15,
+        "unit": "g",
+        "allergens": [],
+        "_raw": {
+          "amount": 15,
+          "unit": "g"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "rice"
+        ],
+        "text": "煮好米饭，通常使用买米赠送的量杯，一杯米 240g。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_mince"
+        ],
+        "text": "放入肉馅，调中火煎至两面微焦。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "将鸡蛋打入锅中，不要打散，盖上锅盖。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "dark_soy",
+          "light_soy",
+          "vinegar",
+          "scallion",
+          "oil",
+          "sugar"
+        ],
+        "text": "调一个碗汁，碗中放入计算中的对应数量的老抽，生抽，醋，糖，红葱油，搅拌均匀。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [],
+        "text": "打开锅盖，将碗汁倒入锅中，等待三分钟。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鸡蛋"
+    ],
+    "tips": [
+      "如果喜欢甜口可以增加 10g 糖",
+      "请务必保证做完饭后关掉燃气设备以免发生危险"
+    ],
+    "safetyNotes": [
+      "剩饭剩面冷藏保存，复热要彻底。",
+      "面食煮透无硬芯，米饭蒸熟不夹生。",
+      "拌面拌饭的酱料现调现用。"
+    ],
+    "source": {
+      "kind": "repository",
+      "reference": "Anduin2017/HowToCook dishes/staple/肉蛋盖饭.md",
+      "license": "MIT",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582"
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "texture": "soft",
+    "spiceLevel": 0,
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%82%89%E8%9B%8B%E7%9B%96%E9%A5%AD.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "肉蛋盖饭",
+        "relation": "做法参考"
+      }
+    ]
   }
 ]

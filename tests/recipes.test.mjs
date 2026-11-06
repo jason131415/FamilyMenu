@@ -44,3 +44,35 @@ test('试做旧版本不能通过新版，批次配额必须满足',()=>{
   assert.ok(errors.some(e=>e.includes('试做')))
   assert.ok(errors.some(e=>e.includes('配额')))
 })
+
+test('实际目录按批次配额排布，id 连续，新增批次不与前批重名',async()=>{
+  const catalog=JSON.parse(await readFile(new URL('../data/catalog/recipes.json',import.meta.url),'utf8'))
+  assert.equal(catalog.length%50,0,'目录须按50道一批')
+  const batchCount=catalog.length/50
+  for(let b=0;b<batchCount;b++){
+    const part=catalog.slice(b*50,(b+1)*50)
+    assert.ok(part.every(r=>r.batch===b+1),`第${b+1}批 batch 字段不连续`)
+    categories.forEach((category,c)=>{
+      assert.equal(part.filter(r=>r.category===category).length,quotas[b][c],`第${b+1}批${category}配额不符`)
+    })
+  }
+  const expectedId=i=>`fm-${String(i+1).padStart(3,'0')}`
+  assert.deepEqual([...catalog.map(r=>r.id)].sort(),catalog.map((_,i)=>expectedId(i)),'id 须覆盖 fm-001 起的连续编号')
+  assert.equal(new Set(catalog.map(r=>r.name)).size,catalog.length,'菜名不可重复')
+  // 首批 50 道没有显式 spiceLevel，按原料判断（青椒不算辣）；第二批起逐道写死 0/1。
+  assert.ok(catalog.every(r=>r.spiceLevel===undefined||r.spiceLevel===0||r.spiceLevel===1),'辣度只能是0或1')
+  assert.ok(catalog.filter(r=>r.batch===2).every(r=>r.spiceLevel===0||r.spiceLevel===1),'第二批必须标明辣度')
+})
+
+test('第二批每道都有可下厨的完整度',async()=>{
+  const catalog=JSON.parse(await readFile(new URL('../data/catalog/recipes.json',import.meta.url),'utf8'))
+  const batch2=catalog.filter(r=>r.batch===2)
+  assert.equal(batch2.length,50)
+  for(const r of batch2){
+    assert.ok(r.ingredients.length>=4,`${r.name} 食材不足4样`)
+    assert.ok(r.steps.length>=4&&r.steps.length<=12,`${r.name} 步骤须在4–12步`)
+    const used=new Set(r.steps.flatMap(s=>s.ingredientKeys||[]))
+    r.ingredients.forEach(i=>assert.ok(used.has(i.key),`${r.name} 的${i.name}没写进任何步骤`))
+    assert.ok(r.ingredients.some(i=>!['g','ml'].includes(i.unit)||i.amount>=80),`${r.name} 看不出主料`)
+  }
+})

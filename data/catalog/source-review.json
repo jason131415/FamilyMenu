@@ -2,133 +2,69 @@
   "schemaVersion": 1,
   "reviewedAt": "2026-11-06",
   "method": "source-crosscheck-and-editorial-review-by-AI",
-  "recipeCount": 57,
-  "recipeSha256Lf": "35859bdd709cefe20b12ed534174744d476710be7b46818bf2e6193cea764b96",
+  "recipeCount": 100,
+  "recipeSha256Lf": "b0234b4cccb7232d21e8acb9bd27e5535c72b7d74865c782e306fdb64ee693e6",
   "referenceRepository": "Anduin2017/HowToCook",
   "referenceCommit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
   "referenceLicense": "Unlicense",
   "fetchedReferenceCount": 50,
-  "usedReferenceCount": 50,
+  "usedReferenceCount": 86,
   "references": [
     {
-      "name": "香干肉丝",
-      "path": "dishes/meat_dish/香干肉丝.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%82%89%E4%B8%9D.md",
+      "name": "白灼虾",
+      "path": "dishes/aquatic/白灼虾/白灼虾.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "90c0120ea8d84270c4c1f3a9626091a6eabe9fb9b5a4d423c127aaa716ad91b5",
-      "chars": 846
+      "sha256": "6296adcbaaeb2ecd0280c60b22c91d1c4a97b888791320942e4787b9d58f9b43",
+      "chars": 757
     },
     {
-      "name": "西红柿土豆炖牛肉",
-      "path": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89.md",
+      "name": "鳊鱼炖豆腐",
+      "path": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "4455842b432b3149c37727b5c58c7faa0f34ed197b5acd8353a5de18cc83c09b",
-      "chars": 1276
+      "sha256": "9251244cee7014524ffbfc0426d47b2f16cdde8d4881e54e3cae4522629715a1",
+      "chars": 901
     },
     {
-      "name": "简易红烧肉",
-      "path": "dishes/meat_dish/红烧肉/简易红烧肉.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E7%AE%80%E6%98%93%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "name": "蛏抱蛋",
+      "path": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E8%9B%8F%E6%8A%B1%E8%9B%8B/%E8%9B%8F%E6%8A%B1%E8%9B%8B.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "b268ceba9cb9a1a3bdab365e060a29badd34589aab8d2a54c80bc9c9baf42447",
-      "chars": 1205
+      "sha256": "328e71351946eb93ba64dbf49021639bf66aacbb495755c97f9ce8d824d6b962",
+      "chars": 660
     },
     {
-      "name": "黑椒牛柳",
-      "path": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.md",
+      "name": "干煎阿根廷红虾",
+      "path": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "fd7eda5bb2548cbbdf388b11983d95484492f3c0a1765165ddf2d552e24eabad",
-      "chars": 1003
+      "sha256": "c60def01e423f49c3f242031b1b1d389e0bf69cb38cdb2b6dd59b350768ab30b",
+      "chars": 914
     },
     {
-      "name": "瘦肉土豆片",
-      "path": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87.md",
+      "name": "红烧鱼",
+      "path": "dishes/aquatic/红烧鱼.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B1%BC.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "0ec7cf74e5ee4602413adeaa9dff718f6ed791bc540baa7cc9d1a1670150e789",
-      "chars": 706
+      "sha256": "1697e99fcdeefac939c8e9473e44d1deee82cf9baf8dd4a9d86953e685579c83",
+      "chars": 1032
     },
     {
-      "name": "洋葱炒猪肉",
-      "path": "dishes/meat_dish/洋葱炒猪肉.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E7%8C%AA%E8%82%89.md",
+      "name": "黄油煎虾",
+      "path": "dishes/aquatic/黄油煎虾/黄油煎虾.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "8e1d7319527b7365b2d0af4f283631719e9490b1de929c1106de3ad8c1c2cc0f",
-      "chars": 699
+      "sha256": "fc48a45b812cdf4c9e5d4fde7675ae15dffc552af9de685440f480c6669be3d5",
+      "chars": 705
     },
     {
-      "name": "土豆炖排骨",
-      "path": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.md",
+      "name": "鲤鱼炖白菜",
+      "path": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "ad7bd69ee4c653f6261ae637f5584030d52daaf18d207751ae26238a641b2da2",
-      "chars": 1921
-    },
-    {
-      "name": "香干芹菜炒肉",
-      "path": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "fcdae4756f703173e37f67a691484e1aea6d38dd0a566fb32fc9c17b0efc776d",
-      "chars": 910
-    },
-    {
-      "name": "肉饼炖蛋",
-      "path": "dishes/meat_dish/肉饼炖蛋.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%82%89%E9%A5%BC%E7%82%96%E8%9B%8B.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "063e9b28e531b0425f9d1697104d908ac90db2089c03a20732ef234041662788",
-      "chars": 481
-    },
-    {
-      "name": "可乐鸡翅",
-      "path": "dishes/meat_dish/可乐鸡翅.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "1e4b0a32130955be99a966467200076a985b0bd031e2853e0879991ec961aaf0",
-      "chars": 863
-    },
-    {
-      "name": "黄焖鸡",
-      "path": "dishes/meat_dish/黄焖鸡.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "909878504241bc83719abc44e25a4f32ceb2703f3308735ff3ac5b8d72b45c12",
-      "chars": 893
-    },
-    {
-      "name": "香菇滑鸡",
-      "path": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "66da8a01df33280d8eebad66d613f55293cb6d1826a4b771b6071d7f1ce1b859",
-      "chars": 925
-    },
-    {
-      "name": "新疆大盘鸡",
-      "path": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "d74bbe97c0199fccafd9f09831666735118aa3f47045c5c31bb3116630e08e4d",
-      "chars": 975
-    },
-    {
-      "name": "宫保鸡丁",
-      "path": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "c44371612f01646a0395f7f9e0ef1a6dab6592992f9c1a80ae7d2b0550d6a5ee",
-      "chars": 1976
-    },
-    {
-      "name": "啤酒鸭",
-      "path": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "f0af11c89a037641d7576d28ed77ea135f8623118bc497b6675b1c8439615251",
-      "chars": 746
+      "sha256": "d8296a55129d022054f274f45f296ffb4294133116160b0398cae535472dc203",
+      "chars": 782
     },
     {
       "name": "清蒸鲈鱼",
@@ -155,14 +91,6 @@
       "chars": 439
     },
     {
-      "name": "蒜蓉西兰花",
-      "path": "dishes/vegetable_dish/蒜蓉西兰花.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E8%A5%BF%E5%85%B0%E8%8A%B1.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "59a8c2a875182a8a59dd253e58a7c26c66fb03448891bb025ec0189e4baab940",
-      "chars": 700
-    },
-    {
       "name": "油焖大虾",
       "path": "dishes/aquatic/油焖大虾/油焖大虾.md",
       "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.md",
@@ -171,148 +99,12 @@
       "chars": 774
     },
     {
-      "name": "鳊鱼炖豆腐",
-      "path": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.md",
+      "name": "宫保鸡丁",
+      "path": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "9251244cee7014524ffbfc0426d47b2f16cdde8d4881e54e3cae4522629715a1",
-      "chars": 901
-    },
-    {
-      "name": "蚝油生菜",
-      "path": "dishes/vegetable_dish/蚝油生菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E7%94%9F%E8%8F%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "57b98c706328b39991f03f7694baff06d8ca0b5bbd2fd5921a99cec9c3493ab6",
-      "chars": 699
-    },
-    {
-      "name": "手撕包菜",
-      "path": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "47368bd94f44883f9b2bfc8dac2b8a5378f9ec466d26001ca9383cff71e23a4b",
-      "chars": 910
-    },
-    {
-      "name": "酸辣土豆丝",
-      "path": "dishes/vegetable_dish/酸辣土豆丝.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "c6bf903ae1c79e1089f32bffb79a14dd4d2bea58d1a2f90330f164b0b4f3f3cb",
-      "chars": 674
-    },
-    {
-      "name": "炒青菜",
-      "path": "dishes/vegetable_dish/炒青菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%82%92%E9%9D%92%E8%8F%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "3196880e12a33d0c331c4a0634d2a83b48c59331750c034eaead2dac1bf5c2e8",
-      "chars": 566
-    },
-    {
-      "name": "菠菜炒鸡蛋",
-      "path": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "5f9053270d84462f8006f3bb69a9132d7c3d4f46497d39f6f31cb312c70e1bf7",
-      "chars": 554
-    },
-    {
-      "name": "西葫芦炒鸡蛋",
-      "path": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "84c063778e12767e012fe968536af526e75645750b33e20df7aa9f05246c5302",
-      "chars": 629
-    },
-    {
-      "name": "清蒸南瓜",
-      "path": "dishes/vegetable_dish/清蒸南瓜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B8%85%E8%92%B8%E5%8D%97%E7%93%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "00708225f67ba4aa10a61b7ea3885487f63bc0b9d4e6d01afa57325bb05d495f",
-      "chars": 607
-    },
-    {
-      "name": "清炒花菜",
-      "path": "dishes/vegetable_dish/清炒花菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B8%85%E7%82%92%E8%8A%B1%E8%8F%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "6aaba881967c8fda670a70bcf54bf2047d60c597eb671b27670385f8d4b03a8a",
-      "chars": 709
-    },
-    {
-      "name": "西红柿炒鸡蛋",
-      "path": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%82%92%E9%B8%A1%E8%9B%8B.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "6ef54c60c7701866ba212e3e7cbc19a2d84c109e142824084d1f467dc701dc2f",
-      "chars": 972
-    },
-    {
-      "name": "鸡蛋火腿炒黄瓜",
-      "path": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%81%AB%E8%85%BF%E7%82%92%E9%BB%84%E7%93%9C.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "aed1ca323c2ef072dfb82bd7bffd4e3289d69222bbeb416f636c59b62924dd7e",
-      "chars": 691
-    },
-    {
-      "name": "鸡蛋羹",
-      "path": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "315fa22701bdabd3a35de3546f3f3a08fe325ff75b5dc70c1f519d5e8254d248",
-      "chars": 1017
-    },
-    {
-      "name": "葱煎豆腐",
-      "path": "dishes/vegetable_dish/葱煎豆腐.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%91%B1%E7%85%8E%E8%B1%86%E8%85%90.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "e9be582d6f84daf9c638c2b3f6fe238c28eea106ff4f69a2d4c568d4aa2bf811",
-      "chars": 664
-    },
-    {
-      "name": "西红柿豆腐汤羹",
-      "path": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "d4d41279075a56094a4e3ef1dcf5db1db68c04f80a9871a25fbf58af6e54c88d",
-      "chars": 562
-    },
-    {
-      "name": "麻婆豆腐",
-      "path": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "11547a2586819cd712ccd275aebf7318a724e2bb5d47d10f5f0e6fa71735ba3d",
-      "chars": 899
-    },
-    {
-      "name": "紫菜蛋花汤",
-      "path": "dishes/soup/紫菜蛋花汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "8b83438660e9d15b9658644b4b9c8d16eecf1207cf33ac7e2fd526aa3f760020",
-      "chars": 546
-    },
-    {
-      "name": "玉米排骨汤",
-      "path": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "8358b596b156a615ca980b74754c673f43e9ea2d18e6561037941ff1e8aa85ac",
-      "chars": 832
-    },
-    {
-      "name": "西红柿鸡蛋汤",
-      "path": "dishes/soup/西红柿鸡蛋汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%B1%A4.md",
-      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "27692a58fc1659aee6d67ce67bf5cfebf114b12540370ba2a2ef9950a5dd5bc5",
-      "chars": 569
+      "sha256": "c44371612f01646a0395f7f9e0ef1a6dab6592992f9c1a80ae7d2b0550d6a5ee",
+      "chars": 1976
     },
     {
       "name": "广式萝卜牛腩",
@@ -323,60 +115,220 @@
       "chars": 838
     },
     {
-      "name": "山药南瓜炖鸡汤",
-      "path": "dishes/soup/山药南瓜炖鸡汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%B1%B1%E8%8D%AF%E5%8D%97%E7%93%9C%E7%82%96%E9%B8%A1%E6%B1%A4.md",
+      "name": "黑椒牛柳",
+      "path": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "301fc76b507ef7ee811a003896045afa0c6c107988f44c063d85a227e603a011",
-      "chars": 595
+      "sha256": "fd7eda5bb2548cbbdf388b11983d95484492f3c0a1765165ddf2d552e24eabad",
+      "chars": 1003
     },
     {
-      "name": "蛋炒饭",
-      "path": "dishes/staple/蛋炒饭.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%9B%8B%E7%82%92%E9%A5%AD.md",
+      "name": "简易红烧肉",
+      "path": "dishes/meat_dish/红烧肉/简易红烧肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E7%AE%80%E6%98%93%E7%BA%A2%E7%83%A7%E8%82%89.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "4b061d24b4e8c6a3dd3791f84de5303b3ff38ab41f8560c5226d76a3e56554e1",
-      "chars": 1096
+      "sha256": "b268ceba9cb9a1a3bdab365e060a29badd34589aab8d2a54c80bc9c9baf42447",
+      "chars": 1205
     },
     {
-      "name": "葱油拌面",
-      "path": "dishes/staple/葱油拌面.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+      "name": "黄焖鸡",
+      "path": "dishes/meat_dish/黄焖鸡.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "353b5c30fed110a891282bb890f5690d3a09dcb97edfdee8b67a06dd250a2c5a",
-      "chars": 978
+      "sha256": "909878504241bc83719abc44e25a4f32ceb2703f3308735ff3ac5b8d72b45c12",
+      "chars": 893
     },
     {
-      "name": "电饭煲蒸米饭",
-      "path": "dishes/staple/米饭/电饭煲蒸米饭.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E7%B1%B3%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E8%92%B8%E7%B1%B3%E9%A5%AD.md",
+      "name": "姜炒鸡",
+      "path": "dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "f65532dde2c9b84f1ba5d5c9e66ad1f2f9be06ed48797c13b64ad4e1f4b5b6ad",
-      "chars": 702
+      "sha256": "08edc8550ace0dac55a00228d2c175e52f43770dfacc8e71096d4b05ac09e5d3",
+      "chars": 670
     },
     {
-      "name": "水油焖蔬菜",
-      "path": "dishes/vegetable_dish/水油焖蔬菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B0%B4%E6%B2%B9%E7%84%96%E8%94%AC%E8%8F%9C.md",
+      "name": "姜葱捞鸡",
+      "path": "dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "385b0c02d500dd38b124f6a5a0c789f3316d2db1b076f4d9c93ee344ec818848",
-      "chars": 518
+      "sha256": "cf54de8a4ba26efcd84a9c549758cec1ded911a0193ea553e87042475021dcf0",
+      "chars": 677
     },
     {
-      "name": "金针菇汤",
-      "path": "dishes/soup/金针菇汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md",
+      "name": "酱排骨",
+      "path": "dishes/meat_dish/酱排骨/酱排骨.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/%E9%85%B1%E6%8E%92%E9%AA%A8.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "b68d4c0b7410c0e649006006ea17c8b094d31592515474780ac02d4fb39a6100",
-      "chars": 511
+      "sha256": "58ad1b84b77ffde771670a23df17cba1eacaba7114902a69e1d00725d1a9f941",
+      "chars": 732
     },
     {
-      "name": "勾芡香菇汤",
-      "path": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+      "name": "可乐鸡翅",
+      "path": "dishes/meat_dish/可乐鸡翅.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "b4358b1495e95703a0b5d9ded54ef7ec765e5e90931ad56179a149ed0f900fd1",
-      "chars": 674
+      "sha256": "1e4b0a32130955be99a966467200076a985b0bd031e2853e0879991ec961aaf0",
+      "chars": 863
+    },
+    {
+      "name": "麻婆豆腐",
+      "path": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "11547a2586819cd712ccd275aebf7318a724e2bb5d47d10f5f0e6fa71735ba3d",
+      "chars": 899
+    },
+    {
+      "name": "蚂蚁上树",
+      "path": "dishes/meat_dish/蚂蚁上树.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "547feef7fc58df68756bac4e753ef9519e6f23426b734a90252f3f5cb4184e7e",
+      "chars": 749
+    },
+    {
+      "name": "梅菜扣肉",
+      "path": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "e104b5fee4a148c929a628bb14a86f79b658595d325613aa1f2da616916da937",
+      "chars": 928
+    },
+    {
+      "name": "啤酒鸭",
+      "path": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "f0af11c89a037641d7576d28ed77ea135f8623118bc497b6675b1c8439615251",
+      "chars": 746
+    },
+    {
+      "name": "肉饼炖蛋",
+      "path": "dishes/meat_dish/肉饼炖蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%82%89%E9%A5%BC%E7%82%96%E8%9B%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "063e9b28e531b0425f9d1697104d908ac90db2089c03a20732ef234041662788",
+      "chars": 481
+    },
+    {
+      "name": "山西过油肉",
+      "path": "dishes/meat_dish/山西过油肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B1%B1%E8%A5%BF%E8%BF%87%E6%B2%B9%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "d4bfb0aea9760e17a040d539de124356f4d57e30d9576a1af01ff61ac9d22352",
+      "chars": 798
+    },
+    {
+      "name": "瘦肉土豆片",
+      "path": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "0ec7cf74e5ee4602413adeaa9dff718f6ed791bc540baa7cc9d1a1670150e789",
+      "chars": 706
+    },
+    {
+      "name": "蒜苔炒肉丝",
+      "path": "dishes/meat_dish/蒜苔炒肉末.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%92%9C%E8%8B%94%E7%82%92%E8%82%89%E6%9C%AB.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "8bfcca2a4b34cd1e68588c9d2433dc9fb01813f24d73dd391f7bb7d05437b154",
+      "chars": 659
+    },
+    {
+      "name": "糖醋里脊",
+      "path": "dishes/meat_dish/糖醋里脊.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%B3%96%E9%86%8B%E9%87%8C%E8%84%8A.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "bd9f201630fd9394f6620cabadd621b73be163125c03e8c1bb3dced901f873b5",
+      "chars": 975
+    },
+    {
+      "name": "土豆炖排骨",
+      "path": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "ad7bd69ee4c653f6261ae637f5584030d52daaf18d207751ae26238a641b2da2",
+      "chars": 1921
+    },
+    {
+      "name": "西红柿土豆炖牛肉",
+      "path": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "4455842b432b3149c37727b5c58c7faa0f34ed197b5acd8353a5de18cc83c09b",
+      "chars": 1276
+    },
+    {
+      "name": "香干芹菜炒肉",
+      "path": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "fcdae4756f703173e37f67a691484e1aea6d38dd0a566fb32fc9c17b0efc776d",
+      "chars": 910
+    },
+    {
+      "name": "香干肉丝",
+      "path": "dishes/meat_dish/香干肉丝.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%82%89%E4%B8%9D.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "90c0120ea8d84270c4c1f3a9626091a6eabe9fb9b5a4d423c127aaa716ad91b5",
+      "chars": 846
+    },
+    {
+      "name": "香菇滑鸡",
+      "path": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "66da8a01df33280d8eebad66d613f55293cb6d1826a4b771b6071d7f1ce1b859",
+      "chars": 925
+    },
+    {
+      "name": "香辣鸡爪煲",
+      "path": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "a17ba665e415af6a9559d8ac4b35fdfe1c45830ccc5af52fa4eaf219f6e8e87f",
+      "chars": 711
+    },
+    {
+      "name": "小炒肉",
+      "path": "dishes/meat_dish/小炒肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%82%92%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "020664019cc79e82f8619b8e5cdc66c39aa83abc83ff6bdbec22a767a68842c6",
+      "chars": 653
+    },
+    {
+      "name": "小米辣炒肉",
+      "path": "dishes/meat_dish/小米辣炒肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%B1%B3%E8%BE%A3%E7%82%92%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "8bd75d7ec3191a2e2de137f1dfdd9064af65b2249ce6fdc9ac691235baa0ded8",
+      "chars": 613
+    },
+    {
+      "name": "新疆大盘鸡",
+      "path": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "d74bbe97c0199fccafd9f09831666735118aa3f47045c5c31bb3116630e08e4d",
+      "chars": 975
+    },
+    {
+      "name": "洋葱炒猪肉",
+      "path": "dishes/meat_dish/洋葱炒猪肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E7%8C%AA%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "8e1d7319527b7365b2d0af4f283631719e9490b1de929c1106de3ad8c1c2cc0f",
+      "chars": 699
+    },
+    {
+      "name": "孜然牛肉",
+      "path": "dishes/meat_dish/孜然牛肉.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AD%9C%E7%84%B6%E7%89%9B%E8%82%89.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "39cffa3035ca2f2094cb09436216e1289753903a2d64c91d85cb336a0cd9adb5",
+      "chars": 799
     },
     {
       "name": "白萝卜丝清汤",
@@ -387,12 +339,20 @@
       "chars": 608
     },
     {
-      "name": "上汤娃娃菜",
-      "path": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+      "name": "勾芡香菇汤",
+      "path": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "3f78058f94d453648d94822db0384aafcb2b24736d8d6f4d60189fc6b21643db",
-      "chars": 731
+      "sha256": "b4358b1495e95703a0b5d9ded54ef7ec765e5e90931ad56179a149ed0f900fd1",
+      "chars": 674
+    },
+    {
+      "name": "金针菇汤",
+      "path": "dishes/soup/金针菇汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "b68d4c0b7410c0e649006006ea17c8b094d31592515474780ac02d4fb39a6100",
+      "chars": 511
     },
     {
       "name": "罗宋汤",
@@ -403,12 +363,340 @@
       "chars": 952
     },
     {
-      "name": "白灼虾",
-      "path": "dishes/aquatic/白灼虾/白灼虾.md",
-      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+      "name": "山药南瓜炖鸡汤",
+      "path": "dishes/soup/山药南瓜炖鸡汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%B1%B1%E8%8D%AF%E5%8D%97%E7%93%9C%E7%82%96%E9%B8%A1%E6%B1%A4.md",
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
-      "sha256": "6296adcbaaeb2ecd0280c60b22c91d1c4a97b888791320942e4787b9d58f9b43",
-      "chars": 757
+      "sha256": "301fc76b507ef7ee811a003896045afa0c6c107988f44c063d85a227e603a011",
+      "chars": 595
+    },
+    {
+      "name": "西红柿鸡蛋汤",
+      "path": "dishes/soup/西红柿鸡蛋汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "27692a58fc1659aee6d67ce67bf5cfebf114b12540370ba2a2ef9950a5dd5bc5",
+      "chars": 569
+    },
+    {
+      "name": "玉米排骨汤",
+      "path": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "8358b596b156a615ca980b74754c673f43e9ea2d18e6561037941ff1e8aa85ac",
+      "chars": 832
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "path": "dishes/soup/紫菜蛋花汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "8b83438660e9d15b9658644b4b9c8d16eecf1207cf33ac7e2fd526aa3f760020",
+      "chars": 546
+    },
+    {
+      "name": "葱油拌面",
+      "path": "dishes/staple/葱油拌面.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "353b5c30fed110a891282bb890f5690d3a09dcb97edfdee8b67a06dd250a2c5a",
+      "chars": 978
+    },
+    {
+      "name": "蛋包饭",
+      "path": "dishes/staple/蛋包饭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "0bb9649672e61e8de3e9d50f1978e22619922de18e8ea4daa377a9ef07db969a",
+      "chars": 847
+    },
+    {
+      "name": "蛋炒饭",
+      "path": "dishes/staple/蛋炒饭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%9B%8B%E7%82%92%E9%A5%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "4b061d24b4e8c6a3dd3791f84de5303b3ff38ab41f8560c5226d76a3e56554e1",
+      "chars": 1096
+    },
+    {
+      "name": "可乐炒饭",
+      "path": "dishes/staple/可乐炒饭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E5%8F%AF%E4%B9%90%E7%82%92%E9%A5%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "87d892fa9eaed3e9ec7e02b3b74127d924886ce493ef6286eec777a5ed5b1165",
+      "chars": 810
+    },
+    {
+      "name": "电饭煲蒸米饭",
+      "path": "dishes/staple/米饭/电饭煲蒸米饭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E7%B1%B3%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E8%92%B8%E7%B1%B3%E9%A5%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "f65532dde2c9b84f1ba5d5c9e66ad1f2f9be06ed48797c13b64ad4e1f4b5b6ad",
+      "chars": 702
+    },
+    {
+      "name": "肉蛋盖饭",
+      "path": "dishes/staple/肉蛋盖饭.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%82%89%E8%9B%8B%E7%9B%96%E9%A5%AD.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "1873f50188bed9fe114ae7271631f5ccaa6521b7500e8789f22ebaf79b973cd2",
+      "chars": 627
+    },
+    {
+      "name": "陕西油泼面",
+      "path": "dishes/staple/陕西油泼面/陕西油泼面.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "eedf4ff3226d8624df082a96b11cfae812d7fe511cd03959130dea6b62b7539f",
+      "chars": 1007
+    },
+    {
+      "name": "包菜炒鸡蛋粉丝",
+      "path": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "fb541726293a9f75400f609ae5731dc3fc9dd4b67818ed40a37f22c1c9005361",
+      "chars": 710
+    },
+    {
+      "name": "菠菜炒鸡蛋",
+      "path": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "5f9053270d84462f8006f3bb69a9132d7c3d4f46497d39f6f31cb312c70e1bf7",
+      "chars": 554
+    },
+    {
+      "name": "炒青菜",
+      "path": "dishes/vegetable_dish/炒青菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%82%92%E9%9D%92%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "3196880e12a33d0c331c4a0634d2a83b48c59331750c034eaead2dac1bf5c2e8",
+      "chars": 566
+    },
+    {
+      "name": "葱煎豆腐",
+      "path": "dishes/vegetable_dish/葱煎豆腐.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%91%B1%E7%85%8E%E8%B1%86%E8%85%90.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "e9be582d6f84daf9c638c2b3f6fe238c28eea106ff4f69a2d4c568d4aa2bf811",
+      "chars": 664
+    },
+    {
+      "name": "干锅花菜",
+      "path": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "7bc7117f7735d73eee88229f81bc4e64ecd750205fa2543a4e1392905cda7780",
+      "chars": 669
+    },
+    {
+      "name": "蚝油三鲜菇",
+      "path": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "c2581b940bc3682d53fe0d1911f225195829e153d25fc059c1f3deadaedd43e5",
+      "chars": 831
+    },
+    {
+      "name": "蚝油生菜",
+      "path": "dishes/vegetable_dish/蚝油生菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E7%94%9F%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "57b98c706328b39991f03f7694baff06d8ca0b5bbd2fd5921a99cec9c3493ab6",
+      "chars": 699
+    },
+    {
+      "name": "红烧冬瓜",
+      "path": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "7cbc1b2c95167592c2bc80307fb106f24e51b109bdbd7744fc06b219015dff77",
+      "chars": 726
+    },
+    {
+      "name": "虎皮青椒",
+      "path": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "b49f516f967eb74688024ba32c332ee3893ad85ab0706de61ed87d6cd33e71da",
+      "chars": 689
+    },
+    {
+      "name": "鸡蛋羹",
+      "path": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "315fa22701bdabd3a35de3546f3f3a08fe325ff75b5dc70c1f519d5e8254d248",
+      "chars": 1017
+    },
+    {
+      "name": "鸡蛋火腿炒黄瓜",
+      "path": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%81%AB%E8%85%BF%E7%82%92%E9%BB%84%E7%93%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "aed1ca323c2ef072dfb82bd7bffd4e3289d69222bbeb416f636c59b62924dd7e",
+      "chars": 691
+    },
+    {
+      "name": "金钱蛋",
+      "path": "dishes/vegetable_dish/金钱蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%87%91%E9%92%B1%E8%9B%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "6a327ef3702f5f5cc30485c4459fd6b50d17851fdbe1a576d73b59be69381dc9",
+      "chars": 951
+    },
+    {
+      "name": "凉拌豆腐",
+      "path": "dishes/vegetable_dish/凉拌豆腐.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%B1%86%E8%85%90.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "82f49ea08a9ea1c7fe51f8175af142ebc3aae480b745244b15302252ecf1688c",
+      "chars": 821
+    },
+    {
+      "name": "凉拌金针菇",
+      "path": "dishes/vegetable_dish/凉拌金针菇.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%87%91%E9%92%88%E8%8F%87.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "3ffc9ae8bf9ffe5bb388fa98dd763a8a250f96042d04e05a5d4c2c1f6a04211f",
+      "chars": 828
+    },
+    {
+      "name": "凉拌莴笋",
+      "path": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "3ac67ce68b0837211daf0d62671806453aa5670e254ed53c19ac22d8f531acb7",
+      "chars": 590
+    },
+    {
+      "name": "皮蛋豆腐",
+      "path": "dishes/vegetable_dish/皮蛋豆腐.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "efafaaf488fb839634e9146ec98298c86a33e0507a0838cedf4aa17c115e5127",
+      "chars": 664
+    },
+    {
+      "name": "乾隆白菜",
+      "path": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "cf405213577cf486172da00fd8c157b2a49aa8847574ec753c4d92284cf81783",
+      "chars": 974
+    },
+    {
+      "name": "清炒花菜",
+      "path": "dishes/vegetable_dish/清炒花菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B8%85%E7%82%92%E8%8A%B1%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "6aaba881967c8fda670a70bcf54bf2047d60c597eb671b27670385f8d4b03a8a",
+      "chars": 709
+    },
+    {
+      "name": "清蒸南瓜",
+      "path": "dishes/vegetable_dish/清蒸南瓜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B8%85%E8%92%B8%E5%8D%97%E7%93%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "00708225f67ba4aa10a61b7ea3885487f63bc0b9d4e6d01afa57325bb05d495f",
+      "chars": 607
+    },
+    {
+      "name": "陕北熬豆角",
+      "path": "dishes/vegetable_dish/陕北熬豆角.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%99%95%E5%8C%97%E7%86%AC%E8%B1%86%E8%A7%92.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "0199e1d4886ae2d653f69d33f2e2e74e339397861995800c1a78c4272d34a670",
+      "chars": 815
+    },
+    {
+      "name": "上汤娃娃菜",
+      "path": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "3f78058f94d453648d94822db0384aafcb2b24736d8d6f4d60189fc6b21643db",
+      "chars": 731
+    },
+    {
+      "name": "手撕包菜",
+      "path": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "47368bd94f44883f9b2bfc8dac2b8a5378f9ec466d26001ca9383cff71e23a4b",
+      "chars": 910
+    },
+    {
+      "name": "水油焖蔬菜",
+      "path": "dishes/vegetable_dish/水油焖蔬菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E6%B0%B4%E6%B2%B9%E7%84%96%E8%94%AC%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "385b0c02d500dd38b124f6a5a0c789f3316d2db1b076f4d9c93ee344ec818848",
+      "chars": 518
+    },
+    {
+      "name": "素炒豆角",
+      "path": "dishes/vegetable_dish/素炒豆角.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%B4%A0%E7%82%92%E8%B1%86%E8%A7%92.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "25bd80eaf19f3e9ccc786e4af8daeea295538ed6d0aee22ca85eefd60d204ae6",
+      "chars": 571
+    },
+    {
+      "name": "酸辣土豆丝",
+      "path": "dishes/vegetable_dish/酸辣土豆丝.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "c6bf903ae1c79e1089f32bffb79a14dd4d2bea58d1a2f90330f164b0b4f3f3cb",
+      "chars": 674
+    },
+    {
+      "name": "蒜蓉炒芹菜",
+      "path": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "27d5ddfccb3e7fba7636de59f89c35aecc53adfe9f6d2481501f88a63e0bcd5c",
+      "chars": 750
+    },
+    {
+      "name": "蒜蓉空心菜",
+      "path": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "74716bf9bba5c7ac89ef9a71b3f5d40902d471d014563bf6025a14a64a63e4cf",
+      "chars": 815
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "path": "dishes/vegetable_dish/蒜蓉西兰花.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E8%A5%BF%E5%85%B0%E8%8A%B1.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "59a8c2a875182a8a59dd253e58a7c26c66fb03448891bb025ec0189e4baab940",
+      "chars": 700
+    },
+    {
+      "name": "西红柿炒鸡蛋",
+      "path": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "6ef54c60c7701866ba212e3e7cbc19a2d84c109e142824084d1f467dc701dc2f",
+      "chars": 972
+    },
+    {
+      "name": "西红柿豆腐汤羹",
+      "path": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "d4d41279075a56094a4e3ef1dcf5db1db68c04f80a9871a25fbf58af6e54c88d",
+      "chars": 562
+    },
+    {
+      "name": "西葫芦炒鸡蛋",
+      "path": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "84c063778e12767e012fe968536af526e75645750b33e20df7aa9f05246c5302",
+      "chars": 629
     }
   ],
   "policy": "逐道来源对照、编辑和安全检查由AI完成；试做为可选反馈，不要求用户逐道审核；不声称实际试做或独立人工签字。",
@@ -1115,6 +1403,522 @@
       "actualCookTestPerformed": false,
       "reviewedBy": "FamilyMenu AI 内容校核",
       "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-058",
+      "revision": 1,
+      "name": "小炒肉",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%82%92%E8%82%89.md"
+      ],
+      "editorialNotes": "保留源文件煸炒出油的顺序，用油量收到家常范围。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-059",
+      "revision": 1,
+      "name": "小米辣炒肉",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B0%8F%E7%B1%B3%E8%BE%A3%E7%82%92%E8%82%89.md"
+      ],
+      "editorialNotes": "按源文件保留小米辣，标为微辣。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-060",
+      "revision": 1,
+      "name": "孜然牛肉",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%AD%9C%E7%84%B6%E7%89%9B%E8%82%89.md"
+      ],
+      "editorialNotes": "参考源文件把孜然和小米辣捣碎再下锅，腌肉30分钟更嫩。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-061",
+      "revision": 1,
+      "name": "山西过油肉",
+      "relation": "简化版本",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B1%B1%E8%A5%BF%E8%BF%87%E6%B2%B9%E8%82%89.md"
+      ],
+      "editorialNotes": "参考源文件上浆滑炒，省略家庭不易操作的高温过油。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-062",
+      "revision": 1,
+      "name": "广式萝卜牛腩",
+      "relation": "简化版本",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9.md"
+      ],
+      "editorialNotes": "参考源文件香料配比，按软烂状态判断出锅。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-063",
+      "revision": 1,
+      "name": "糖醋里脊",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E7%B3%96%E9%86%8B%E9%87%8C%E8%84%8A.md"
+      ],
+      "editorialNotes": "参考挂糊和糖醋比例，糖量收到家常上限。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-064",
+      "revision": 1,
+      "name": "蚂蚁上树",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md"
+      ],
+      "editorialNotes": "参考源文件粉丝泡发时间，避免久煮成糊。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-065",
+      "revision": 1,
+      "name": "蒜苔炒肉丝",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E8%92%9C%E8%8B%94%E7%82%92%E8%82%89%E6%9C%AB.md"
+      ],
+      "editorialNotes": "参考先炒肉再下蒜苔的顺序，肉量按家常一盘补齐。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-066",
+      "revision": 1,
+      "name": "梅菜扣肉",
+      "relation": "简化版本",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89.md"
+      ],
+      "editorialNotes": "参考源文件先煮后蒸，家庭版减少油炸上色步骤。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-067",
+      "revision": 1,
+      "name": "酱排骨",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/%E9%85%B1%E6%8E%92%E9%AA%A8.md"
+      ],
+      "editorialNotes": "参考源文件酱料比例，盐量随酱油下调。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-068",
+      "revision": 1,
+      "name": "姜炒鸡",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.md"
+      ],
+      "editorialNotes": "参考姜片爆香顺序，鸡肉切小块易熟。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-069",
+      "revision": 1,
+      "name": "姜葱捞鸡",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1.md"
+      ],
+      "editorialNotes": "参考源文件浸煮时间，断生后焖一会更嫩。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-070",
+      "revision": 1,
+      "name": "香菇滑鸡",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md"
+      ],
+      "editorialNotes": "参考腌鸡上浆，蒸制时间按块大小调整。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-071",
+      "revision": 1,
+      "name": "黄焖鸡",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md"
+      ],
+      "editorialNotes": "参考源文件先煸后焖，香菇后下。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-072",
+      "revision": 1,
+      "name": "啤酒鸭",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md"
+      ],
+      "editorialNotes": "参考源文件啤酒去腥和收汁，酒味要煮透。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-073",
+      "revision": 1,
+      "name": "香辣鸡爪煲",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2.md"
+      ],
+      "editorialNotes": "参考炖煮时间到软糯，辣椒按家庭口味减量。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-074",
+      "revision": 1,
+      "name": "红烧鱼",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B1%BC.md"
+      ],
+      "editorialNotes": "参考煎鱼定型再烧，翻面只一次。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-075",
+      "revision": 1,
+      "name": "水煮鱼",
+      "relation": "简化版本",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E6%B0%B4%E7%85%AE%E9%B1%BC.md"
+      ],
+      "editorialNotes": "参考腌鱼片上浆，油量按家常上限收敛。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-076",
+      "revision": 1,
+      "name": "黄油煎虾",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md"
+      ],
+      "editorialNotes": "参考黄油小火煎，避免焦糊。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-077",
+      "revision": 1,
+      "name": "鲤鱼炖白菜",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.md"
+      ],
+      "editorialNotes": "参考先煎后炖，白菜后下避免炖烂。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-078",
+      "revision": 1,
+      "name": "蛏抱蛋",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E8%9B%8F%E6%8A%B1%E8%9B%8B/%E8%9B%8F%E6%8A%B1%E8%9B%8B.md"
+      ],
+      "editorialNotes": "参考源文件蛏子吐沙和火候，蛋液半凝固即可。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-079",
+      "revision": 1,
+      "name": "干煎阿根廷红虾",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.md"
+      ],
+      "editorialNotes": "参考源文件解冻和煎制火候，虾肉变白即熟。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-080",
+      "revision": 1,
+      "name": "乾隆白菜",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.md"
+      ],
+      "editorialNotes": "参考源文件手撕和麻酱调味比例，糖量收敛。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-081",
+      "revision": 1,
+      "name": "蒜蓉空心菜",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md"
+      ],
+      "editorialNotes": "参考蒜末分两次下，保持翠绿。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-082",
+      "revision": 1,
+      "name": "素炒豆角",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%B4%A0%E7%82%92%E8%B1%86%E8%A7%92.md"
+      ],
+      "editorialNotes": "参考先焯后炒，确保豆角彻底熟透。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-083",
+      "revision": 1,
+      "name": "红烧冬瓜",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md"
+      ],
+      "editorialNotes": "参考煎面再烧，冬瓜更入味。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-084",
+      "revision": 1,
+      "name": "干锅花菜",
+      "relation": "简化版本",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md"
+      ],
+      "editorialNotes": "参考先煸干水汽，家庭版不额外加油。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-085",
+      "revision": 1,
+      "name": "虎皮青椒",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md"
+      ],
+      "editorialNotes": "参考干煸出虎皮再调味。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-086",
+      "revision": 1,
+      "name": "陕北熬豆角",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%99%95%E5%8C%97%E7%86%AC%E8%B1%86%E8%A7%92.md"
+      ],
+      "editorialNotes": "参考源文件小火熬到豆角软烂，确保熟透。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-087",
+      "revision": 1,
+      "name": "凉拌莴笋",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B.md"
+      ],
+      "editorialNotes": "参考切丝后盐杀水，口感更脆。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-088",
+      "revision": 1,
+      "name": "蒜蓉炒芹菜",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.md"
+      ],
+      "editorialNotes": "参考大火快炒，芹菜断生即可。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-089",
+      "revision": 1,
+      "name": "凉拌金针菇",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%87%91%E9%92%88%E8%8F%87.md"
+      ],
+      "editorialNotes": "参考焯水后过凉，挤干水分再拌。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-090",
+      "revision": 1,
+      "name": "蚝油三鲜菇",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87.md"
+      ],
+      "editorialNotes": "参考菇类先煸出水，蚝油后放。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-091",
+      "revision": 1,
+      "name": "菠菜炒鸡蛋",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md"
+      ],
+      "editorialNotes": "参考菠菜先焯水去涩，鸡蛋先炒出。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-092",
+      "revision": 1,
+      "name": "西葫芦炒鸡蛋",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md"
+      ],
+      "editorialNotes": "参考西葫芦出水后收汁，盐要少放。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-093",
+      "revision": 1,
+      "name": "皮蛋豆腐",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md"
+      ],
+      "editorialNotes": "参考源文件皮蛋先蒸定型，凉拌更清爽。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-094",
+      "revision": 1,
+      "name": "包菜炒鸡蛋粉丝",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md"
+      ],
+      "editorialNotes": "参考源文件泡粉丝和分次下锅的顺序，盐量随酱油下调。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-095",
+      "revision": 1,
+      "name": "凉拌豆腐",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%B1%86%E8%85%90.md"
+      ],
+      "editorialNotes": "参考源文件豆腐焯水和调味比例，凉拌现做现吃。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-096",
+      "revision": 1,
+      "name": "金钱蛋",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E9%87%91%E9%92%B1%E8%9B%8B.md"
+      ],
+      "editorialNotes": "参考先煮蛋再煎炒，辣椒按家里口味减量。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-097",
+      "revision": 1,
+      "name": "可乐炒饭",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E5%8F%AF%E4%B9%90%E7%82%92%E9%A5%AD.md"
+      ],
+      "editorialNotes": "参考用隔夜饭，可乐收干后再下饭。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-098",
+      "revision": 1,
+      "name": "蛋包饭",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md"
+      ],
+      "editorialNotes": "参考蛋皮小火摊开，包饭不追求完美形状。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-099",
+      "revision": 1,
+      "name": "陕西油泼面",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2.md"
+      ],
+      "editorialNotes": "参考源文件泼油温度和面片厚度，油量收敛。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-100",
+      "revision": 1,
+      "name": "肉蛋盖饭",
+      "relation": "做法参考",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/staple/%E8%82%89%E8%9B%8B%E7%9B%96%E9%A5%AD.md"
+      ],
+      "editorialNotes": "参考源文件碗汁比例和盖锅焖蛋的火候，糖量收敛。统一为2人份，用量按克/毫升折算，盐油按家常上限收敛，补安全提示。",
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "actualCookTestPerformed": false
     }
   ]
 }

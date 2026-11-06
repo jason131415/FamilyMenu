@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "note": "第二批剩余43道：按批次配额 猪牛羊10/鸡鸭6/鱼虾6/蔬菜11/蛋豆6/主食4（汤羹7道已在批首完成）。minutes/texture/spice 为编辑判断值，其余由源文件抽取。",
+  "dishes": [
+    {
+      "title": "小炒肉",
+      "category": "猪牛羊肉类",
+      "minutes": 25,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "保留源文件煸炒出油的顺序，用油量收到家常范围",
+      "spice": 1
+    },
+    {
+      "title": "小米辣炒肉",
+      "category": "猪牛羊肉类",
+      "minutes": 25,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "按源文件保留小米辣，标为微辣",
+      "spice": 1
+    },
+    {
+      "title": "孜然牛肉",
+      "category": "猪牛羊肉类",
+      "minutes": 25,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考源文件把孜然和小米辣捣碎再下锅，腌肉30分钟更嫩",
+      "spice": 1
+    },
+    {
+      "title": "山西过油肉",
+      "category": "猪牛羊肉类",
+      "minutes": 30,
+      "difficulty": "中等",
+      "texture": "medium",
+      "relation": "简化版本",
+      "note": "参考源文件上浆滑炒，省略家庭不易操作的高温过油",
+      "amounts": {
+        "蒜苔": 150
+      },
+      "spice": 0
+    },
+    {
+      "title": "广式萝卜牛腩",
+      "category": "猪牛羊肉类",
+      "minutes": 90,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "简化版本",
+      "note": "参考源文件香料配比，按软烂状态判断出锅",
+      "spice": 0
+    },
+    {
+      "title": "糖醋里脊",
+      "category": "猪牛羊肉类",
+      "minutes": 35,
+      "difficulty": "中等",
+      "texture": "crisp",
+      "relation": "做法参考",
+      "note": "参考挂糊和糖醋比例，糖量收到家常上限",
+      "spice": 0
+    },
+    {
+      "title": "蚂蚁上树",
+      "category": "猪牛羊肉类",
+      "minutes": 30,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件粉丝泡发时间，避免久煮成糊",
+      "amounts": {
+        "粉丝": 100
+      },
+      "spice": 0
+    },
+    {
+      "title": "蒜苔炒肉丝",
+      "category": "猪牛羊肉类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考先炒肉再下蒜苔的顺序，肉量按家常一盘补齐",
+      "amounts": {
+        "五花肉": 200,
+        "蒜苔": 300
+      },
+      "source": "蒜苔炒肉末",
+      "spice": 0
+    },
+    {
+      "title": "梅菜扣肉",
+      "category": "猪牛羊肉类",
+      "minutes": 90,
+      "difficulty": "较难",
+      "texture": "soft",
+      "relation": "简化版本",
+      "note": "参考源文件先煮后蒸，家庭版减少油炸上色步骤",
+      "spice": 0
+    },
+    {
+      "title": "酱排骨",
+      "category": "猪牛羊肉类",
+      "minutes": 60,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件酱料比例，盐量随酱油下调",
+      "spice": 0
+    },
+    {
+      "title": "姜炒鸡",
+      "category": "鸡鸭类",
+      "minutes": 40,
+      "difficulty": "中等",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考姜片爆香顺序，鸡肉切小块易熟",
+      "spice": 0
+    },
+    {
+      "title": "姜葱捞鸡",
+      "category": "鸡鸭类",
+      "minutes": 40,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件浸煮时间，断生后焖一会更嫩",
+      "amounts": {
+        "鸡": 600
+      },
+      "drop": [
+        "鸡腿肉"
+      ],
+      "spice": 0
+    },
+    {
+      "title": "香菇滑鸡",
+      "category": "鸡鸭类",
+      "minutes": 30,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考腌鸡上浆，蒸制时间按块大小调整",
+      "amounts": {
+        "鸡腿肉": 400
+      },
+      "spice": 0
+    },
+    {
+      "title": "黄焖鸡",
+      "category": "鸡鸭类",
+      "minutes": 45,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件先煸后焖，香菇后下",
+      "amounts": {
+        "鸡腿肉": 500
+      },
+      "spice": 0
+    },
+    {
+      "title": "啤酒鸭",
+      "category": "鸡鸭类",
+      "minutes": 55,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件啤酒去腥和收汁，酒味要煮透",
+      "spice": 1
+    },
+    {
+      "title": "香辣鸡爪煲",
+      "category": "鸡鸭类",
+      "minutes": 50,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考炖煮时间到软糯，辣椒按家庭口味减量",
+      "amounts": {
+        "八角": 2,
+        "生抽": 15,
+        "老抽": 5,
+        "鸡爪": 500
+      },
+      "spice": 1
+    },
+    {
+      "title": "红烧鱼",
+      "category": "鱼虾海鲜类",
+      "minutes": 35,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考煎鱼定型再烧，翻面只一次",
+      "amounts": {
+        "姜": 10,
+        "蒜": 10,
+        "料酒": 15,
+        "鱼": 500
+      },
+      "spice": 0
+    },
+    {
+      "title": "水煮鱼",
+      "category": "鱼虾海鲜类",
+      "minutes": 40,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "简化版本",
+      "note": "参考腌鱼片上浆，油量按家常上限收敛",
+      "amounts": {
+        "菜花": 300,
+        "生菜": 200
+      },
+      "spice": 1
+    },
+    {
+      "title": "黄油煎虾",
+      "category": "鱼虾海鲜类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考黄油小火煎，避免焦糊",
+      "spice": 0
+    },
+    {
+      "title": "鲤鱼炖白菜",
+      "category": "鱼虾海鲜类",
+      "minutes": 50,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考先煎后炖，白菜后下避免炖烂",
+      "spice": 0
+    },
+    {
+      "title": "蛏抱蛋",
+      "category": "鱼虾海鲜类",
+      "minutes": 25,
+      "difficulty": "中等",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考源文件蛏子吐沙和火候，蛋液半凝固即可",
+      "amounts": {
+        "洋葱": 30
+      },
+      "spice": 0
+    },
+    {
+      "title": "干煎阿根廷红虾",
+      "category": "鱼虾海鲜类",
+      "minutes": 25,
+      "difficulty": "中等",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考源文件解冻和煎制火候，虾肉变白即熟",
+      "amounts": {
+        "虾": 400
+      },
+      "spice": 0
+    },
+    {
+      "title": "乾隆白菜",
+      "category": "蔬菜类",
+      "minutes": 15,
+      "difficulty": "简单",
+      "texture": "crisp",
+      "relation": "做法参考",
+      "note": "参考源文件手撕和麻酱调味比例，糖量收敛",
+      "amounts": {
+        "大白菜": 500
+      },
+      "spice": 0
+    },
+    {
+      "title": "蒜蓉空心菜",
+      "category": "蔬菜类",
+      "minutes": 12,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考蒜末分两次下，保持翠绿",
+      "amounts": {
+        "蒜": 20,
+        "空心菜": 400
+      },
+      "spice": 0
+    },
+    {
+      "title": "素炒豆角",
+      "category": "蔬菜类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考先焯后炒，确保豆角彻底熟透",
+      "amounts": {
+        "菜籽油": 15
+      },
+      "spice": 0
+    },
+    {
+      "title": "红烧冬瓜",
+      "category": "蔬菜类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考煎面再烧，冬瓜更入味",
+      "spice": 0
+    },
+    {
+      "title": "干锅花菜",
+      "category": "蔬菜类",
+      "minutes": 25,
+      "difficulty": "中等",
+      "texture": "medium",
+      "relation": "简化版本",
+      "note": "参考先煸干水汽，家庭版不额外加油",
+      "spice": 0
+    },
+    {
+      "title": "虎皮青椒",
+      "category": "蔬菜类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考干煸出虎皮再调味",
+      "amounts": {
+        "青椒": 300
+      },
+      "spice": 0
+    },
+    {
+      "title": "陕北熬豆角",
+      "category": "蔬菜类",
+      "minutes": 30,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件小火熬到豆角软烂，确保熟透",
+      "spice": 0
+    },
+    {
+      "title": "凉拌莴笋",
+      "category": "蔬菜类",
+      "minutes": 15,
+      "difficulty": "简单",
+      "texture": "crisp",
+      "relation": "做法参考",
+      "note": "参考切丝后盐杀水，口感更脆",
+      "amounts": {
+        "莴笋": 300
+      },
+      "spice": 0
+    },
+    {
+      "title": "蒜蓉炒芹菜",
+      "category": "蔬菜类",
+      "minutes": 12,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考大火快炒，芹菜断生即可",
+      "spice": 0
+    },
+    {
+      "title": "凉拌金针菇",
+      "category": "蔬菜类",
+      "minutes": 15,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考焯水后过凉，挤干水分再拌",
+      "spice": 0
+    },
+    {
+      "title": "蚝油三鲜菇",
+      "category": "蔬菜类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考菇类先煸出水，蚝油后放",
+      "amounts": {
+        "蟹味菇": 200,
+        "香菇": 150
+      },
+      "spice": 0
+    },
+    {
+      "title": "菠菜炒鸡蛋",
+      "category": "鸡蛋豆制品",
+      "minutes": 15,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考菠菜先焯水去涩，鸡蛋先炒出",
+      "spice": 0
+    },
+    {
+      "title": "西葫芦炒鸡蛋",
+      "category": "鸡蛋豆制品",
+      "minutes": 15,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考西葫芦出水后收汁，盐要少放",
+      "spice": 0
+    },
+    {
+      "title": "皮蛋豆腐",
+      "category": "鸡蛋豆制品",
+      "minutes": 10,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件皮蛋先蒸定型，凉拌更清爽",
+      "amounts": {
+        "皮蛋": 3,
+        "豆腐": 400
+      },
+      "spice": 0
+    },
+    {
+      "title": "包菜炒鸡蛋粉丝",
+      "category": "鸡蛋豆制品",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考源文件泡粉丝和分次下锅的顺序，盐量随酱油下调",
+      "amounts": {
+        "生抽": 15,
+        "老抽": 10,
+        "蚝油": 10
+      },
+      "spice": 0
+    },
+    {
+      "title": "凉拌豆腐",
+      "category": "鸡蛋豆制品",
+      "minutes": 15,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件豆腐焯水和调味比例，凉拌现做现吃",
+      "spice": 0
+    },
+    {
+      "title": "金钱蛋",
+      "category": "鸡蛋豆制品",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考先煮蛋再煎炒，辣椒按家里口味减量",
+      "amounts": {
+        "鸡蛋": 4
+      },
+      "spice": 0
+    },
+    {
+      "title": "可乐炒饭",
+      "category": "主食类",
+      "minutes": 20,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考用隔夜饭，可乐收干后再下饭",
+      "spice": 0
+    },
+    {
+      "title": "蛋包饭",
+      "category": "主食类",
+      "minutes": 30,
+      "difficulty": "中等",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考蛋皮小火摊开，包饭不追求完美形状",
+      "spice": 0
+    },
+    {
+      "title": "陕西油泼面",
+      "category": "主食类",
+      "minutes": 25,
+      "difficulty": "简单",
+      "texture": "medium",
+      "relation": "做法参考",
+      "note": "参考源文件泼油温度和面片厚度，油量收敛",
+      "amounts": {
+        "小麦挂面": 400
+      },
+      "spice": 0
+    },
+    {
+      "title": "肉蛋盖饭",
+      "category": "主食类",
+      "minutes": 25,
+      "difficulty": "简单",
+      "texture": "soft",
+      "relation": "做法参考",
+      "note": "参考源文件碗汁比例和盖锅焖蛋的火候，糖量收敛",
+      "spice": 0
+    }
+  ],
+  "batch": 2
+}

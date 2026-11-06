@@ -1,0 +1,1509 @@
+{
+  "asparagus_lettuce": {
+    "name": "莴笋",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "青笋"
+    ]
+  },
+  "bacon": {
+    "name": "培根",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [],
+    "pieceGrams": 100
+  },
+  "baking_powder": {
+    "name": "泡打粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "baking_soda": {
+    "name": "小苏打",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "bamboo": {
+    "name": "茭白",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "茭笋"
+    ],
+    "pieceGrams": 200
+  },
+  "bass": {
+    "name": "整条鲈鱼",
+    "unit": "g",
+    "allergens": [
+      "鱼类"
+    ],
+    "aliases": [
+      "鲈鱼一条",
+      "鲜鲈鱼"
+    ],
+    "pieceGrams": 600
+  },
+  "bay_leaf": {
+    "name": "香叶",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "bean_sprout": {
+    "name": "豆芽",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "绿豆芽",
+      "黄豆芽"
+    ]
+  },
+  "bean_thread": {
+    "name": "粉丝",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "粉条",
+      "红薯粉",
+      "红薯粉丝",
+      "龙口粉丝"
+    ],
+    "pieceGrams": 100
+  },
+  "beef": {
+    "name": "牛里脊",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "牛肉",
+      "牛柳",
+      "牛里脊肉"
+    ]
+  },
+  "beef_braise": {
+    "name": "牛腩",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "牛腩肉",
+      "牛腱"
+    ]
+  },
+  "beef_mince": {
+    "name": "牛肉末",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "牛肉馅"
+    ]
+  },
+  "beer": {
+    "name": "啤酒",
+    "unit": "ml",
+    "allergens": [
+      "小麦"
+    ],
+    "aliases": []
+  },
+  "bitter_melon": {
+    "name": "苦瓜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "凉瓜"
+    ]
+  },
+  "black_tea": {
+    "name": "红茶",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "茶叶"
+    ]
+  },
+  "bread": {
+    "name": "面包",
+    "unit": "g",
+    "allergens": [
+      "小麦",
+      "奶类"
+    ],
+    "aliases": [
+      "吐司",
+      "面包片"
+    ],
+    "pieceGrams": 50
+  },
+  "bread_crumb": {
+    "name": "面包糠",
+    "unit": "g",
+    "allergens": [
+      "小麦"
+    ],
+    "aliases": []
+  },
+  "broccoli": {
+    "name": "西蓝花",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "西兰花"
+    ],
+    "pieceGrams": 300
+  },
+  "butter": {
+    "name": "黄油",
+    "unit": "g",
+    "allergens": [
+      "奶类"
+    ],
+    "aliases": [
+      "无盐黄油"
+    ]
+  },
+  "button_mushroom": {
+    "name": "口蘑",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "白蘑菇"
+    ],
+    "pieceGrams": 150
+  },
+  "cabbage": {
+    "name": "包菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "圆白菜",
+      "卷心菜",
+      "甘蓝"
+    ],
+    "pieceGrams": 400
+  },
+  "carrot": {
+    "name": "胡萝卜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [],
+    "pieceGrams": 120
+  },
+  "cashew": {
+    "name": "腰果",
+    "unit": "g",
+    "allergens": [
+      "木本坚果"
+    ],
+    "aliases": []
+  },
+  "cauliflower": {
+    "name": "菜花",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "花菜",
+      "有机花菜"
+    ],
+    "pieceGrams": 400
+  },
+  "celery": {
+    "name": "芹菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "香芹"
+    ]
+  },
+  "century_egg": {
+    "name": "皮蛋",
+    "unit": "个",
+    "allergens": [
+      "鸡蛋"
+    ],
+    "aliases": [
+      "松花蛋"
+    ],
+    "pieceGrams": 60
+  },
+  "cheese": {
+    "name": "芝士",
+    "unit": "g",
+    "allergens": [
+      "奶类"
+    ],
+    "aliases": [
+      "奶酪",
+      "马苏里拉芝士"
+    ]
+  },
+  "chicken": {
+    "name": "带骨鸡块",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "鸡肉",
+      "整鸡",
+      "三黄鸡",
+      "鸡"
+    ],
+    "pieceGrams": 1200
+  },
+  "chicken_breast": {
+    "name": "鸡胸肉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "鸡胸"
+    ]
+  },
+  "chicken_feet": {
+    "name": "鸡爪",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "凤爪",
+      "鸡脚"
+    ]
+  },
+  "chicken_leg": {
+    "name": "去骨鸡腿肉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "鸡腿",
+      "鸡腿肉",
+      "去骨鸡腿"
+    ]
+  },
+  "chicken_wing": {
+    "name": "鸡中翅",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "鸡翅",
+      "鸡翅中",
+      "翅中"
+    ]
+  },
+  "chili": {
+    "name": "干辣椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "辣椒",
+      "干辣椒段",
+      "干辣椒面",
+      "辣椒粉",
+      "红辣椒粉",
+      "子弹头辣椒"
+    ]
+  },
+  "chili_fresh": {
+    "name": "小米辣",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "小米椒",
+      "朝天椒",
+      "青辣椒",
+      "红椒",
+      "尖椒",
+      "线椒"
+    ],
+    "pieceGrams": 5
+  },
+  "chili_oil": {
+    "name": "辣椒油",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "红油"
+    ]
+  },
+  "choy_sum": {
+    "name": "菜心",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "广东菜心"
+    ],
+    "pieceGrams": 200
+  },
+  "chu_hou_sauce": {
+    "name": "柱侯酱",
+    "unit": "g",
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "aliases": []
+  },
+  "cilantro": {
+    "name": "香菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "香菜叶",
+      "芫荽"
+    ],
+    "pieceGrams": 10
+  },
+  "cinnamon": {
+    "name": "桂皮",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "clam": {
+    "name": "蛤蜊",
+    "unit": "g",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": [
+      "花甲",
+      "蛏子",
+      "贝类"
+    ]
+  },
+  "cola": {
+    "name": "可乐",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "可乐饮料"
+    ]
+  },
+  "cooking_wine": {
+    "name": "料酒",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "黄酒",
+      "花雕酒"
+    ]
+  },
+  "corn_cob": {
+    "name": "玉米棒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "玉米",
+      "甜玉米"
+    ],
+    "pieceGrams": 250
+  },
+  "crab": {
+    "name": "螃蟹",
+    "unit": "g",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": [
+      "大闸蟹",
+      "梭子蟹",
+      "肉蟹",
+      "蟹"
+    ],
+    "pieceGrams": 200
+  },
+  "crab_mushroom": {
+    "name": "蟹味菇",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "白玉菇"
+    ]
+  },
+  "cream": {
+    "name": "淡奶油",
+    "unit": "ml",
+    "allergens": [
+      "奶类"
+    ],
+    "aliases": []
+  },
+  "cucumber": {
+    "name": "黄瓜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "青瓜"
+    ],
+    "pieceGrams": 200
+  },
+  "cumin": {
+    "name": "孜然粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "孜然"
+    ]
+  },
+  "curry": {
+    "name": "咖喱块",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "咖喱粉",
+      "咖喱"
+    ]
+  },
+  "dark_soy": {
+    "name": "老抽",
+    "unit": "ml",
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "aliases": [
+      "老抽酱油"
+    ]
+  },
+  "doubanjiang": {
+    "name": "豆瓣酱",
+    "unit": "g",
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "aliases": [
+      "郫县豆瓣",
+      "红油豆瓣酱",
+      "豆瓣"
+    ]
+  },
+  "douchi": {
+    "name": "豆豉",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "阳江豆豉"
+    ]
+  },
+  "dried_tofu": {
+    "name": "香干",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "豆干",
+      "白干",
+      "豆腐干"
+    ]
+  },
+  "duck": {
+    "name": "带骨鸭块",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "鸭肉",
+      "鸭子",
+      "麻鸭",
+      "鸭"
+    ],
+    "pieceGrams": 1500
+  },
+  "dumpling": {
+    "name": "饺子",
+    "unit": "g",
+    "allergens": [
+      "小麦"
+    ],
+    "aliases": [
+      "速冻水饺",
+      "水饺"
+    ],
+    "pieceGrams": 300
+  },
+  "egg": {
+    "name": "鸡蛋",
+    "unit": "个",
+    "allergens": [
+      "鸡蛋"
+    ],
+    "aliases": [
+      "蛋",
+      "土鸡蛋",
+      "全蛋"
+    ],
+    "pieceGrams": 50
+  },
+  "eggplant": {
+    "name": "茄子",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "长茄子",
+      "紫茄子"
+    ],
+    "pieceGrams": 250
+  },
+  "enoki": {
+    "name": "金针菇",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [],
+    "pieceGrams": 150
+  },
+  "fermented_tofu": {
+    "name": "腐乳",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "南乳",
+      "南腐乳",
+      "红腐乳"
+    ]
+  },
+  "firm_tofu": {
+    "name": "老豆腐",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "北豆腐块",
+      "卤水豆腐"
+    ],
+    "pieceGrams": 400
+  },
+  "fish": {
+    "name": "鲜鱼",
+    "unit": "g",
+    "allergens": [
+      "鱼类"
+    ],
+    "aliases": [
+      "鱼",
+      "草鱼",
+      "鲤鱼",
+      "黑鱼",
+      "鲈鱼",
+      "鳜鱼",
+      "翘嘴鱼",
+      "鳊鱼",
+      "黄鱼",
+      "带鱼",
+      "巴沙鱼",
+      "龙利鱼",
+      "鳕鱼",
+      "整条鱼"
+    ],
+    "pieceGrams": 500
+  },
+  "fish_fillet": {
+    "name": "去骨鱼片",
+    "unit": "g",
+    "allergens": [
+      "鱼类"
+    ],
+    "aliases": [
+      "鱼片",
+      "鱼柳",
+      "生鱼片"
+    ]
+  },
+  "five_spice": {
+    "name": "五香粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "十三香"
+    ]
+  },
+  "flour": {
+    "name": "面粉",
+    "unit": "g",
+    "allergens": [
+      "小麦"
+    ],
+    "aliases": [
+      "低筋面粉",
+      "中筋面粉",
+      "高筋面粉",
+      "普通面粉"
+    ]
+  },
+  "garlic": {
+    "name": "蒜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "大蒜",
+      "蒜末",
+      "蒜蓉",
+      "蒜瓣",
+      "蒜头",
+      "蒜片",
+      "蒜粒"
+    ],
+    "pieceGrams": 5
+  },
+  "garlic_powder": {
+    "name": "蒜粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "garlic_sprout": {
+    "name": "蒜苔",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "蒜苗",
+      "青蒜"
+    ]
+  },
+  "ginger": {
+    "name": "姜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "生姜",
+      "姜末",
+      "姜片",
+      "姜丝",
+      "老姜",
+      "姜蓉"
+    ],
+    "pieceGrams": 5
+  },
+  "ginger_powder": {
+    "name": "姜粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "goji": {
+    "name": "枸杞",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "green_bean": {
+    "name": "豆角",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "四季豆",
+      "芸豆",
+      "豇豆"
+    ],
+    "pieceGrams": 250
+  },
+  "ham": {
+    "name": "火腿",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "火腿肠"
+    ],
+    "pieceGrams": 100
+  },
+  "honey": {
+    "name": "蜂蜜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "kelp": {
+    "name": "海带",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "海带丝",
+      "昆布"
+    ]
+  },
+  "king_oyster": {
+    "name": "杏鲍菇",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [],
+    "pieceGrams": 150
+  },
+  "lamb": {
+    "name": "羊肉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "羊腿肉",
+      "羊排",
+      "羊肉片"
+    ]
+  },
+  "lard": {
+    "name": "猪油",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "leek": {
+    "name": "韭菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "lemon": {
+    "name": "柠檬",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "柠檬片",
+      "柠檬汁"
+    ],
+    "pieceGrams": 100
+  },
+  "lettuce": {
+    "name": "生菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "油麦菜",
+      "莴笋叶"
+    ],
+    "pieceGrams": 200
+  },
+  "light_soy": {
+    "name": "生抽",
+    "unit": "ml",
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "aliases": [
+      "酱油",
+      "生抽酱油"
+    ]
+  },
+  "loofah": {
+    "name": "丝瓜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "lotus_root": {
+    "name": "莲藕",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "藕",
+      "藕丁"
+    ],
+    "pieceGrams": 250
+  },
+  "milk": {
+    "name": "牛奶",
+    "unit": "ml",
+    "allergens": [
+      "奶类"
+    ],
+    "aliases": [
+      "全脂牛奶"
+    ]
+  },
+  "msg": {
+    "name": "鸡精",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "味精"
+    ]
+  },
+  "napa_cabbage": {
+    "name": "大白菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "白菜",
+      "娃娃菜"
+    ],
+    "pieceGrams": 500
+  },
+  "noodle": {
+    "name": "小麦挂面",
+    "unit": "g",
+    "allergens": [
+      "小麦"
+    ],
+    "aliases": [
+      "挂面",
+      "面条",
+      "细面"
+    ]
+  },
+  "nori": {
+    "name": "干紫菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "紫菜"
+    ]
+  },
+  "oil": {
+    "name": "菜籽油",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "食用油",
+      "油",
+      "植物油",
+      "花生油",
+      "玉米油",
+      "大豆油",
+      "色拉油"
+    ]
+  },
+  "onion": {
+    "name": "洋葱",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "紫洋葱",
+      "白洋葱"
+    ],
+    "pieceGrams": 200
+  },
+  "oyster_mushroom": {
+    "name": "平菇",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "秀珍菇"
+    ],
+    "pieceGrams": 150
+  },
+  "oyster_sauce": {
+    "name": "蚝油",
+    "unit": "ml",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": []
+  },
+  "pakchoi": {
+    "name": "小油菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "油菜",
+      "上海青",
+      "青菜",
+      "小白菜"
+    ],
+    "pieceGrams": 200
+  },
+  "pea": {
+    "name": "豌豆粒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "豌豆",
+      "青豆"
+    ],
+    "pieceGrams": 150
+  },
+  "peanut": {
+    "name": "花生",
+    "unit": "g",
+    "allergens": [
+      "花生"
+    ],
+    "aliases": [
+      "花生米",
+      "熟花生"
+    ]
+  },
+  "pepper": {
+    "name": "青椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "柿子椒",
+      "菜椒"
+    ],
+    "pieceGrams": 100
+  },
+  "pepper_corn": {
+    "name": "花椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "青花椒",
+      "麻椒",
+      "藤椒"
+    ]
+  },
+  "pepper_corn_oil": {
+    "name": "花椒油",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": []
+  },
+  "pepper_corn_powder": {
+    "name": "花椒粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "花椒碎"
+    ]
+  },
+  "pepper_powder": {
+    "name": "白胡椒粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "胡椒粉",
+      "黑胡椒粉",
+      "黑胡椒",
+      "白胡椒"
+    ]
+  },
+  "pickled_bamboo": {
+    "name": "酸笋",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "pickled_chili": {
+    "name": "泡椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "野山椒"
+    ],
+    "pieceGrams": 10
+  },
+  "pickled_vegetable": {
+    "name": "酸菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "雪菜",
+      "酸白菜"
+    ]
+  },
+  "pork": {
+    "name": "猪瘦肉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "猪肉",
+      "里脊肉",
+      "猪里脊",
+      "瘦肉",
+      "猪腿肉"
+    ]
+  },
+  "pork_belly": {
+    "name": "五花肉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "带皮五花肉",
+      "猪五花"
+    ]
+  },
+  "pork_liver": {
+    "name": "猪肝",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "pork_mince": {
+    "name": "猪肉末",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "肉末",
+      "猪肉馅",
+      "肉馅"
+    ]
+  },
+  "pork_ribs": {
+    "name": "猪排骨",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "排骨",
+      "肋排",
+      "小排",
+      "猪肋排"
+    ]
+  },
+  "pork_trotter": {
+    "name": "猪蹄",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "猪手",
+      "猪脚"
+    ]
+  },
+  "potato": {
+    "name": "土豆",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "马铃薯",
+      "洋芋"
+    ],
+    "pieceGrams": 150
+  },
+  "preserved_vegetable": {
+    "name": "梅干菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "芽菜",
+      "梅菜",
+      "梅干菜"
+    ]
+  },
+  "pumpkin": {
+    "name": "南瓜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "老南瓜"
+    ],
+    "pieceGrams": 300
+  },
+  "radish": {
+    "name": "白萝卜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "萝卜"
+    ],
+    "pieceGrams": 300
+  },
+  "raisin": {
+    "name": "葡萄干",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "red_chili": {
+    "name": "红辣椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "红椒段"
+    ]
+  },
+  "red_date": {
+    "name": "红枣",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "大枣",
+      "枣"
+    ]
+  },
+  "rice": {
+    "name": "大米",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "米饭",
+      "已熟米饭",
+      "剩米饭",
+      "隔夜米饭"
+    ]
+  },
+  "rice_cake": {
+    "name": "年糕",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "水磨年糕"
+    ],
+    "pieceGrams": 250
+  },
+  "rock_sugar": {
+    "name": "冰糖",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "单晶冰糖",
+      "多晶冰糖"
+    ]
+  },
+  "salt": {
+    "name": "盐",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "食盐",
+      "食用盐",
+      "细盐",
+      "海盐"
+    ]
+  },
+  "salted_egg": {
+    "name": "咸鸭蛋",
+    "unit": "个",
+    "allergens": [
+      "鸡蛋"
+    ],
+    "aliases": [
+      "咸蛋"
+    ],
+    "pieceGrams": 60
+  },
+  "sausage": {
+    "name": "腊肠",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "香肠",
+      "腊肉"
+    ],
+    "pieceGrams": 100
+  },
+  "sausage_cn": {
+    "name": "腊肠",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "广式腊肠"
+    ]
+  },
+  "scallion": {
+    "name": "小葱",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "葱",
+      "葱花",
+      "香葱",
+      "葱末",
+      "青葱",
+      "葱白",
+      "葱段",
+      "大葱",
+      "小葱段"
+    ],
+    "pieceGrams": 10
+  },
+  "screw_pepper": {
+    "name": "螺丝椒",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "sesame": {
+    "name": "白芝麻",
+    "unit": "g",
+    "allergens": [
+      "芝麻"
+    ],
+    "aliases": [
+      "芝麻",
+      "黑芝麻"
+    ]
+  },
+  "sesame_oil": {
+    "name": "香油",
+    "unit": "ml",
+    "allergens": [
+      "芝麻"
+    ],
+    "aliases": [
+      "芝麻油",
+      "麻油"
+    ]
+  },
+  "sesame_paste": {
+    "name": "芝麻酱",
+    "unit": "g",
+    "allergens": [
+      "芝麻"
+    ],
+    "aliases": []
+  },
+  "shiitake": {
+    "name": "鲜香菇",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "香菇",
+      "干香菇"
+    ],
+    "pieceGrams": 100
+  },
+  "shrimp": {
+    "name": "虾仁",
+    "unit": "g",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": [
+      "虾",
+      "基围虾",
+      "海虾",
+      "鲜虾",
+      "河虾",
+      "虾肉"
+    ],
+    "pieceGrams": 8
+  },
+  "snow_pea": {
+    "name": "荷兰豆",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "甜豆"
+    ],
+    "pieceGrams": 200
+  },
+  "soft_tofu": {
+    "name": "嫩豆腐",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "内酯豆腐",
+      "日本豆腐"
+    ],
+    "pieceGrams": 350
+  },
+  "soy_bean": {
+    "name": "黄豆",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "毛豆"
+    ]
+  },
+  "spinach": {
+    "name": "菠菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [],
+    "pieceGrams": 250
+  },
+  "squid": {
+    "name": "鱿鱼",
+    "unit": "g",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": []
+  },
+  "star_anise": {
+    "name": "八角",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "starch": {
+    "name": "玉米淀粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "淀粉",
+      "生粉",
+      "土豆淀粉",
+      "红薯淀粉"
+    ]
+  },
+  "sugar": {
+    "name": "白砂糖",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "糖",
+      "白糖",
+      "砂糖"
+    ]
+  },
+  "sweet_bean_sauce": {
+    "name": "甜面酱",
+    "unit": "g",
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "aliases": [
+      "黄豆酱"
+    ]
+  },
+  "tofu": {
+    "name": "豆腐",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "北豆腐",
+      "南豆腐"
+    ],
+    "pieceGrams": 400
+  },
+  "tofu_skin": {
+    "name": "豆腐皮",
+    "unit": "g",
+    "allergens": [
+      "大豆"
+    ],
+    "aliases": [
+      "千张",
+      "豆皮",
+      "油豆皮"
+    ]
+  },
+  "tomato": {
+    "name": "番茄",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "西红柿"
+    ],
+    "pieceGrams": 150
+  },
+  "tomato_paste": {
+    "name": "番茄酱",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "番茄沙司"
+    ]
+  },
+  "vermicelli_rice": {
+    "name": "米粉",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "米线"
+    ]
+  },
+  "vinegar": {
+    "name": "米醋",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "醋",
+      "香醋",
+      "陈醋",
+      "白醋"
+    ]
+  },
+  "water": {
+    "name": "饮用水",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": [
+      "水",
+      "清水",
+      "开水",
+      "热水",
+      "温水",
+      "凉水"
+    ]
+  },
+  "water_spinach": {
+    "name": "空心菜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "通菜"
+    ]
+  },
+  "western_celery": {
+    "name": "西芹",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "white_wine": {
+    "name": "白葡萄酒",
+    "unit": "ml",
+    "allergens": [],
+    "aliases": []
+  },
+  "winter_bamboo": {
+    "name": "冬笋",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "春笋",
+      "笋"
+    ]
+  },
+  "winter_melon": {
+    "name": "冬瓜",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "冬瓜块"
+    ],
+    "pieceGrams": 400
+  },
+  "wood_ear": {
+    "name": "木耳",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "黑木耳",
+      "干木耳"
+    ],
+    "pieceGrams": 10
+  },
+  "wood_ear_fungus": {
+    "name": "银耳",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "yam": {
+    "name": "山药",
+    "unit": "g",
+    "allergens": [],
+    "aliases": [
+      "铁棍山药"
+    ],
+    "pieceGrams": 250
+  },
+  "yogurt": {
+    "name": "酸奶",
+    "unit": "g",
+    "allergens": [
+      "奶类"
+    ],
+    "aliases": []
+  },
+  "zucchini": {
+    "name": "西葫芦",
+    "unit": "g",
+    "allergens": [],
+    "aliases": []
+  },
+  "razor_clam": {
+    "name": "蛏子",
+    "unit": "g",
+    "allergens": [
+      "甲壳类"
+    ],
+    "aliases": [
+      "蛏子肉",
+      "竹蛏",
+      "缢蛏"
+    ],
+    "pieceGrams": 15
+  }
+}
