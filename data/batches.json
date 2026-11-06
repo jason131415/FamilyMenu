@@ -4,10 +4,14 @@
     {
       "batch": 1,
       "size": 50,
-      "status": "not_started",
+      "status": "in_review",
       "approvedBy": null,
       "approvedAt": null,
-      "evidence": null
+      "evidence": null,
+      "candidateFile": "data/batch-01/recipes.json",
+      "humanReviewFile": "data/batch-01/human-review.json",
+      "trialFile": "data/batch-01/trial-records.json",
+      "candidateCount": 50
     },
     {
       "batch": 2,

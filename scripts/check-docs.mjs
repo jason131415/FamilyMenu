@@ -1,6 +1,6 @@
 import { readFile, access } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
-const files=['README.md','AGENTS.md','THIRD_PARTY_NOTICES.md','LICENSE-STATUS.md','cloudbase/README.md','docs/PRD.md','docs/architecture.md','docs/data-model.md','docs/recipe-pipeline.md','docs/mvp-plan.md','docs/open-source.md','docs/repository.md','docs/validation.md']
+const files=['README.md','AGENTS.md','THIRD_PARTY_NOTICES.md','LICENSE-STATUS.md','cloudbase/README.md','docs/PRD.md','docs/architecture.md','docs/data-model.md','docs/recipe-pipeline.md','docs/mvp-plan.md','docs/open-source.md','docs/repository.md','docs/validation.md','docs/food-safety-basis.md','docs/batch-01-review.md','docs/batch-01-cookbook.md']
 const errors=[]
 for (const file of files) {
   const text=await readFile(file,'utf8')

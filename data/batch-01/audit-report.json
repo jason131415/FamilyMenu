@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "batch": 1,
+  "generatedAt": "2026-11-06T05:46:44.219Z",
+  "recipeHashEncoding": "UTF-8 with LF line endings",
+  "recipeSha256": "f8df82a5bdde46d2257fb4994e1cd55c10f00ba92b3931f38e94bec5dd323db7",
+  "count": 50,
+  "categories": {
+    "猪牛羊肉类": 10,
+    "鸡鸭类": 6,
+    "鱼虾海鲜类": 6,
+    "蔬菜类": 12,
+    "鸡蛋豆制品": 7,
+    "汤羹类": 6,
+    "主食类": 3
+  },
+  "automatedChecks": "pass",
+  "contentStatus": "candidate_only",
+  "humanReviewed": 0,
+  "trialPassed": 0,
+  "approvedRecipes": 0,
+  "releaseEligible": false,
+  "releaseBlockers": [
+    "正式导出拒绝未审核菜谱",
+    "第1批缺少负责人签字与证据路径",
+    "第一批50道必须逐道有实际试做通过记录",
+    "第1批必试做菜缺证据"
+  ],
+  "limitations": [
+    "不能证明真实试做或口味",
+    "不能证明实际调味品牌全部致敏物",
+    "不能替代权利确认或人工签字"
+  ],
+  "entries": [
+    {
+      "id": "fm-004",
+      "name": "青椒肉丝",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-005",
+      "name": "土豆炖牛肉",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-006",
+      "name": "家常红烧肉",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-007",
+      "name": "西芹炒牛肉",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-008",
+      "name": "冬瓜炒肉片",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-009",
+      "name": "胡萝卜炒肉片",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-010",
+      "name": "洋葱炒牛肉",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-011",
+      "name": "土豆烧排骨",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-012",
+      "name": "芹菜炒肉丝",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-013",
+      "name": "香菇蒸肉饼",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-014",
+      "name": "可乐鸡翅",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-015",
+      "name": "土豆炖鸡",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-016",
+      "name": "香菇蒸鸡腿肉",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-017",
+      "name": "胡萝卜烧鸡块",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-018",
+      "name": "青椒炒鸡丁",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-019",
+      "name": "姜葱焖鸭",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-020",
+      "name": "清蒸鲈鱼",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-021",
+      "name": "番茄炖鱼片",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-022",
+      "name": "蒜蓉蒸虾",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-023",
+      "name": "西蓝花炒虾仁",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-024",
+      "name": "姜葱焖虾",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-025",
+      "name": "豆腐炖鱼片",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-002",
+      "name": "蒜蓉生菜",
+      "revision": 2,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-026",
+      "name": "手撕包菜",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-027",
+      "name": "酸溜土豆丝",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-028",
+      "name": "香菇炒油菜",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-029",
+      "name": "清炒西蓝花",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-030",
+      "name": "蒜香炒菠菜",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-031",
+      "name": "清炒西葫芦",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-032",
+      "name": "清蒸南瓜",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-033",
+      "name": "蒜蓉蒸茄子",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-034",
+      "name": "番茄炒菜花",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-035",
+      "name": "山药炒胡萝卜",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-036",
+      "name": "清炒胡萝卜丝",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-001",
+      "name": "番茄炒鸡蛋",
+      "revision": 2,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-037",
+      "name": "黄瓜炒鸡蛋",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-038",
+      "name": "葱花蒸蛋",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-039",
+      "name": "家常煎豆腐",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-040",
+      "name": "番茄炖豆腐",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-041",
+      "name": "青椒炒豆腐皮",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-042",
+      "name": "肉末豆腐",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-003",
+      "name": "紫菜蛋花汤",
+      "revision": 2,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-043",
+      "name": "冬瓜排骨汤",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-044",
+      "name": "番茄蛋汤",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-045",
+      "name": "白萝卜牛肉汤",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-046",
+      "name": "玉米胡萝卜鸡汤",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-047",
+      "name": "菠菜豆腐汤",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-048",
+      "name": "鸡蛋蔬菜炒饭",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-049",
+      "name": "葱油拌面",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    },
+    {
+      "id": "fm-050",
+      "name": "南瓜米饭",
+      "revision": 1,
+      "automatedStructure": "pass",
+      "ingredientReferences": "pass",
+      "allergenConsistency": "pass",
+      "humanReview": "pending",
+      "trial": "pending"
+    }
+  ]
+}

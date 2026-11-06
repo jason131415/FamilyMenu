@@ -1,0 +1,6348 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fm-004",
+    "revision": 1,
+    "batch": 1,
+    "name": "青椒肉丝",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork",
+          "pepper",
+          "ginger"
+        ],
+        "text": "猪瘦肉逆纹切约3毫米丝；青椒去蒂去籽切丝；姜切丝，生熟刀板分开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork",
+          "light_soy",
+          "starch",
+          "water"
+        ],
+        "text": "肉丝加生抽5 ml、玉米淀粉和10 ml水抓匀，放冷藏室腌10分钟，余下生抽和水留炒菜。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "pork"
+        ],
+        "text": "中火热锅加10 ml菜籽油和姜丝，倒入肉丝摊开，炒散约3至4分钟至表面全部变色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "pepper"
+        ],
+        "text": "将肉丝盛入干净盘；锅中加余下5 ml油，下青椒中火翻炒约2分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork",
+          "light_soy",
+          "water",
+          "salt"
+        ],
+        "text": "倒回肉丝，加余下5 ml生抽、10 ml水和盐，翻炒约2分钟，肉丝彻底熟透后盛盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "肉丝别切得过粗；锅小时分批炒，避免一锅堆满出水。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉丝以最厚处中心达到74℃为本稿保守熟制目标；不能只看表面变色。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-005",
+    "revision": 1,
+    "batch": 1,
+    "name": "土豆炖牛肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 140,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "beef_braise",
+        "name": "牛腩",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 100,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 1000,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "beef_braise",
+          "potato",
+          "carrot",
+          "onion",
+          "ginger"
+        ],
+        "text": "牛腩切约3厘米块，用厨房纸吸去血水；土豆、胡萝卜切块，洋葱切片，姜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "beef_braise",
+          "ginger",
+          "onion"
+        ],
+        "text": "厚底锅中火加油，放牛腩煎炒约4分钟，再放姜和洋葱炒约2分钟出香。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy",
+          "water"
+        ],
+        "text": "加入生抽、老抽和1000 ml水，煮沸后撇去浮沫，转小火盖盖炖约70分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "potato",
+          "carrot"
+        ],
+        "text": "开盖检查水位，放入土豆与胡萝卜，保持小沸再炖25至30分钟，至牛肉易咬断、土豆可用筷子穿透。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐拌匀，开盖小火收至仍有汤汁即关火；若中途水位过低应及时补沸水，并记录实际补水量供试做修订。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "普通锅所需时间会随牛腩部位变化；首次试做记录实际软烂时间，不照抄固定时长。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "牛肉需彻底熟透，中心达到74℃为本稿保守目标；发绿、发芽或腐坏土豆不用。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-006",
+    "revision": 1,
+    "batch": 1,
+    "name": "家常红烧肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 95,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork_belly",
+        "name": "五花肉",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 15,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 12,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 700,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork_belly",
+          "ginger",
+          "scallion"
+        ],
+        "text": "五花肉切约2.5厘米方块并吸干表面水分；姜切片，小葱洗净打结。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "pork_belly"
+        ],
+        "text": "中火热厚底锅加油，下肉块煎炒约6分钟，表面微黄；倒出多余析出油脂，仅留薄油。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "sugar",
+          "light_soy",
+          "dark_soy"
+        ],
+        "text": "转小火，加入糖、生抽和老抽翻拌约30秒，让肉块均匀着色，不炒高温糖色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "water",
+          "ginger",
+          "scallion"
+        ],
+        "text": "加入700 ml水、姜片和葱结，煮沸撇沫，转小火盖盖炖约60分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork_belly"
+        ],
+        "text": "肉块软烂后捞出葱结，开盖中火收汁约5至8分钟，边翻动边观察，留少量汤汁关火。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "生抽和老抽已含盐，本配方不另加盐；收汁过浓时不要继续熬干。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉中心达到74℃作为保守熟制目标，炖至软烂；热油和浓汁易烫伤，开盖远离蒸汽。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-007",
+    "revision": 1,
+    "batch": 1,
+    "name": "西芹炒牛肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "beef",
+        "name": "牛里脊",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "western_celery",
+        "name": "西芹",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "beef",
+          "western_celery",
+          "ginger"
+        ],
+        "text": "牛肉逆纹切约2毫米片；西芹洗净去老筋，斜切薄片；姜切丝。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "beef",
+          "light_soy",
+          "starch",
+          "water"
+        ],
+        "text": "牛肉加8 ml生抽、淀粉和10 ml水抓匀，冷藏腌10分钟；另留4 ml生抽和10 ml水。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "beef"
+        ],
+        "text": "锅中加10 ml油，中大火放姜丝和牛肉，迅速炒散约3分钟，至表面变色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "western_celery"
+        ],
+        "text": "牛肉先盛入干净盘，锅中补5 ml油，下西芹中火翻炒约3分钟至梗部变软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "beef",
+          "light_soy",
+          "water",
+          "salt"
+        ],
+        "text": "放回牛肉，加剩余生抽、水和盐，继续翻炒1至2分钟，牛肉中心熟透再出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "若家人牙口较弱，可把西芹再切薄并延长熟制时间；牛肉选里脊，不用炖肉部位。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "本稿按牛肉完全熟制、中心达到74℃设计，不提供半生版本；腌肉汁随肉一起煮熟。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-008",
+    "revision": 1,
+    "batch": 1,
+    "name": "冬瓜炒肉片",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "winter_melon",
+        "name": "冬瓜（去皮去瓤）",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 4,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork",
+          "winter_melon",
+          "ginger"
+        ],
+        "text": "猪肉逆纹切薄片；冬瓜切约5毫米片；姜切丝，准备好干净熟食盘。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork",
+          "starch",
+          "light_soy",
+          "water"
+        ],
+        "text": "肉片拌淀粉、生抽和10 ml水，冷藏腌10分钟，余下90 ml水留焖冬瓜。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "pork"
+        ],
+        "text": "中火热锅加油，放姜和肉片炒散约3分钟，至肉片表面变色。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "winter_melon",
+          "water"
+        ],
+        "text": "加入冬瓜翻炒1分钟，倒入余下90 ml水，煮沸后盖盖中小火焖5至7分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "冬瓜呈半透明、肉片完全熟透后加入盐，开盖翻匀收去部分汤汁，留少量汁出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "冬瓜片厚薄一致，过厚会在同一锅中有的熟有的硬。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉片中心达到74℃作为本稿保守目标；冬瓜未软时继续焖，不以计时器单独判断成熟。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-009",
+    "revision": 1,
+    "batch": 1,
+    "name": "胡萝卜炒肉片",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 50,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork",
+          "carrot",
+          "garlic"
+        ],
+        "text": "猪肉切约2毫米片；胡萝卜去皮切薄片；蒜去皮切片，原料分开放置。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork",
+          "starch",
+          "light_soy",
+          "water"
+        ],
+        "text": "肉片加淀粉、5 ml生抽和10 ml水拌匀，冷藏腌10分钟，余下生抽和水留炒菜。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "pork"
+        ],
+        "text": "中火加10 ml油，炒香蒜片，倒入肉片炒散约3分钟后盛入干净盘。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "carrot",
+          "water"
+        ],
+        "text": "锅中加剩余5 ml油，下胡萝卜炒2分钟，加剩余40 ml水，盖盖焖约3分钟至变软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork",
+          "light_soy",
+          "salt"
+        ],
+        "text": "肉片回锅，加余下5 ml生抽与盐，翻炒约2分钟至肉片中心完全熟透，再盛盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "胡萝卜切得薄一些，熟得更均匀；喜欢软口的可多焖1至2分钟。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉片中心达到74℃作为保守熟制目标；夹生肉的筷子不要直接夹成品。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-010",
+    "revision": 1,
+    "batch": 1,
+    "name": "洋葱炒牛肉",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "beef",
+        "name": "牛里脊",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "beef",
+          "onion",
+          "ginger"
+        ],
+        "text": "牛肉逆纹切薄片；洋葱切宽约1厘米的条；姜切丝。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "beef",
+          "light_soy",
+          "starch",
+          "water"
+        ],
+        "text": "牛肉加入8 ml生抽、淀粉和10 ml水抓匀，放冷藏室腌10分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "beef"
+        ],
+        "text": "中大火热锅加10 ml油，下姜和牛肉炒散约3分钟，至表面变色，盛入干净盘。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "onion"
+        ],
+        "text": "锅中加剩余5 ml油，下洋葱，中火炒约3分钟，至边缘透明、整体变软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "beef",
+          "light_soy",
+          "water",
+          "salt"
+        ],
+        "text": "倒回牛肉，加入余下4 ml生抽、10 ml水和盐，炒约2分钟至牛肉熟透、中心达到本稿目标后盛盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "洋葱出水较多时先收掉多余水分再回牛肉，避免炒成汤。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "牛肉中心达到74℃作为保守目标，不用表面颜色代替熟度测量。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-011",
+    "revision": 1,
+    "batch": 1,
+    "name": "土豆烧排骨",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 85,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork_ribs",
+        "name": "猪排骨",
+        "amount": 450,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 800,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork_ribs",
+          "potato",
+          "ginger",
+          "garlic"
+        ],
+        "text": "请商家将排骨切约3厘米段，检查并剔除碎骨；土豆切块，姜切片，蒜拍裂。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "pork_ribs",
+          "ginger",
+          "garlic"
+        ],
+        "text": "锅中中火加油，将吸干表面水分的排骨煎约5分钟，加入姜蒜炒出香味。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy",
+          "sugar",
+          "water"
+        ],
+        "text": "加入生抽、老抽、糖和800 ml水，煮沸撇沫，转小火盖盖炖约40分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "potato"
+        ],
+        "text": "放入土豆，保持小沸再炖20至25分钟，至土豆能轻松戳穿、排骨肉变软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork_ribs"
+        ],
+        "text": "检查肉厚处彻底熟透，再开盖中火收汁约5分钟；少量汁挂在排骨上就关火。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "土豆不要一开始就下，否则容易炖散；骨头多的排骨可适当增加总重量，但需试做确认。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "测温避开骨头，肉中心达到74℃作为保守目标；给长辈食用前提醒碎骨。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-012",
+    "revision": 1,
+    "batch": 1,
+    "name": "芹菜炒肉丝",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "猪瘦肉",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "celery",
+        "name": "芹菜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork",
+          "celery",
+          "garlic"
+        ],
+        "text": "猪肉切细丝；芹菜洗净去老筋切约4厘米段，粗梗再纵剖；蒜切末。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork",
+          "starch",
+          "light_soy",
+          "water"
+        ],
+        "text": "肉丝拌淀粉、5 ml生抽和10 ml水，冷藏腌10分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "pork"
+        ],
+        "text": "锅中中火加10 ml油，放蒜末和肉丝炒约3分钟，炒散后盛入干净盘。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "celery",
+          "water"
+        ],
+        "text": "加剩余5 ml油，下芹菜炒约2分钟，再加剩余20 ml水盖盖焖约2分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "pork",
+          "light_soy",
+          "salt"
+        ],
+        "text": "肉丝回锅，加剩余5 ml生抽和盐，翻炒约2分钟，芹菜熟软、肉丝熟透后出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "芹菜品种粗细不同，老梗可先纵剖后切段，减少硬纤维。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "芹菜也可能导致个体过敏，已知过敏者排除；肉中心达到74℃作为保守目标。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-013",
+    "revision": 1,
+    "batch": 1,
+    "name": "香菇蒸肉饼",
+    "category": "猪牛羊肉类",
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork_mince",
+        "name": "猪肉末",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 100,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "shiitake",
+          "ginger",
+          "scallion"
+        ],
+        "text": "鲜香菇洗净切细末，姜切末，小葱切葱花；葱花留一半出锅用，使用干净刀板。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_mince",
+          "shiitake",
+          "ginger",
+          "scallion",
+          "light_soy",
+          "starch",
+          "water",
+          "oil",
+          "salt"
+        ],
+        "text": "猪肉末加香菇、姜、一半葱花、生抽、淀粉、水、油和盐，沿同方向搅拌约2分钟至均匀黏合。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pork_mince"
+        ],
+        "text": "将肉馅铺入耐热浅盘，摊成不超过2厘米厚，盘边留空，避免蒸汁溢出。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pork_mince"
+        ],
+        "text": "蒸锅加足另备的蒸锅用水，水沸后放盘，中火持续蒸约20分钟；中心未达74℃时继续蒸并复测。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "用夹具取出，撒余下葱花，待不烫口后食用；葱花须在生肉处理前单独切好并避开生食器具。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "厚盘和肉饼过厚都会延长时间，首次按2厘米厚度试做并记录。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉末须彻底熟透，本稿用中心74℃保守目标；蒸锅用水为设备用水不计入配方。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-014",
+    "revision": 1,
+    "batch": 1,
+    "name": "可乐鸡翅",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 45,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_wing",
+        "name": "鸡中翅",
+        "amount": 450,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "cola",
+        "name": "普通含糖可乐",
+        "amount": 250,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_wing",
+          "ginger"
+        ],
+        "text": "鸡翅冷藏解冻后用厨房纸吸干，不在水龙头下冲洗；姜切片，生熟器具分开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "chicken_wing"
+        ],
+        "text": "平底锅中火加油，下鸡翅，正反面各煎约3分钟，表皮微黄即可。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "cola",
+          "ginger",
+          "light_soy",
+          "dark_soy",
+          "water"
+        ],
+        "text": "加入姜片、生抽、老抽、可乐和100 ml水，煮沸，转中小火盖盖焖约20分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_wing"
+        ],
+        "text": "翻面再焖5分钟，测量最厚肉部中心温度，避开骨头，达到74℃；不足就继续焖。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "cola"
+        ],
+        "text": "开盖转中火收汁约5分钟，持续翻动防糖分糊底，留薄汁即可关火。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "使用普通含糖可乐，零糖版本收汁表现不同；不额外加糖或盐。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "鸡翅中心至少74℃；不得凭肉汁颜色或表皮上色判断熟透。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-015",
+    "revision": 1,
+    "batch": 1,
+    "name": "土豆炖鸡",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 100,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 400,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_leg",
+          "potato",
+          "onion",
+          "ginger"
+        ],
+        "text": "去骨鸡腿肉冷藏解冻后切约3厘米块；土豆切块，洋葱切片，姜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "chicken_leg",
+          "ginger",
+          "onion"
+        ],
+        "text": "锅中中火加油，放鸡块煎炒约4分钟，再加入姜和洋葱炒约2分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "potato",
+          "light_soy",
+          "dark_soy",
+          "water"
+        ],
+        "text": "放土豆，加生抽、老抽和400 ml水，煮沸后转中小火盖盖焖约20分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_leg",
+          "potato"
+        ],
+        "text": "开盖翻动，若土豆未软再焖5分钟；鸡肉最厚处中心至少74℃，未达则继续加热。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加入盐翻匀，开盖稍收汤汁约3分钟；有少量汤汁拌饭即可，不烧干。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "使用去骨鸡腿肉而非整鸡剁块，减少碎骨；土豆块保持大小相近。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "处理生鸡后洗手并清洁台面，不冲洗生鸡；整锅熟透后再尝味。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-016",
+    "revision": 1,
+    "batch": 1,
+    "name": "香菇蒸鸡腿肉",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_leg",
+          "shiitake",
+          "ginger",
+          "scallion"
+        ],
+        "text": "鸡腿肉切约2厘米块；鲜香菇切片，姜切丝，小葱切段，使用分开的生熟器具。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken_leg",
+          "light_soy",
+          "starch",
+          "water",
+          "oil",
+          "salt",
+          "ginger"
+        ],
+        "text": "鸡块拌入生抽、淀粉、20 ml水、油、盐和姜丝，冷藏腌10分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "shiitake",
+          "chicken_leg",
+          "scallion"
+        ],
+        "text": "浅盘铺香菇，鸡块摊在上面，铺入葱段，避免堆厚超过3厘米。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "蒸锅另备足量水并煮沸，放盘后中大火蒸约20分钟，测鸡肉最厚处中心至少74℃。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "若温度不足继续蒸；熟后用夹具取盘，将鸡块与蒸汁拌匀，待不烫口再吃。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "鲜香菇不用泡发，蒸汁会自然增加，不需要向盘里另加大量水。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "蒸制时间受盘厚和堆叠影响，必须检查中心熟度；蒸锅用水不计入食材用量。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-017",
+    "revision": 1,
+    "batch": 1,
+    "name": "胡萝卜烧鸡块",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 45,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 300,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_leg",
+          "carrot",
+          "ginger",
+          "garlic"
+        ],
+        "text": "去骨鸡腿肉切约3厘米块；胡萝卜切约1.5厘米滚刀块，姜切片，蒜拍裂。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "chicken_leg",
+          "ginger",
+          "garlic"
+        ],
+        "text": "中火热锅加油，下鸡块煎炒约4分钟，放姜蒜炒出香味。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "carrot",
+          "light_soy",
+          "water"
+        ],
+        "text": "加入胡萝卜、生抽和300 ml水，煮沸后盖盖，中小火焖约20分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "chicken_leg",
+          "carrot"
+        ],
+        "text": "翻动后检查胡萝卜能轻松戳透、鸡肉中心至少74℃；不足时继续焖并复查。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加入盐，开盖中火收汁约3至5分钟，留少量汤汁防糊底，盛入干净盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "胡萝卜不要切太大，和去骨鸡块同时下锅更容易一起熟软。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生鸡不冲洗，处理后清洁手和刀板；肉中心至少74℃。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-018",
+    "revision": 1,
+    "batch": 1,
+    "name": "青椒炒鸡丁",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "chicken_breast",
+        "name": "鸡胸肉",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 80,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 40,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_breast",
+          "pepper",
+          "carrot",
+          "garlic"
+        ],
+        "text": "鸡胸肉切约1.5厘米丁；青椒去籽切丁，胡萝卜切约5毫米丁，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken_breast",
+          "light_soy",
+          "starch",
+          "water"
+        ],
+        "text": "鸡丁拌8 ml生抽、淀粉和20 ml水，冷藏腌10分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "chicken_breast"
+        ],
+        "text": "中火加10 ml油，蒜片炒香，放鸡丁摊开炒约4分钟，表面变色后盛入干净盘。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "oil",
+          "carrot",
+          "water",
+          "pepper"
+        ],
+        "text": "补剩余5 ml油，炒胡萝卜2分钟，加余下20 ml水焖2分钟，再放青椒炒1分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "chicken_breast",
+          "light_soy",
+          "salt"
+        ],
+        "text": "鸡丁回锅，倒余下4 ml生抽及盐，翻炒约3分钟，鸡丁中心至少74℃后盛盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "本配方不放花生或蚝油，减少复合调味；鸡丁大小尽量一致。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "鸡肉必须达到74℃；本菜不含花生不代表适合所有过敏者，仍须核对生抽标签。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-019",
+    "revision": 1,
+    "batch": 1,
+    "name": "姜葱焖鸭",
+    "category": "鸡鸭类",
+    "servings": 2,
+    "minutes": 85,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "duck",
+        "name": "带骨鸭块",
+        "amount": 500,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 25,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 30,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 15,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 18,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 700,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "duck",
+          "ginger",
+          "scallion",
+          "garlic"
+        ],
+        "text": "鸭块冷藏解冻，检查碎骨并吸干；姜切厚片，小葱切段，葱白和葱绿分开，蒜拍裂。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "duck"
+        ],
+        "text": "锅中中火加油，将鸭皮朝下煎约6分钟，翻面炒2分钟，倒去多余析出鸭油。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "ginger",
+          "scallion",
+          "garlic",
+          "light_soy",
+          "dark_soy",
+          "sugar"
+        ],
+        "text": "放姜、葱白和蒜炒香，加入生抽、老抽及糖翻匀，不把葱绿提前放入久焖。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "water",
+          "duck"
+        ],
+        "text": "倒入700 ml水，煮沸撇沫，盖盖小火焖约50分钟；肉厚处中心至少74℃，肉仍韧则继续焖。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "开盖下葱绿，中火翻炒收汁约5分钟；只留少量汤汁，不将汁水完全烧干。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "鸭龄影响软烂时间，首次试做要记录实际焖煮时长；不以加大火力替代慢焖。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "鸭属禽肉，肉厚处至少74℃且测温避骨；食用时留意碎骨。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-020",
+    "revision": 1,
+    "batch": 1,
+    "name": "清蒸鲈鱼",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "bass",
+        "name": "整条鲈鱼（去鳞去鳃去内脏后）",
+        "amount": 500,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 15,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 25,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 30,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "bass",
+          "ginger",
+          "scallion"
+        ],
+        "text": "请商家处理鱼鳞、鳃和内脏；在盆内轻柔清理腹腔并吸干，避免飞溅；姜切片，葱切段和丝。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "bass",
+          "ginger",
+          "scallion"
+        ],
+        "text": "耐热盘铺一半姜片和葱段，放鱼，鱼腹放余下姜片；另留葱丝，避免接触生鱼器具。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "bass"
+        ],
+        "text": "蒸锅另加设备用水烧开，放鱼，大火蒸约10至14分钟；鱼背最厚肉处至少63℃、肉不透明且可分层。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "light_soy",
+          "water",
+          "oil"
+        ],
+        "text": "另用小锅将生抽、30 ml水和油煮沸约30秒；小心倒掉蒸鱼盘内部分腥水，取出旧葱段。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "铺上干净葱丝，浇上煮沸的调味汁；吃鱼前仔细挑除鱼刺，未熟透则继续蒸。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鱼类"
+    ],
+    "tips": [
+      "鱼重按处理后重量，鱼更大时不能照抄此蒸制时间；本配方不泼高温热油。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "鱼肉至少63℃；老人、儿童仍需仔细剔刺，去骨处理也无法保证绝对无刺。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-021",
+    "revision": 1,
+    "batch": 1,
+    "name": "番茄炖鱼片",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "fish_fillet",
+        "name": "去骨鲈鱼片",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ]
+      },
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 350,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "fish_fillet",
+          "tomato",
+          "ginger"
+        ],
+        "text": "鱼片选约5毫米厚，逐片摸查残刺；番茄洗净切块，姜切丝，生熟用具分开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "fish_fillet",
+          "starch",
+          "salt"
+        ],
+        "text": "鱼片加入玉米淀粉和1 g盐轻拌，放冷藏室腌5分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "tomato",
+          "ginger"
+        ],
+        "text": "锅中中火放油，下姜丝和番茄，炒约4分钟至软烂出汁。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "water",
+          "salt"
+        ],
+        "text": "加入350 ml水和余下2 g盐，煮沸后小火煮5分钟，让番茄味融入汤中。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "fish_fillet"
+        ],
+        "text": "转中小火逐片下鱼，汤恢复小沸后再煮约4至6分钟，鱼肉中心至少63℃，全不透明后关火。"
+      }
+    ],
+    "allergens": [
+      "鱼类"
+    ],
+    "tips": [
+      "鱼片下锅后少搅动，用勺背轻推，避免碎成渣；厚鱼片需要更长时间。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "鱼类过敏者不可食用；核查残刺，鱼肉至少63℃，不能只按汤沸腾判断。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-022",
+    "revision": 1,
+    "batch": 1,
+    "name": "蒜蓉蒸虾",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "whole_shrimp",
+        "name": "鲜虾（带壳）",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ]
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 25,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "whole_shrimp",
+          "garlic",
+          "ginger"
+        ],
+        "text": "鲜虾冷藏解冻后剪去须脚，开背去肠线并沥干；蒜切末，姜切细丝。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "light_soy",
+          "water"
+        ],
+        "text": "小锅中小火加油，炒香蒜末约30秒，加入生抽和20 ml水，煮沸即关火。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "whole_shrimp",
+          "ginger",
+          "garlic"
+        ],
+        "text": "虾单层摆入耐热浅盘，撒姜丝并铺上煮过的蒜蓉汁，尽量不要重叠。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "whole_shrimp"
+        ],
+        "text": "蒸锅另备水烧沸，入盘大火蒸约6至9分钟，虾大或数量密集时延长并逐只检查。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "whole_shrimp"
+        ],
+        "text": "确认虾肉从半透明变为珠白色且全不透明，再用夹具取盘；若中心仍透明，继续蒸熟。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "按带壳重量备料；选择新鲜或正规冷冻虾，不以蒜蓉掩盖异味。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "甲壳类过敏者排除；虾壳、虾头硬刺需剥除后入口，蒸汁和盘子很烫。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-023",
+    "revision": 1,
+    "batch": 1,
+    "name": "西蓝花炒虾仁",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "shrimp",
+        "name": "去壳虾仁",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ]
+      },
+      {
+        "key": "broccoli",
+        "name": "西蓝花",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "shrimp",
+          "broccoli",
+          "garlic"
+        ],
+        "text": "虾仁冷藏解冻，去肠线并沥干；西蓝花分小朵，流水洗净，粗梗切薄片；蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "shrimp"
+        ],
+        "text": "锅中中火放7 ml油和蒜片，加入虾仁炒约3分钟，至外层变色，盛入干净碗。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "broccoli",
+          "water"
+        ],
+        "text": "锅中加余下5 ml油，下西蓝花炒1分钟，加100 ml水，盖盖焖约4分钟至梗部变软。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "shrimp",
+          "salt"
+        ],
+        "text": "虾仁回锅，加盐，翻炒约2分钟至虾肉全不透明，西蓝花熟软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "shrimp",
+          "broccoli"
+        ],
+        "text": "开盖略收汁，检查较大的虾仁中心无透明生肉；未熟则继续加热后盛盘。"
+      }
+    ],
+    "allergens": [
+      "甲壳类"
+    ],
+    "tips": [
+      "西蓝花小朵大小一致；如果焖后仍硬，可加盖继续焖并记录修订时间。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含甲壳类；不靠虾变红判断内部熟度，虾肉须全不透明。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-024",
+    "revision": 1,
+    "batch": 1,
+    "name": "姜葱焖虾",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "whole_shrimp",
+        "name": "鲜虾（带壳）",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 15,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 25,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 80,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "whole_shrimp",
+          "ginger",
+          "scallion"
+        ],
+        "text": "虾剪须脚、开背去肠线并沥干；姜切丝，葱切段，葱白和葱绿分开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "scallion"
+        ],
+        "text": "锅中中火放油，下姜丝和葱白炒约30秒出香，不炒焦。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "whole_shrimp"
+        ],
+        "text": "放入虾翻炒约2分钟，使两面均匀受热，锅小应分批操作。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "light_soy",
+          "water",
+          "sugar",
+          "whole_shrimp"
+        ],
+        "text": "加入生抽、糖和80 ml水，煮沸后盖盖中小火焖约3分钟，开盖翻面再焖1至2分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "检查虾肉完全不透明后撒葱绿，大火翻匀约30秒即关火，留少许汤汁。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "甲壳类"
+    ],
+    "tips": [
+      "此法用少量水焖熟，不做长时间油炸；生抽有盐不再加盐。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含甲壳类、大豆、小麦；虾壳变红不是唯一熟度标准，入口前去壳去硬刺。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-025",
+    "revision": 1,
+    "batch": 1,
+    "name": "豆腐炖鱼片",
+    "category": "鱼虾海鲜类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "fish_fillet",
+        "name": "去骨鲈鱼片",
+        "amount": 300,
+        "unit": "g",
+        "allergens": [
+          "鱼类"
+        ]
+      },
+      {
+        "key": "firm_tofu",
+        "name": "老豆腐",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 500,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "fish_fillet",
+          "firm_tofu",
+          "ginger",
+          "scallion"
+        ],
+        "text": "鱼片约5毫米厚，逐片检查残刺；老豆腐切2厘米块，姜切片，葱切段。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "firm_tofu"
+        ],
+        "text": "锅中中火加油，放姜片，老豆腐下锅轻煎两面各约2分钟，避免翻碎。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "salt"
+        ],
+        "text": "加入500 ml水及盐，煮沸后小火煮约5分钟，让豆腐热透。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "fish_fillet"
+        ],
+        "text": "将鱼片分散放入汤中，恢复小沸后煮约4至6分钟，最厚处至少63℃且鱼肉不透明。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "加入葱段再煮约1分钟，确认鱼片全熟，盛入深碗，不用生鱼接触过的器具夹取。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "鱼类"
+    ],
+    "tips": [
+      "使用老豆腐更耐炖；鱼片下锅后轻推，不大力搅动。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鱼类、大豆；去骨鱼片仍可能有残刺，鱼肉至少63℃。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-002",
+    "revision": 2,
+    "batch": 1,
+    "name": "蒜蓉生菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "lettuce",
+        "name": "生菜",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "lettuce",
+          "garlic"
+        ],
+        "text": "生菜拆成单叶，流水洗去叶片和根部泥沙，弃掉腐烂叶并充分沥水；蒜切末。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic"
+        ],
+        "text": "锅中中小火加菜籽油，下蒜末炒约20秒出香，蒜开始泛黄前转下一步。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "lettuce"
+        ],
+        "text": "转中大火放生菜，连续翻炒约2至3分钟，粗梗朝锅底，让叶片和梗都熟软。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐翻匀约20秒，确认梗部熟透后立即盛盘，避免长时间焖煮大量出水。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "锅小可分两批炒，生菜沥得越干越容易炒而不变成水煮。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生菜清洗后仍需熟制；不要用接触过生肉的刀板或筷子直接接触成品。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-026",
+    "revision": 1,
+    "batch": 1,
+    "name": "手撕包菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "cabbage",
+        "name": "包菜",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "rice_vinegar",
+        "name": "纯米醋",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cabbage",
+          "garlic"
+        ],
+        "text": "包菜去外层坏叶，拆叶洗净沥干，撕成约4厘米片，粗梗单独切薄；蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic"
+        ],
+        "text": "锅中中火放油，下蒜片炒约20秒；蒜出香后先放粗梗翻炒1分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "cabbage"
+        ],
+        "text": "放入其余叶片，转中大火持续翻炒约3至4分钟，至粗梗变软、叶片熟透。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "rice_vinegar",
+          "salt",
+          "sugar"
+        ],
+        "text": "沿锅边加入纯米醋，加入盐和糖，继续翻炒约30秒，拌匀后出锅。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "这版不放辣椒，先服务清淡家庭；水分多时可分批炒。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "米醋选择配料明确的产品，已知对其配料过敏者排除；不要把残留生肉的盘子用来盛菜。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-027",
+    "revision": 1,
+    "batch": 1,
+    "name": "酸溜土豆丝",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 80,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "rice_vinegar",
+        "name": "纯米醋",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 50,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "potato",
+          "pepper",
+          "garlic"
+        ],
+        "text": "土豆去皮切约2毫米丝，清水冲去表面淀粉后充分沥干；青椒切丝，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "potato"
+        ],
+        "text": "锅中中火放油，蒜片出香后下土豆丝，翻炒约2分钟，使土豆均匀受热。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "potato"
+        ],
+        "text": "倒入50 ml水，盖盖中火焖约3分钟，开盖翻动，确认土豆丝中心没有生硬感。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pepper",
+          "rice_vinegar",
+          "salt"
+        ],
+        "text": "放青椒丝，再炒约2分钟至熟，加入米醋和盐翻炒30秒，水分基本收干后出锅。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "本稿以炒熟为先，不追求夹生脆口；土豆丝过粗需延长焖煮。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "发绿、明显发芽、腐烂的土豆不用；不可边切边生尝土豆。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-028",
+    "revision": 1,
+    "batch": 1,
+    "name": "香菇炒油菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pakchoi",
+        "name": "小油菜",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 120,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 50,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pakchoi",
+          "shiitake",
+          "garlic"
+        ],
+        "text": "小油菜掰开洗净根部泥沙，梗叶分开；鲜香菇洗净切片，蒜切末。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "shiitake"
+        ],
+        "text": "锅中中火加油，蒜末炒香，下香菇炒约2分钟至开始变软。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pakchoi",
+          "water"
+        ],
+        "text": "加入油菜梗翻炒1分钟，倒入50 ml水，盖盖焖约2分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pakchoi",
+          "salt"
+        ],
+        "text": "下油菜叶和盐，继续翻炒约2分钟，至香菇、菜梗、菜叶均熟软后盛盘。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "油菜根部最易藏沙，切开后再清洗；香菇用鲜品，不替换为未正确泡发的干品。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "只用来源可靠的栽培香菇，不采食野生不明菇；所有食材熟制后食用。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-029",
+    "revision": 1,
+    "batch": 1,
+    "name": "清炒西蓝花",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "broccoli",
+        "name": "西蓝花",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 120,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "broccoli",
+          "garlic"
+        ],
+        "text": "西蓝花分成约3厘米小朵，粗梗去老皮切薄片，流水洗净沥干；蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "broccoli"
+        ],
+        "text": "锅中中火加油，蒜片炒出香味，下西蓝花翻炒约1分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "broccoli"
+        ],
+        "text": "倒入120 ml水，煮沸后盖盖中火焖约4至5分钟，中途翻动一次。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "检查最粗菜梗可用筷子戳透，再加盐，开盖翻匀收去多余水分后出锅。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "给牙口较弱的家人可适当多焖，时间比鲜绿色外观更重要。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "清洗需注意花球缝隙；水干而菜未熟时补少量沸水继续焖，实际补水量记入试做。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-030",
+    "revision": 1,
+    "batch": 1,
+    "name": "蒜香炒菠菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "spinach",
+        "name": "菠菜",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "spinach",
+          "garlic"
+        ],
+        "text": "菠菜去根部泥沙和坏叶，拆开洗净；粗梗切段，蒜去皮切末。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "spinach"
+        ],
+        "text": "另备足量汆烫用水煮沸，菠菜先下梗约30秒，再下叶约30秒，捞出沥水。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "spinach"
+        ],
+        "text": "锅中中小火加油，蒜末炒香，加入沥干的菠菜，中火翻炒约1分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐拌匀，检查粗梗已熟软，再盛盘；不将汆烫水用于本菜调味。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "焯后轻压沥水即可，不必挤得过干；汆烫水是加工介质，不计入入口用量。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "有特定饮食限制者按既有专业建议选择食材；本菜不宣称治疗或适合所有人。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-031",
+    "revision": 1,
+    "batch": 1,
+    "name": "清炒西葫芦",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "zucchini",
+        "name": "西葫芦",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 40,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "zucchini",
+          "garlic"
+        ],
+        "text": "西葫芦洗净，老籽瓤挖去，切约3毫米半圆片；蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "zucchini"
+        ],
+        "text": "中火热锅加油，蒜片炒香，下西葫芦翻炒约2分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "zucchini"
+        ],
+        "text": "加入40 ml水，盖盖中火焖约2至3分钟，至厚片中心也变软。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "开盖加盐，翻炒约1分钟收掉多余水分，菜片熟透后出锅。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "西葫芦自身会出水，切片不要过厚；不以大火烧干锅来追求焦香。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "如烹调后出现明显异常强烈苦味，不继续食用整道菜，不靠加糖掩盖。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-032",
+    "revision": 1,
+    "batch": 1,
+    "name": "清蒸南瓜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pumpkin",
+        "name": "南瓜（去皮去瓤）",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pumpkin"
+        ],
+        "text": "南瓜去皮去瓤后称取400 g，洗净，切约1.5厘米厚片，避免厚薄差太大。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pumpkin"
+        ],
+        "text": "将南瓜铺在耐热浅盘，留出少许空隙，不叠成很厚的一堆。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pumpkin"
+        ],
+        "text": "蒸锅另备足量设备用水烧沸，放盘，中火蒸约15至20分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "pumpkin"
+        ],
+        "text": "用干净筷子戳最厚处，能轻松穿透即熟；未软继续蒸，取出后待温度合适再吃。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "南瓜本身有甜味，不额外加糖；品种含水量不同，试做记录软烂时间。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "蒸盘和蒸汁很烫，用夹具取盘；异常强烈苦味的南瓜弃食。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-033",
+    "revision": 1,
+    "batch": 1,
+    "name": "蒜蓉蒸茄子",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "eggplant",
+        "name": "茄子",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 20,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "rice_vinegar",
+        "name": "纯米醋",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 20,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "eggplant",
+          "garlic"
+        ],
+        "text": "茄子洗净去蒂，切长条且厚度不超过2厘米；蒜切末。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "eggplant"
+        ],
+        "text": "茄子平铺耐热盘，蒸锅另加设备用水烧开，上汽后中火蒸约12至15分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "light_soy",
+          "rice_vinegar",
+          "water"
+        ],
+        "text": "另起小锅中小火放油炒香蒜末，加生抽、米醋和20 ml水，煮沸约30秒即关火。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "eggplant"
+        ],
+        "text": "用筷子检查最厚茄条能轻松戳穿，未软则继续蒸；熟后倒去盘内多余蒸水。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "garlic"
+        ],
+        "text": "将煮沸的蒜蓉调味汁均匀浇在热茄子上，轻拌后食用。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "蒸软再浇汁，少油也有风味；本配方不加芝麻油，避免额外引入芝麻。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生抽通常含大豆、小麦；蒸制时间以软熟为准，器具远离生肉污染。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-034",
+    "revision": 1,
+    "batch": 1,
+    "name": "番茄炒菜花",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "cauliflower",
+        "name": "菜花",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cauliflower",
+          "tomato",
+          "garlic"
+        ],
+        "text": "菜花分小朵，粗梗切薄并洗净；番茄切块，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "tomato"
+        ],
+        "text": "锅中中火加油，炒香蒜片，下番茄炒约3分钟至变软出汁。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "cauliflower",
+          "water"
+        ],
+        "text": "放菜花翻匀，加100 ml水，煮沸后盖盖中火焖约6至8分钟，中途翻动。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt",
+          "sugar"
+        ],
+        "text": "检查菜梗可轻松戳透，加入盐和糖，开盖翻炒约1分钟，保留少量番茄汁。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "菜花比西蓝花更紧实，需按最粗梗熟度调整；番茄偏甜可在试做后修订糖量。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "花球充分拆洗；菜花焖至熟软，不以表面染红当作已经熟透。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-035",
+    "revision": 1,
+    "batch": 1,
+    "name": "山药炒胡萝卜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "yam",
+        "name": "山药（去皮）",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "yam",
+          "carrot",
+          "garlic"
+        ],
+        "text": "处理山药时戴手套，去皮后切约3毫米片；胡萝卜切同厚薄片，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "carrot"
+        ],
+        "text": "锅中中火放油，蒜片炒香，下胡萝卜炒约2分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "yam",
+          "water"
+        ],
+        "text": "放山药翻炒1分钟，倒入100 ml水，煮沸后盖盖中火焖约5至7分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "确认山药和胡萝卜中心熟透、可用筷子戳穿后加盐，开盖翻匀收去多余水分。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "山药不同品种口感差别大，此稿为熟软版；切好后尽快下锅。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生山药黏液可刺激皮肤，接触不适及时清洗；个体对山药过敏者排除。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-036",
+    "revision": 1,
+    "batch": 1,
+    "name": "清炒胡萝卜丝",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 60,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "carrot",
+          "scallion"
+        ],
+        "text": "胡萝卜去皮切约2毫米丝；小葱洗净切段，葱白和葱绿分开。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "scallion",
+          "carrot"
+        ],
+        "text": "锅中中火加油，下葱白炒香，倒入胡萝卜丝，翻炒约2分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "carrot"
+        ],
+        "text": "加入60 ml水，盖盖中火焖约3分钟，开盖翻匀，必要时再焖至熟软。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt",
+          "scallion"
+        ],
+        "text": "加入盐和葱绿，再炒约30秒，确认胡萝卜没有生硬芯后出锅。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "刀工较慢可用合适的刨丝器，注意护手；给长辈吃以熟软为宜。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生熟器具分开，刨丝时注意手指；葱绿切后单独存放，避免沾生肉汁。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-001",
+    "revision": 2,
+    "batch": 1,
+    "name": "番茄炒鸡蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "tomato",
+          "egg"
+        ],
+        "text": "番茄洗净去蒂切约2厘米块；鸡蛋打入碗中搅散，处理蛋壳后洗手。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "egg"
+        ],
+        "text": "锅中中火放10 ml油，倒入蛋液，待凝固后轻推成块，炒至没有流动蛋液，盛入干净碗。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "tomato"
+        ],
+        "text": "锅中放余下5 ml油，下番茄，中火炒约4至5分钟至软烂出汁。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg",
+          "salt"
+        ],
+        "text": "倒回鸡蛋，加盐翻匀约1至2分钟，所有蛋块彻底凝固、热透后出锅。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [
+      "番茄出汁不足时可小火加盖焖一会，避免干锅；本版不加糖。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鸡蛋；不留溏心蛋液，生蛋碗和筷子不能直接用于成品。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-037",
+    "revision": 1,
+    "batch": 1,
+    "name": "黄瓜炒鸡蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "cucumber",
+        "name": "黄瓜",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cucumber",
+          "egg",
+          "garlic"
+        ],
+        "text": "黄瓜洗净切约3毫米片，蒜切片；鸡蛋打散，加入总盐量中的1 g拌匀。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "egg"
+        ],
+        "text": "锅中中火放10 ml油，倒蛋液，翻成块至完全凝固，盛入干净盘。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "cucumber"
+        ],
+        "text": "补余下5 ml油，下蒜片和黄瓜，中火翻炒约2至3分钟至黄瓜片熟透变软。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg",
+          "salt"
+        ],
+        "text": "鸡蛋回锅，加剩余1 g盐，翻炒约1分钟至整体热透，立即盛盘。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [
+      "黄瓜不必追求生脆，本稿按熟制家常菜编写；黄瓜老籽可先去掉。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鸡蛋；黄瓜如出现异常强烈苦味，应弃食整道菜，不用调味掩盖。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-038",
+    "revision": 1,
+    "batch": 1,
+    "name": "葱花蒸蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 225,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1.5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "egg",
+          "water",
+          "salt"
+        ],
+        "text": "鸡蛋打散，加入225 ml温凉饮用水和盐轻拌，撇去浮沫，避免使用烫水直接冲蛋。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "egg"
+        ],
+        "text": "用油薄涂耐热浅碗，倒入蛋液；表面盖可耐蒸的盘子，避免凝结水直接滴入。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "蒸锅另备足量水煮沸，转中小火放碗，持续有蒸汽，蒸约15至20分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg",
+          "scallion"
+        ],
+        "text": "确认中心全部凝固、无流动蛋液，中心至少71℃；撒预先洗净切好的葱花，再蒸1分钟取出。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [
+      "碗深、鸡蛋大小会影响凝固时间；首次以3个中等大小鸡蛋试做，记录水量和实际时间。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鸡蛋；中心至少71℃，不能只看碗边凝固；不用不耐热普通保鲜膜密封蒸制。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-039",
+    "revision": 1,
+    "batch": 1,
+    "name": "家常煎豆腐",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "firm_tofu",
+        "name": "老豆腐",
+        "amount": 400,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 100,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "firm_tofu",
+          "garlic",
+          "scallion"
+        ],
+        "text": "老豆腐沥水，切约1厘米厚片，轻轻吸干表面水分；蒜切片，葱切段。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "firm_tofu"
+        ],
+        "text": "平底锅中火加油，将豆腐单层放入，煎约3分钟，定型后翻面再煎约3分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "garlic",
+          "light_soy",
+          "water",
+          "sugar"
+        ],
+        "text": "将豆腐拨向一侧，蒜片略炒出香，加生抽、糖和100 ml水，轻晃锅使调味均匀。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "firm_tofu",
+          "scallion"
+        ],
+        "text": "中小火煮约5分钟至豆腐热透，放葱段，再收汁约1分钟，保留少量汁出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "不要用嫩豆腐替换老豆腐直接煎；等一面定型再翻，减少碎裂。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含大豆、小麦；豆腐冷藏保存并按标签期限使用，有酸败异味不可煮后继续吃。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-040",
+    "revision": 1,
+    "batch": 1,
+    "name": "番茄炖豆腐",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "firm_tofu",
+        "name": "老豆腐",
+        "amount": 350,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 200,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "firm_tofu",
+          "tomato",
+          "garlic"
+        ],
+        "text": "老豆腐切约2厘米块，番茄洗净切小块，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "tomato"
+        ],
+        "text": "锅中中火加油，炒香蒜片，倒番茄炒约4分钟至软烂、汁水明显。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "firm_tofu",
+          "water"
+        ],
+        "text": "放豆腐轻翻，倒入200 ml水，煮沸后中小火煮约8分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐，用勺背轻推拌匀，再煮1分钟，确认豆腐中心热透后出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆"
+    ],
+    "tips": [
+      "番茄切小一点更易形成汤汁；拌豆腐轻推，不反复大力翻炒。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含大豆；豆腐不是可长期常温放置的食品，原料按标签冷藏，烹调后及时吃。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-041",
+    "revision": 1,
+    "batch": 1,
+    "name": "青椒炒豆腐皮",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "tofu_skin",
+        "name": "豆腐皮",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "pepper",
+        "name": "青椒",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 80,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 80,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "tofu_skin",
+          "pepper",
+          "carrot",
+          "garlic"
+        ],
+        "text": "豆腐皮选冷藏鲜品，切约1厘米条；青椒去籽切丝，胡萝卜切细丝，蒜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "garlic",
+          "carrot"
+        ],
+        "text": "锅中中火加油，蒜片炒香，先下胡萝卜丝翻炒约2分钟。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "tofu_skin",
+          "pepper",
+          "water"
+        ],
+        "text": "放豆腐皮和青椒，倒入80 ml水，煮沸后盖盖中火焖约3分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "light_soy",
+          "salt"
+        ],
+        "text": "加入生抽和盐，开盖继续翻炒约2分钟，豆腐皮和蔬菜均熟透、热透后盛盘。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "使用鲜豆腐皮而非干腐竹，二者泡发和熟制条件不同，不直接等量替换。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含大豆、小麦；冷藏豆制品按标签保存，黏滑、酸败或超过期限的不用。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-042",
+    "revision": 1,
+    "batch": 1,
+    "name": "肉末豆腐",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "pork_mince",
+        "name": "猪肉末",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "soft_tofu",
+        "name": "嫩豆腐",
+        "amount": 350,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 8,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 12,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "starch",
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 150,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "soft_tofu",
+          "ginger",
+          "garlic",
+          "scallion"
+        ],
+        "text": "嫩豆腐切约2厘米块，姜蒜切末，葱切葱花；原料与生肉分开放置。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "garlic",
+          "pork_mince"
+        ],
+        "text": "锅中中火加油，炒香姜蒜，放猪肉末炒散约4分钟，不留成团的生肉芯。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "light_soy",
+          "water",
+          "soft_tofu"
+        ],
+        "text": "加入生抽和130 ml水，煮沸后放豆腐，轻推拌匀，小火煮约6分钟。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "starch",
+          "water"
+        ],
+        "text": "淀粉与剩余20 ml水调匀，边轻推边分次倒入锅中，保持小沸约1分钟至汤汁稍稠。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion",
+          "pork_mince"
+        ],
+        "text": "放葱花再煮1分钟，确认肉末彻底熟透、中心达到本稿74℃目标后出锅。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "用勺背轻推嫩豆腐，避免煮碎；不使用豆瓣酱，减少辣度和复合配料。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含大豆、小麦；肉末要打散彻底熟透，调过生肉的碗勺不用来盛成品。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-003",
+    "revision": 2,
+    "batch": 1,
+    "name": "紫菜蛋花汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "nori",
+        "name": "干紫菜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "nori",
+          "egg"
+        ],
+        "text": "按紫菜包装说明处理并检查杂质；鸡蛋打入碗中搅散，处理蛋壳后洗手。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "water",
+          "nori"
+        ],
+        "text": "锅中倒600 ml水煮沸，放紫菜，小火煮约1分钟至充分展开。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "保持汤沸腾，蛋液细流缓慢倒入，待凝固后用干净勺子轻搅散。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "salt",
+          "oil"
+        ],
+        "text": "继续煮至全部蛋花凝固、汤重新沸腾，再加盐和油拌匀，盛碗后防烫。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [
+      "本稿不加虾皮，不默认引入甲壳类；是否需要清洗紫菜以具体包装为准。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鸡蛋；蛋液全部凝固后才出锅，开封紫菜受潮发霉即弃用。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-043",
+    "revision": 1,
+    "batch": 1,
+    "name": "冬瓜排骨汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 100,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "pork_ribs",
+        "name": "猪排骨",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "winter_melon",
+        "name": "冬瓜（去皮去瓤）",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 12,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 1300,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "pork_ribs",
+          "winter_melon",
+          "ginger"
+        ],
+        "text": "排骨请商家剁段并检查碎骨；冬瓜切约2厘米块，姜切片。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "pork_ribs",
+          "water",
+          "ginger"
+        ],
+        "text": "排骨、姜和1300 ml水放汤锅，煮沸后撇浮沫，转小火保持轻沸，盖盖留缝。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "pork_ribs"
+        ],
+        "text": "炖约60分钟，期间观察水量防烧干；肉厚处中心达到74℃作为本稿保守目标。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "winter_melon"
+        ],
+        "text": "放入冬瓜，继续小火煮约15至20分钟，至冬瓜半透明、排骨肉软。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐拌匀，关火盛汤；若实际需要补水，补沸水并记录数量供试做修订。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "用带盖汤锅减少蒸发，此为家常汤，不以久炖作为营养功效宣传。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "喝汤吃肉均注意碎骨和温度；不能以汤滚过代替排骨肉厚处熟透。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-044",
+    "revision": 1,
+    "batch": 1,
+    "name": "番茄蛋汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 300,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 700,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "tomato",
+          "egg",
+          "scallion"
+        ],
+        "text": "番茄洗净切小块，鸡蛋搅散，小葱洗净切葱花，使用干净器具。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "tomato"
+        ],
+        "text": "锅中中火加油，下番茄炒约3分钟，至开始软烂出汁。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "salt"
+        ],
+        "text": "倒700 ml水，煮沸后小火煮约4分钟，加入盐拌匀。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "egg"
+        ],
+        "text": "保持汤沸腾，蛋液细流倒入，凝固后轻推，继续煮至所有蛋花凝固、汤再次沸腾。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "加入葱花煮约30秒，关火盛入深碗，待稍凉后食用。"
+      }
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "tips": [
+      "先把番茄炒软再加水，汤味更均匀；不要为求嫩滑提前停火留下生蛋液。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含鸡蛋；处理蛋壳后洗手，生蛋碗不能直接盛汤。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-045",
+    "revision": 1,
+    "batch": 1,
+    "name": "白萝卜牛肉汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 160,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "beef_braise",
+        "name": "牛腩",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "radish",
+        "name": "白萝卜",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 12,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 1400,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "beef_braise",
+          "radish",
+          "ginger"
+        ],
+        "text": "牛腩切约3厘米块，白萝卜去皮切约2厘米块，姜切片，生肉处理后清洗刀板。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "beef_braise",
+          "ginger",
+          "water"
+        ],
+        "text": "牛腩、姜和1400 ml水入汤锅，大火煮沸，撇去浮沫，转小火保持轻沸。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "beef_braise"
+        ],
+        "text": "盖盖留缝炖约90分钟，中途检查水位，不让汤烧干，牛肉仍硬可继续炖。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "radish"
+        ],
+        "text": "放入白萝卜再煮25至30分钟，萝卜能轻松戳透、牛肉软烂且中心达到本稿74℃目标。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加入盐拌匀，关火盛出；如中途补沸水，记录补水量和延长时间，供试做修订。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "炖肉部位和牛龄影响软烂时间；不用嫩炒牛肉替代后仍照抄90分钟。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "肉需彻底熟制，中心达到74℃为保守目标；盛汤防烫，不将整锅汤长时间常温放置。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-046",
+    "revision": 1,
+    "batch": 1,
+    "name": "玉米胡萝卜鸡汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 60,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "chicken_leg",
+        "name": "去骨鸡腿肉",
+        "amount": 350,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "corn_cob",
+        "name": "玉米棒（去苞叶）",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 1200,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "chicken_leg",
+          "corn_cob",
+          "carrot",
+          "ginger"
+        ],
+        "text": "去骨鸡腿肉切大块；玉米洗净切段，胡萝卜切块，姜切片，生鸡不冲洗。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "chicken_leg",
+          "corn_cob",
+          "carrot",
+          "ginger",
+          "water"
+        ],
+        "text": "所有原料加1200 ml水入汤锅，大火煮沸后撇沫，转小火保持轻沸。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "chicken_leg"
+        ],
+        "text": "盖盖留缝炖约35分钟，中途翻动并检查水位；鸡肉最厚处中心至少74℃。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "corn_cob",
+          "carrot"
+        ],
+        "text": "确认玉米熟透、胡萝卜可轻松戳穿，若仍硬继续炖至熟软，不只按计时出锅。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "salt"
+        ],
+        "text": "加盐再煮1分钟，盛汤时将玉米段夹稳，待不烫口后食用。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "去骨鸡腿肉减少碎骨，口感比鸡胸更耐炖；设备和锅盖影响蒸发量，首次记录。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "生鸡不冲洗，避免飞溅污染；鸡肉中心至少74℃，煮汤不自动证明内部熟透。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-047",
+    "revision": 1,
+    "batch": 1,
+    "name": "菠菜豆腐汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "spinach",
+        "name": "菠菜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "firm_tofu",
+        "name": "老豆腐",
+        "amount": 250,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 700,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "spinach",
+          "firm_tofu"
+        ],
+        "text": "菠菜去根部泥沙并洗净，粗梗切段；豆腐沥水切约2厘米块。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "spinach"
+        ],
+        "text": "另备汆烫水煮沸，菠菜先下梗30秒，再下叶30秒，捞出沥水，弃去汆烫水。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "water",
+          "firm_tofu"
+        ],
+        "text": "另用汤锅倒700 ml饮用水煮沸，下豆腐，小火煮约5分钟使中心热透。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "spinach",
+          "salt",
+          "oil"
+        ],
+        "text": "加入焯过菠菜、盐和油，再煮约2分钟至菠菜熟软、全锅热透，关火盛碗。"
+      }
+    ],
+    "allergens": [
+      "大豆"
+    ],
+    "tips": [
+      "汆烫水不计入入口汤量；菠菜与豆腐搭配不作治疗或禁忌结论。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含大豆；有特定饮食限制者按既有专业建议选食材；豆腐按标签冷藏并及时食用。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-048",
+    "revision": 1,
+    "batch": 1,
+    "name": "鸡蛋蔬菜炒饭",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "cooked_rice",
+        "name": "已熟米饭",
+        "amount": 400,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "carrot",
+        "name": "胡萝卜",
+        "amount": 80,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "pea",
+        "name": "豌豆粒",
+        "amount": 60,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 10,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 8,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "cooked_rice",
+          "carrot",
+          "pea",
+          "scallion",
+          "egg"
+        ],
+        "text": "米饭用刚煮熟稍散热的，或正确冷藏米饭；胡萝卜切5毫米丁，豌豆洗净，葱切花，鸡蛋打散。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "egg"
+        ],
+        "text": "锅中中火放8 ml油，倒入蛋液炒成小块至完全凝固，盛入干净盘。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "oil",
+          "carrot",
+          "pea"
+        ],
+        "text": "锅中补剩余7 ml油，下胡萝卜丁和豌豆，中小火炒约5分钟至豌豆、胡萝卜熟透。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "cooked_rice",
+          "egg",
+          "light_soy",
+          "salt"
+        ],
+        "text": "放米饭，用锅铲压散，鸡蛋回锅，加生抽和盐，中火持续翻炒约4至5分钟。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "scallion"
+        ],
+        "text": "撒葱花翻匀；若用冷藏饭，翻炒至各处至少74℃再盛盘，趁热吃，不反复冷却翻热。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦",
+      "鸡蛋"
+    ],
+    "tips": [
+      "不要求隔夜饭；按已熟米饭400 g称量，不按生米等重替换。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "米饭煮后及时吃或迅速冷藏，常温久放饭不用；再次加热至少74℃，加热不能挽救保存不当的米饭。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-049",
+    "revision": 1,
+    "batch": 1,
+    "name": "葱油拌面",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "ingredients": [
+      {
+        "key": "noodle",
+        "name": "小麦挂面",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [
+          "小麦"
+        ]
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 40,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "light_soy",
+        "name": "生抽",
+        "amount": 15,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "dark_soy",
+        "name": "老抽",
+        "amount": 3,
+        "unit": "ml",
+        "allergens": [
+          "大豆",
+          "小麦"
+        ]
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "amount": 3,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 80,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "scallion",
+          "noodle"
+        ],
+        "text": "小葱洗净充分沥水，切约5厘米段，葱白葱绿分开；挂面按干重200 g备好。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "oil",
+          "scallion"
+        ],
+        "text": "小锅中小火加油，下葱白煎约2分钟，再放葱绿煎约2分钟至软香，不将葱炸黑。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "light_soy",
+          "dark_soy",
+          "sugar",
+          "water"
+        ],
+        "text": "加入生抽、老抽、糖和80 ml水，小心防溅，煮沸约1分钟，关火保温。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "noodle"
+        ],
+        "text": "另锅加足量煮面水并煮沸，下挂面，按包装时间煮至无硬芯，捞出沥水，不直接食用未熟面。"
+      },
+      {
+        "order": 5,
+        "ingredientKeys": [
+          "noodle",
+          "scallion"
+        ],
+        "text": "将热面放入干净大碗，加入葱和葱油汁充分拌匀，及时食用。"
+      }
+    ],
+    "allergens": [
+      "大豆",
+      "小麦"
+    ],
+    "tips": [
+      "葱油小火制作，不追求焦黑；不同面条吸水性不同，先放大部分汁再按口味拌入余量。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "含小麦、大豆；挂面标签如含鸡蛋等其他致敏物需额外标注；煮面用水属加工介质。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fm-050",
+    "revision": 1,
+    "batch": 1,
+    "name": "南瓜米饭",
+    "category": "主食类",
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "中等",
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "大米",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "pumpkin",
+        "name": "南瓜（去皮去瓤）",
+        "amount": 200,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 300,
+        "unit": "ml",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "ingredientKeys": [
+          "rice",
+          "pumpkin"
+        ],
+        "text": "大米150 g淘洗后沥水；南瓜去皮去瓤后称200 g，切约1.5厘米丁。"
+      },
+      {
+        "order": 2,
+        "ingredientKeys": [
+          "rice",
+          "water",
+          "pumpkin"
+        ],
+        "text": "大米放电饭煲，加300 ml饮用水，南瓜铺在上面；首次按所用电饭煲说明核对该米量与水量。"
+      },
+      {
+        "order": 3,
+        "ingredientKeys": [
+          "rice",
+          "pumpkin"
+        ],
+        "text": "选择普通煮饭程序，通常约30至40分钟；不得用保温程序代替煮饭。"
+      },
+      {
+        "order": 4,
+        "ingredientKeys": [
+          "rice",
+          "pumpkin"
+        ],
+        "text": "程序结束焖5分钟，开盖翻松，确认米粒无硬芯、南瓜全软；如夹生按设备说明补水并重新煮熟。"
+      }
+    ],
+    "allergens": [],
+    "tips": [
+      "不同米种吸水率不同，300 ml为候选起点，试做记录后固定适配范围；不是电饭煲厂家通用配方。",
+      "用量为2人份参考；总时间含备菜，不含冷冻原料解冻。"
+    ],
+    "safetyNotes": [
+      "煮后及时吃，余饭尽快分浅容器冷藏；南瓜出现异常强烈苦味弃食。",
+      "生熟器具分开，处理生食后洗手；配料包装标注的致敏物优先于本候选稿。"
+    ],
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 首批候选配方编写，未复制第三方菜谱；安全原则见 docs/food-safety-basis.md",
+      "license": "待项目权利人确认对外许可",
+      "commit": null
+    },
+    "status": "in_review",
+    "requiresTrial": true,
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  }
+]
