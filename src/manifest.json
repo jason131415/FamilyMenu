@@ -1,0 +1,20 @@
+{
+  "name": "妈妈今天做啥菜",
+  "appid": "",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "vueVersion": "3",
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "妈妈今天做啥菜"
+  },
+  "uniStatistics": {
+    "enable": false
+  }
+}

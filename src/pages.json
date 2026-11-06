@@ -1,0 +1,57 @@
+{
+  "pages": [
+    {
+      "path": "pages/today/index",
+      "style": {
+        "navigationBarTitleText": "今天吃啥"
+      }
+    },
+    {
+      "path": "pages/recipes/index",
+      "style": {
+        "navigationBarTitleText": "家常菜谱"
+      }
+    },
+    {
+      "path": "pages/shopping/index",
+      "style": {
+        "navigationBarTitleText": "买菜清单"
+      }
+    },
+    {
+      "path": "pages/family/index",
+      "style": {
+        "navigationBarTitleText": "我的家庭"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F7F4EA",
+    "backgroundColor": "#F7F4EA"
+  },
+  "tabBar": {
+    "color": "#62685C",
+    "selectedColor": "#304C39",
+    "backgroundColor": "#FFFEF8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/today/index",
+        "text": "今天吃啥"
+      },
+      {
+        "pagePath": "pages/recipes/index",
+        "text": "家常菜谱"
+      },
+      {
+        "pagePath": "pages/shopping/index",
+        "text": "买菜清单"
+      },
+      {
+        "pagePath": "pages/family/index",
+        "text": "我的家庭"
+      }
+    ]
+  }
+}

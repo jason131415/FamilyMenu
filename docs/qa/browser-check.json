@@ -1,0 +1,29 @@
+{
+  "scope": "H5 browser only; not WeChat validation",
+  "viewport": "390x844",
+  "results": [
+    {
+      "page": "today",
+      "loaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "page": "recipes",
+      "loaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "page": "shopping",
+      "loaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "page": "family",
+      "loaded": true,
+      "horizontalOverflow": false
+    }
+  ],
+  "errors": [],
+  "searchAndDetail": true,
+  "emptySearch": true
+}

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "fm-001",
+    "name": "番茄炒鸡蛋",
+    "category": "鸡蛋豆制品",
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "简单",
+    "allergens": [
+      "鸡蛋"
+    ],
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "key": "oil",
+        "name": "食用油",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "番茄洗净去蒂，切成约 2 厘米块；鸡蛋打入碗中，搅散至蛋白蛋黄混匀。"
+      },
+      {
+        "order": 2,
+        "text": "中火热锅，加入 10 ml 油，倒入蛋液；凝固后轻推成块，确认没有流动蛋液后盛出。"
+      },
+      {
+        "order": 3,
+        "text": "锅内加余下 5 ml 油，放入番茄，中火翻炒约 3 至 5 分钟，至番茄变软出汁。"
+      },
+      {
+        "order": 4,
+        "text": "倒回鸡蛋，加入 2 g 盐，翻炒约 1 分钟，全部热透后出锅。"
+      }
+    ],
+    "tips": [
+      "番茄出汁少时可加 20 ml 水；用量为参考值。"
+    ],
+    "safetyNotes": [
+      "鸡蛋彻底加热；接触生蛋的器具用后清洗。"
+    ],
+    "schemaVersion": 1,
+    "revision": 1,
+    "status": "draft",
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 初始化编写样例，未经试做",
+      "license": "待权利人确认",
+      "commit": null
+    },
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "id": "fm-002",
+    "name": "蒜蓉生菜",
+    "category": "蔬菜类",
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "简单",
+    "allergens": [],
+    "ingredients": [
+      {
+        "key": "lettuce",
+        "name": "生菜",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "key": "garlic",
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g"
+      },
+      {
+        "key": "oil",
+        "name": "食用油",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "生菜拆成单叶，流水洗净叶片和根部泥沙，沥干；蒜去皮切末。"
+      },
+      {
+        "order": 2,
+        "text": "锅中倒油，中小火加热，放蒜末炒约 20 秒至出香，避免炒焦。"
+      },
+      {
+        "order": 3,
+        "text": "放入生菜，转大火，持续翻炒约 2 分钟至叶片变软、梗部熟透。"
+      },
+      {
+        "order": 4,
+        "text": "加入盐拌匀，即刻盛盘；若锅太小可分两批炒，避免大量出水。"
+      }
+    ],
+    "tips": [
+      "先洗再切，尽量沥干水分。"
+    ],
+    "safetyNotes": [
+      "腐烂叶片弃用，洗净后再烹饪。"
+    ],
+    "schemaVersion": 1,
+    "revision": 1,
+    "status": "draft",
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 初始化编写样例，未经试做",
+      "license": "待权利人确认",
+      "commit": null
+    },
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  },
+  {
+    "id": "fm-003",
+    "name": "紫菜蛋花汤",
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "简单",
+    "allergens": [
+      "鸡蛋"
+    ],
+    "ingredients": [
+      {
+        "key": "nori",
+        "name": "干紫菜",
+        "amount": 5,
+        "unit": "g"
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "key": "water",
+        "name": "水",
+        "amount": 600,
+        "unit": "ml"
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "key": "oil",
+        "name": "食用油",
+        "amount": 3,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "按紫菜包装要求处理并检查杂质；鸡蛋打入碗中搅散。"
+      },
+      {
+        "order": 2,
+        "text": "汤锅加 600 ml 水煮沸，放入紫菜，小火煮约 1 分钟。"
+      },
+      {
+        "order": 3,
+        "text": "保持汤沸腾，将蛋液沿锅边缓慢倒入，待凝固后轻轻搅散。"
+      },
+      {
+        "order": 4,
+        "text": "继续煮至蛋花全部凝固、汤再次沸腾，加入盐和油，搅匀出锅。"
+      }
+    ],
+    "tips": [
+      "蛋液细流倒入，蛋花更均匀。"
+    ],
+    "safetyNotes": [
+      "对蛋过敏者不可食用；不加入未标注的虾皮等过敏原。"
+    ],
+    "schemaVersion": 1,
+    "revision": 1,
+    "status": "draft",
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 初始化编写样例，未经试做",
+      "license": "待权利人确认",
+      "commit": null
+    },
+    "review": {
+      "reviewer": null,
+      "reviewedAt": null,
+      "checks": []
+    }
+  }
+]
