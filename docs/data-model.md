@@ -39,4 +39,4 @@ Household为adults、children、seniors及选填males、females和appetite；年
 TodayMenu按本机日期保存唯一recipeId数组；ShoppingChecked按同日保存食材key+unit。人数或菜单改变后清空勾选，避免误认已备数量。当前没有服务端用户身份或家庭共享。
 editorial_reviewed表示AI已做来源对照、编辑和安全检查，review.method必须明确，不要求人工逐道试做。原approved及旧人审/试做记录作为历史协议保留，不冒充当前已实测。
 
-当前本机餐次模型已升级：plans:v2按date保存lunch/dinner，每餐独立generatedIds/manualIds/confirmed/round/people。家庭人数变化重搭两餐并保留手动项；全天清单按两餐分别换算后合并。旧单日选菜键保留，不再作为当前推荐状态。确认采用不等于实际做过，实际做菜历史未实现。
+当前本机餐次模型为plans:v3按date保存lunch/dinner，每餐独立generatedIds/manualIds/shownIds/confirmed/round/household/missingRoles；household含年龄分组、性别与饭量。只改当前餐人数并重搭该餐，另一餐完整保留；全天清单按两餐各自人数、饭量和同类菜分摊后合并。household:v2存两餐默认人数及共用preferences（excludedAllergens/excludedIngredientKeys/maxSpice/preferSoft）；菜单存preferenceSignature，冷启动也复查新禁忌。兼容读取旧v1家庭设置/v2菜单，不删除历史。旧单日选菜键保留，不再作为当前推荐状态。确认采用不等于实际做过，实际做菜历史未实现。

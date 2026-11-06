@@ -8,9 +8,9 @@
 
 人数同时决定菜数与分量：1人两菜，2–3人两菜一汤，4–5人三菜一汤，6–8人四菜一汤，9–12人五菜一汤。菜多时同类分量分摊，详情、步骤和采购一致；性别不直接决定食量。
 
-已接入50道经来源对照和AI编辑校核的常用菜谱，不要求用户逐道审核/试做。支持独立详情、手动调整、两餐分别保存，以及当前餐/全天采购和勾选保存。
+已接入57道（首批50道加7道快手汤）经来源对照和AI编辑校核的常用菜谱，不要求用户逐道审核/试做。支持独立详情、手动调整、两餐分别保存，以及当前餐/全天采购和勾选保存。
 
-仍未做云端身份共享、口味/忌口设置、收藏、真实做菜历史或微信真机验收。见[当前状态](docs/current-status.md)和[推荐规则](docs/recommendation.md)。
+已支持两餐分别记住人数/饭量，以及全家共用的口味、忌口和过敏原设置。仍未做云端身份共享、收藏、真实做菜历史或微信真机验收。见[当前状态](docs/current-status.md)和[推荐规则](docs/recommendation.md)。
 
 ## 本地运行
 
@@ -33,14 +33,14 @@ npm run dev:mp-weixin
 - [PRD](docs/PRD.md)：用户场景、四个入口和 MVP 边界。
 - [架构](docs/architecture.md) / [数据模型](docs/data-model.md)：CloudBase 链路与多家庭隔离。
 - [菜谱分批导入与审核](docs/recipe-pipeline.md)：50 → 100 → 150 → 200 的质量门禁。
-- [内容质量与来源对照](docs/content-quality.md)：50条对照记录，区分同菜版本和技法变体；试做为可选反馈。
+- [内容质量与来源对照](docs/content-quality.md)：57条对照记录，区分同菜版本和技法变体；试做为可选反馈。
 - [视觉与素材](docs/visual-assets.md)：新版视觉、AI示意图来源及最终提示词。
 - [MVP 任务与验收](docs/mvp-plan.md)：开发顺序与实际验收条件。
 - [开源复用与许可](docs/open-source.md)：模板、依赖、内容与图片权利。
 - [CloudBase 配置说明](cloudbase/README.md)：占位配置与待执行步骤。
 - [仓库目标](docs/repository.md)：GitHub 私有仓库已按用户授权创建并推送；未公开发布。
 
-`npm run verify` 核验类型、29项测试、常用目录、来源记录、文档及微信/H5构建。`npm run prepare:batch` 只在本地导出当前校核目录，不上传云端。`data/batch-01`及`npm run check:archive`保留旧方案历史，不再作为当前用户使用前置门禁。
+`npm run verify` 核验类型、37项测试、常用目录、来源记录、文档及微信/H5构建。`npm run prepare:batch` 只在本地导出当前校核目录，不上传云端。`data/batch-01`及`npm run check:archive`保留旧方案历史，不再作为当前用户使用前置门禁。
 
 ## 项目许可
 

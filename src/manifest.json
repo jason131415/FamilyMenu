@@ -1,8 +1,8 @@
 {
   "name": "妈妈今天做啥菜",
   "appid": "",
-  "versionName": "0.1.0",
-  "versionCode": "10",
+  "versionName": "0.2.0",
+  "versionCode": "20",
   "vueVersion": "3",
   "mp-weixin": {
     "appid": "wx371ed15ecdd59aba",

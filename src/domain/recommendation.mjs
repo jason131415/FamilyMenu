@@ -28,7 +28,7 @@ export function recommendMenu(catalog,options={}) {
  const manualIds=Array.isArray(options.manualIds)?options.manualIds:[]
  const blockedIngredients=options.excludedIngredientKeys || []
  const blockedAllergens=options.excludedAllergens || []
- const eligible=catalog.filter(r=>['editorial_reviewed','approved'].includes(r.status)&&!manualIds.includes(r.id)&&!boneHeavy.has(r.id)&&r.minutes<=45&&!r.ingredients.some(i=>blockedIngredients.includes(i.key))&&!r.allergens.some(a=>blockedAllergens.includes(a)))
+ const eligible=catalog.filter(r=>['editorial_reviewed','approved'].includes(r.status)&&!manualIds.includes(r.id)&&!boneHeavy.has(r.id)&&r.minutes<=45&&!r.ingredients.some(i=>blockedIngredients.includes(i.key))&&![...r.allergens,...r.ingredients.flatMap(i=>i.allergens||[])].some(a=>blockedAllergens.includes(a))&&(options.maxSpice===undefined||recipeSpice(r)<=options.maxSpice))
  const structure=menuStructure(options.people)
  const slots=Object.entries(structure).flatMap(([role,n])=>Array(n).fill(role))
  const issues=[]
@@ -43,7 +43,7 @@ export function recommendMenu(catalog,options={}) {
  }
  const scored=eligible.map(r=>{
    let score=(hash(`${options.seed||'familymenu'}:${options.meal||'dinner'}:${options.round||0}:${r.id}`)%10000)/500
-   if(easyToEat.has(r.id)) score+=options.seniors||options.children?16:8
+   if(easyToEat.has(r.id)||r.texture==='soft') score+=options.preferSoft?24:options.seniors||options.children?16:8
    if(r.minutes<=25) score+=4
    if(options.currentIds?.includes(r.id)) score-=100
    if(options.otherMealIds?.includes(r.id)) score-=80
@@ -79,3 +79,4 @@ export function recommendMenu(catalog,options={}) {
  return {generatedIds:chosen,manualIds:manualIds.filter(id=>catalog.some(r=>r.id===id)),complete:issues.length===0,missingRoles:issues,shownIds}
 }
 export function defaultMeal(hour) { return hour<14 ? 'lunch' : 'dinner' }
+import {recipeSpice} from './preferences.mjs'

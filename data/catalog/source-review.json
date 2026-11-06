@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "reviewedAt": "2026-11-06",
   "method": "source-crosscheck-and-editorial-review-by-AI",
-  "recipeCount": 50,
-  "recipeSha256Lf": "2d24bd19eed9bfbdcdd247ffd4dd6bf925860226c54fee37cf82f5b9f41c3425",
+  "recipeCount": 57,
+  "recipeSha256Lf": "35859bdd709cefe20b12ed534174744d476710be7b46818bf2e6193cea764b96",
   "referenceRepository": "Anduin2017/HowToCook",
   "referenceCommit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
   "referenceLicense": "Unlicense",
-  "fetchedReferenceCount": 45,
-  "usedReferenceCount": 44,
+  "fetchedReferenceCount": 50,
+  "usedReferenceCount": 50,
   "references": [
     {
       "name": "香干肉丝",
@@ -361,6 +361,54 @@
       "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
       "sha256": "385b0c02d500dd38b124f6a5a0c789f3316d2db1b076f4d9c93ee344ec818848",
       "chars": 518
+    },
+    {
+      "name": "金针菇汤",
+      "path": "dishes/soup/金针菇汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "b68d4c0b7410c0e649006006ea17c8b094d31592515474780ac02d4fb39a6100",
+      "chars": 511
+    },
+    {
+      "name": "勾芡香菇汤",
+      "path": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "b4358b1495e95703a0b5d9ded54ef7ec765e5e90931ad56179a149ed0f900fd1",
+      "chars": 674
+    },
+    {
+      "name": "白萝卜丝清汤",
+      "path": "dishes/soup/白萝卜丝清汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%99%BD%E8%90%9D%E5%8D%9C%E4%B8%9D%E6%B8%85%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "831984fffffa783d7e624c7f48c39c726bccad6cbe50955db98a3cf2e01deb97",
+      "chars": 608
+    },
+    {
+      "name": "上汤娃娃菜",
+      "path": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "3f78058f94d453648d94822db0384aafcb2b24736d8d6f4d60189fc6b21643db",
+      "chars": 731
+    },
+    {
+      "name": "罗宋汤",
+      "path": "dishes/soup/罗宋汤.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%BD%97%E5%AE%8B%E6%B1%A4.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "9aa5821a268ab24e65f45981c4b3fb929f4e4616e540b6231daa7bc4aa93dc1d",
+      "chars": 952
+    },
+    {
+      "name": "白灼虾",
+      "path": "dishes/aquatic/白灼虾/白灼虾.md",
+      "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+      "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+      "sha256": "6296adcbaaeb2ecd0280c60b22c91d1c4a97b888791320942e4787b9d58f9b43",
+      "chars": 757
     }
   ],
   "policy": "逐道来源对照、编辑和安全检查由AI完成；试做为可选反馈，不要求用户逐道审核；不声称实际试做或独立人工签字。",
@@ -978,6 +1026,95 @@
       "editorialNotes": "以电饭煲正常煮饭与南瓜熟软为依据，米水比需依米种和设备调整，非统一厂家配方。",
       "reviewedBy": "FamilyMenu AI 内容校核",
       "actualCookTestPerformed": false
+    },
+    {
+      "recipeId": "fm-051",
+      "revision": 1,
+      "name": "冬瓜香菇汤",
+      "editorialNotes": "原创蔬菜清汤变体；去肉、去鸡精与勾芡，鲜香菇充分沸煮，冬瓜薄片以软透为终点，25分钟为备菜加煮制估算。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-052",
+      "revision": 1,
+      "name": "白菜豆腐汤",
+      "editorialNotes": "原创白菜豆腐变体，去除加工肉及皮蛋，不照搬原方盐糖和时长；按较厚菜帮先入锅、软透终点补全做法，大豆双层标注。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-053",
+      "revision": 1,
+      "name": "冬瓜虾仁汤",
+      "editorialNotes": "原创冬瓜虾仁清汤；冬瓜先软透、虾仁后下避免久煮，甲壳类双层标注；不用源菜蘸料，不复制源菜时长。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-054",
+      "revision": 1,
+      "name": "金针菇蛋花汤",
+      "editorialNotes": "源文给出金针菇加鸡蛋分支；将源文过高盐量改为1g/2人，去味精与香油，延长金针菇沸煮并明确蛋液凝固。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-055",
+      "revision": 1,
+      "name": "紫菜香菇豆腐汤",
+      "editorialNotes": "原创三种常见汤料组合，来源是分项技法对照而非同名完整原方；去蛋加豆腐保留大豆标注，用统一nori食材key。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-056",
+      "revision": 1,
+      "name": "白萝卜丝清汤",
+      "editorialNotes": "同菜对照；2人600ml水、1g盐，改菜籽油避免新增芝麻过敏原，切细并煮软；不沿用源文营养疗效描述。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%99%BD%E8%90%9D%E5%8D%9C%E4%B8%9D%E6%B8%85%E6%B1%A4.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
+    },
+    {
+      "recipeId": "fm-057",
+      "revision": 1,
+      "name": "番茄土豆汤",
+      "editorialNotes": "原创简化素汤；源文为2–3小时肉汤，不作为30分钟时长依据。删除肉类和高汤，土豆改1厘米丁，备菜约8分钟加炒煮约22分钟并以软透为终点。",
+      "references": [
+        "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%BD%97%E5%AE%8B%E6%B1%A4.md"
+      ],
+      "actualCookTestPerformed": false,
+      "reviewedBy": "FamilyMenu AI 内容校核",
+      "relation": "同菜或技法变体，具体见editorialNotes"
     }
   ]
 }

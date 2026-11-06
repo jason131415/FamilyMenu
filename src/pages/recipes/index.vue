@@ -4,14 +4,12 @@ import { onShow } from '@dcloudio/uni-app'
 import BrandHeader from '../../components/BrandHeader.vue'
 import RecipePreview from '../../components/RecipePreview.vue'
 import { recipes } from '../../data/catalog'
-import { useHousehold } from '../../services/household'
 import { useTodayMenu } from '../../services/menu'
-const { total }=useHousehold()
-const { isAdded, addRecipe, refresh, selectedRecipes, mealLabel }=useTodayMenu()
+const { total,allowed,isAdded, addRecipe, refresh, selectedRecipes, mealLabel }=useTodayMenu()
 const keyword=ref(''),category=ref('全部')
 const categories=['全部','荤菜','蔬菜类','鸡蛋豆制品','汤羹类','主食类']
 const labels:Record<string,string>={'蔬菜类':'清爽蔬菜','鸡蛋豆制品':'鸡蛋豆腐','汤羹类':'暖心汤羹','主食类':'米面主食'}
-const filtered=computed(()=>recipes.filter(r=>(category.value==='全部'||(category.value==='荤菜'?['猪牛羊肉类','鸡鸭类','鱼虾海鲜类'].includes(r.category):r.category===category.value))&&(r.name.includes(keyword.value.trim())||r.ingredients.some(i=>i.name.includes(keyword.value.trim())))))
+const filtered=computed(()=>recipes.filter(r=>allowed(r)&&(category.value==='全部'||(category.value==='荤菜'?['猪牛羊肉类','鸡鸭类','鱼虾海鲜类'].includes(r.category):r.category===category.value))&&(r.name.includes(keyword.value.trim())||r.ingredients.some(i=>i.name.includes(keyword.value.trim())))))
 onShow(refresh)
 function clearFilters(){keyword.value='';category.value='全部'}
 function settings(){uni.switchTab({url:'/pages/family/index'})}

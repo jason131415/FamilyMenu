@@ -2,16 +2,14 @@
 import {computed} from 'vue'
 import {onShow} from '@dcloudio/uni-app'
 import BrandHeader from '../../components/BrandHeader.vue'
-import {useHousehold} from '../../services/household'
 import {useTodayMenu} from '../../services/menu'
-const {total}=useHousehold()
-const {mealLabel,shoppingScope,shoppingRecipes,ingredients,checkedKeys,selectMeal,selectShoppingScope,toggleChecked,refresh,saveError}=useTodayMenu()
+const {shoppingPeopleLabel,mealLabel,shoppingScope,shoppingRecipes,ingredients,checkedKeys,selectMeal,selectShoppingScope,toggleChecked,refresh,saveError}=useTodayMenu()
 const rangeLabel=computed(()=>shoppingScope.value==='day'?'今天两餐':shoppingScope.value==='lunch'?'午餐':'晚餐')
 onShow(refresh)
 function menu(){if(shoppingScope.value!=='day')selectMeal(shoppingScope.value);uni.switchTab({url:'/pages/today/index',success:()=>uni.pageScrollTo({scrollTop:0,duration:0})})}
 </script>
 <template><view class="page">
- <BrandHeader /><text class="eyebrow">照着准备，不用再列清单</text><text class="title">买菜清单</text><text class="subtitle">{{ rangeLabel }}，按 {{ total }} 人准备。</text>
+ <BrandHeader /><text class="eyebrow">照着准备，不用再列清单</text><text class="title">买菜清单</text><text class="subtitle">{{ rangeLabel }}，{{ shoppingPeopleLabel }}。</text>
  <view class="range-tabs"><button :class="{active:shoppingScope==='lunch'}" @click="selectShoppingScope('lunch')">午餐</button><button :class="{active:shoppingScope==='dinner'}" @click="selectShoppingScope('dinner')">晚餐</button><button :class="{active:shoppingScope==='day'}" @click="selectShoppingScope('day')">今天两餐</button></view>
  <template v-if="ingredients.length"><view class="shopping-summary"><text>{{ shoppingRecipes.length }} 道菜 · {{ ingredients.length }} 种食材</text><text>点一下标记已备好</text></view><view class="shopping-list"><button v-for="item in ingredients" :key="item.key" class="shopping-row" :class="{checked:checkedKeys.includes(item.key)}" :aria-label="(checkedKeys.includes(item.key)?'取消已备好':'标记已备好')+item.name" @click="toggleChecked(item.key)"><view class="check-circle">{{ checkedKeys.includes(item.key)?'✓':'' }}</view><view class="ingredient-copy"><view class="ingredient-name">{{ item.name }}</view><view class="ingredient-source">{{ item.recipeNames.join('、') }}</view></view><text class="shopping-amount">{{ item.amount }} <text>{{ item.unit }}</text></text></button></view><view class="demo-note"><view class="note-dot" /><text>家里已经有的也可以勾上；调味先少放，尝味再补。</text></view><button class="secondary continue-button" @click="menu">回到{{ shoppingScope==='day'?mealLabel:rangeLabel }}菜单</button></template>
  <view v-else class="empty-panel"><image class="empty-art" src="/static/ui/empty-basket.png" mode="aspectFit" /><view class="empty-title">这餐还没有菜</view><view class="empty-description">回首页点“换一套”，我来帮你安排。</view><button class="primary" @click="menu">帮我想想吃什么</button></view>

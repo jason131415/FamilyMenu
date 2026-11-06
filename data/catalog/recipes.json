@@ -7328,5 +7328,976 @@
         "relation": "组合技法"
       }
     ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-051",
+    "name": "冬瓜香菇汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "winter_melon",
+        "name": "冬瓜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 100,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "冬瓜去皮去瓤，切约5毫米薄片；鲜香菇洗净去硬蒂切薄片，姜切丝。",
+        "ingredientKeys": [
+          "winter_melon",
+          "shiitake",
+          "ginger"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加菜籽油和姜，小火炒约半分钟，加入香菇中火炒约2分钟。",
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "shiitake"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "加入饮用水和冬瓜，大火煮开后调中小火，保持沸腾约10至12分钟。",
+        "ingredientKeys": [
+          "water",
+          "winter_melon"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "确认冬瓜半透明、筷子可轻松夹断，香菇彻底煮熟；加入盐拌匀再煮1分钟。",
+        "ingredientKeys": [
+          "salt",
+          "winter_melon",
+          "shiitake"
+        ]
+      }
+    ],
+    "tips": [
+      "选鲜香菇，干香菇需另外预留泡发时间。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "不用不明来源的野生菌；香菇要彻底煮熟。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [],
+    "references": [
+      {
+        "name": "勾芡香菇汤",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "参考鲜香菇切片和煮汤技法，去勾芡并加入冬瓜"
+      },
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "玉米排骨汤",
+        "relation": "参考冬瓜切配；去除排骨后的清汤变体，不沿用炖排骨时长"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-052",
+    "name": "白菜豆腐汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "napa_cabbage",
+        "name": "大白菜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "soft_tofu",
+        "name": "嫩豆腐",
+        "amount": 200,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "白菜逐叶清洗，菜帮切约1厘米宽短条，菜叶另放；豆腐切约2厘米块，姜切丝。",
+        "ingredientKeys": [
+          "napa_cabbage",
+          "soft_tofu",
+          "ginger"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加菜籽油，小火炒香姜丝，放白菜帮中火翻炒约2分钟。",
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "napa_cabbage"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "加入饮用水，煮开后放豆腐，小火保持沸腾约8分钟，再放白菜叶煮约3至5分钟。",
+        "ingredientKeys": [
+          "water",
+          "soft_tofu",
+          "napa_cabbage"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "确认白菜帮软透，豆腐热透后加入盐，轻推拌匀，再沸煮1分钟关火。",
+        "ingredientKeys": [
+          "salt",
+          "napa_cabbage",
+          "soft_tofu"
+        ]
+      }
+    ],
+    "tips": [
+      "菜帮和菜叶分开放入，更容易都煮到软嫩。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "豆腐冷藏保存，变酸或发黏时不要食用。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [
+      "大豆"
+    ],
+    "references": [
+      {
+        "name": "上汤娃娃菜",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "参考叶菜分切入汤技法；大白菜替代娃娃菜，去皮蛋午餐肉并换豆腐"
+      },
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "菠菜炒鸡蛋",
+        "relation": "参考豆腐入汤的技法；用白菜替代菠菜"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-053",
+    "name": "冬瓜虾仁汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "winter_melon",
+        "name": "冬瓜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shrimp",
+        "name": "去壳虾仁",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [
+          "甲壳类"
+        ]
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "冬瓜去皮去瓤切约5毫米薄片；虾仁去虾线洗净沥水，姜切丝，生熟器具分开。",
+        "ingredientKeys": [
+          "winter_melon",
+          "shrimp",
+          "ginger"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加油，小火炒香姜丝，加入饮用水和冬瓜；煮开后中小火煮约10分钟至冬瓜半透明。",
+        "ingredientKeys": [
+          "oil",
+          "ginger",
+          "water",
+          "winter_melon"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "加入虾仁拨散，汤重新沸腾后保持中火煮约3至5分钟，虾较大时延长至完全熟透。",
+        "ingredientKeys": [
+          "shrimp"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "检查最厚的虾仁中心无透明生肉、肉质不透明且紧实，加入盐拌匀再沸煮1分钟。",
+        "ingredientKeys": [
+          "shrimp",
+          "salt"
+        ]
+      }
+    ],
+    "tips": [
+      "用去壳虾仁，吃时少一道剥壳步骤。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "冷冻虾仁在冰箱冷藏解冻；不在室温久放。虾仁中心须熟透，不只看表面变红。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [
+      "甲壳类"
+    ],
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "玉米排骨汤",
+        "relation": "只参考冬瓜切配技法；去排骨改为虾仁，分阶段熟制"
+      },
+      {
+        "name": "白灼虾",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "只参考虾类清理和熟食盛装，不采用无水焖制时长"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-054",
+    "name": "金针菇蛋花汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "enoki",
+        "name": "金针菇",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "egg",
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个",
+        "allergens": [
+          "鸡蛋"
+        ]
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "金针菇切去根部，掰散洗净切成约3厘米短段；小葱切碎，鸡蛋在干净碗中打散。",
+        "ingredientKeys": [
+          "enoki",
+          "scallion",
+          "egg"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加入饮用水，煮开后下金针菇，重新煮沸后保持中火约5分钟至完全熟透。",
+        "ingredientKeys": [
+          "water",
+          "enoki"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "保持汤沸腾，将蛋液沿锅边细细淋入，稍等成形后轻推，继续沸煮约2分钟。",
+        "ingredientKeys": [
+          "egg"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "确认蛋花完全凝固，无流动蛋液；加盐、菜籽油和葱花，拌匀再煮1分钟。",
+        "ingredientKeys": [
+          "egg",
+          "salt",
+          "oil",
+          "scallion"
+        ]
+      }
+    ],
+    "tips": [
+      "金针菇切短一些，入口更方便。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "金针菇与鸡蛋均须彻底煮熟，鸡蛋不用半熟流心做法。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [
+      "鸡蛋"
+    ],
+    "references": [
+      {
+        "name": "金针菇汤",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "参考原文可加鸡蛋的变体；重写低盐用量、切短和熟透终点"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-055",
+    "name": "紫菜香菇豆腐汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "nori",
+        "name": "干紫菜",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "shiitake",
+        "name": "鲜香菇",
+        "amount": 100,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "soft_tofu",
+        "name": "嫩豆腐",
+        "amount": 150,
+        "unit": "g",
+        "allergens": [
+          "大豆"
+        ]
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "鲜香菇去硬蒂洗净切薄片，豆腐切约2厘米块；紫菜按包装要求清理后撕小片。",
+        "ingredientKeys": [
+          "shiitake",
+          "soft_tofu",
+          "nori"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加油，中火翻炒香菇约2分钟；加入饮用水煮开。",
+        "ingredientKeys": [
+          "oil",
+          "shiitake",
+          "water"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "轻放豆腐，汤再次煮开后调中小火，保持沸腾约8分钟，香菇熟透、豆腐热透。",
+        "ingredientKeys": [
+          "soft_tofu",
+          "shiitake"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "加入紫菜拨散，继续煮约2分钟，加入盐轻轻搅匀关火。",
+        "ingredientKeys": [
+          "nori",
+          "salt"
+        ]
+      }
+    ],
+    "tips": [
+      "紫菜吸水后会膨胀，按克称量即可，不用放很多。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "不用野生菌；选包装标示清楚的紫菜，并留意同线加工的致敏物。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [
+      "大豆"
+    ],
+    "references": [
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "紫菜蛋花汤",
+        "relation": "借鉴紫菜入汤技法，去鸡蛋"
+      },
+      {
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "name": "菠菜炒鸡蛋",
+        "relation": "参考豆腐煮汤，去菠菜"
+      },
+      {
+        "name": "勾芡香菇汤",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "参考鲜香菇切片煮汤；不勾芡"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-056",
+    "name": "白萝卜丝清汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "radish",
+        "name": "白萝卜",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "amount": 5,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "白萝卜洗净去皮，用刀或擦丝器切成约3毫米细丝；小葱洗净切碎。",
+        "ingredientKeys": [
+          "radish",
+          "scallion"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中放入饮用水和萝卜丝，大火加热至沸腾后调中小火。",
+        "ingredientKeys": [
+          "water",
+          "radish"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "保持沸腾约8至10分钟，尝一根萝卜丝确认没有生硬芯，能轻松咬断。",
+        "ingredientKeys": [
+          "radish"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "加入盐、菜籽油和葱花，搅匀再煮1分钟即可盛出，入口前先稍放凉。",
+        "ingredientKeys": [
+          "salt",
+          "oil",
+          "scallion"
+        ]
+      }
+    ],
+    "tips": [
+      "萝卜尽量切细；切粗时煮久一些，以软透为准。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "使用擦丝器时护住手指，最后的小块可改用刀切。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [],
+    "references": [
+      {
+        "name": "白萝卜丝清汤",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%99%BD%E8%90%9D%E5%8D%9C%E4%B8%9D%E6%B8%85%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "同菜家庭清淡版本；去胡椒味精和猪油/芝麻油，重写用量"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "revision": 1,
+    "source": {
+      "kind": "original-draft",
+      "reference": "FamilyMenu 家常版本编写；来源对照见 data/catalog/source-review.json",
+      "license": "项目内使用；对外发行许可未指定",
+      "commit": null
+    },
+    "status": "editorial_reviewed",
+    "requiresTrial": false,
+    "review": {
+      "reviewer": "FamilyMenu AI 内容校核",
+      "reviewedAt": "2026-11-06",
+      "method": "reference-crosscheck-and-editorial-safety-check",
+      "checks": [
+        "structure",
+        "quantity",
+        "steps",
+        "safety",
+        "allergens",
+        "source"
+      ],
+      "trialRequired": false,
+      "trialPerformed": false
+    },
+    "id": "fm-057",
+    "name": "番茄土豆汤",
+    "batch": 2,
+    "category": "汤羹类",
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "简单",
+    "spiceLevel": 0,
+    "texture": "soft",
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "番茄",
+        "amount": 250,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "potato",
+        "name": "土豆",
+        "amount": 150,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "onion",
+        "name": "洋葱",
+        "amount": 50,
+        "unit": "g",
+        "allergens": []
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "amount": 600,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "oil",
+        "name": "菜籽油",
+        "amount": 5,
+        "unit": "ml",
+        "allergens": []
+      },
+      {
+        "key": "salt",
+        "name": "盐",
+        "amount": 1,
+        "unit": "g",
+        "allergens": []
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "番茄洗净去蒂切小块，土豆去皮切约1厘米小丁并冲洗，洋葱切小丁。",
+        "ingredientKeys": [
+          "tomato",
+          "potato",
+          "onion"
+        ]
+      },
+      {
+        "order": 2,
+        "text": "锅中加油，中小火炒洋葱约2分钟，加番茄炒约3分钟，至番茄出汁。",
+        "ingredientKeys": [
+          "oil",
+          "onion",
+          "tomato"
+        ]
+      },
+      {
+        "order": 3,
+        "text": "加入土豆和饮用水，大火煮开后调中小火，保持沸腾约15至18分钟。",
+        "ingredientKeys": [
+          "potato",
+          "water"
+        ]
+      },
+      {
+        "order": 4,
+        "text": "用筷子检查土豆能轻松穿透且无硬芯，再加入盐拌匀煮1分钟；若土豆偏硬就继续煮软。",
+        "ingredientKeys": [
+          "potato",
+          "salt"
+        ]
+      }
+    ],
+    "tips": [
+      "土豆切小丁，容易在短时间煮透。汤偏酸可选熟透番茄，不需另加糖。",
+      "时间含备菜，不含冷冻原料解冻；多人份请按锅具容量分批。"
+    ],
+    "safetyNotes": [
+      "发芽、变绿或腐坏的土豆不使用；土豆必须煮熟再吃。",
+      "食材和调味料按包装核对致敏物；避免与需要避开的食材共用未清洗器具。"
+    ],
+    "allergens": [],
+    "references": [
+      {
+        "name": "罗宋汤",
+        "url": "https://github.com/Anduin2017/HowToCook/blob/308cc8b7dab1da84b20e7fafdf836a715437f582/dishes/soup/%E7%BD%97%E5%AE%8B%E6%B1%A4.md",
+        "commit": "308cc8b7dab1da84b20e7fafdf836a715437f582",
+        "relation": "只参考番茄土豆洋葱组合及炒香后入汤技法；去牛肉高汤红肠等形成素汤"
+      }
+    ]
   }
 ]

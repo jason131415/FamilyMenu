@@ -17,8 +17,11 @@ export function shoppingIngredients(recipes, household) {
  return [...merged.values()]
 }
 export function shoppingForMeals(menus,household){
+ return shoppingForContexts(menus.map(recipes=>({recipes,household})))
+}
+export function shoppingForContexts(contexts){
  const merged=new Map()
- for(const menu of menus)for(const item of shoppingIngredients(menu,household)){
+ for(const context of contexts)for(const item of shoppingIngredients(context.recipes,context.household)){
   const current=merged.get(item.key)
   if(!current)merged.set(item.key,{...item,recipeNames:[...item.recipeNames]})
   else {current.amount=Math.round((current.amount+item.amount)*10)/10;current.recipeNames=[...new Set([...current.recipeNames,...item.recipeNames])]}

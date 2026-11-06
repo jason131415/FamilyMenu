@@ -50,11 +50,12 @@ test('人数决定菜数：1人两菜、2至3人两菜一汤、4至5人三菜一
  }
 })
 test('连续换12套不会因另一餐占用一种汤而落入两汤来回循环',()=>{
- const lunch=recommendMenu(recipes,{seed:'2026-11-06',meal:'lunch',people:2})
+ const original=recipes.filter(r=>r.batch===1)
+ const lunch=recommendMenu(original,{seed:'2026-11-06',meal:'lunch',people:2})
  let current=[],shown=[]
  const soups=[]
  for(let round=0;round<12;round++){
-  const next=recommendMenu(recipes,{seed:'2026-11-06',meal:'dinner',people:2,round,currentIds:current,shownIds:shown,otherMealIds:lunch.generatedIds})
+  const next=recommendMenu(original,{seed:'2026-11-06',meal:'dinner',people:2,round,currentIds:current,shownIds:shown,otherMealIds:lunch.generatedIds})
   assert.equal(next.complete,true)
   current=next.generatedIds
   shown=JSON.parse(JSON.stringify(next.shownIds))
@@ -66,7 +67,7 @@ test('连续换12套不会因另一餐占用一种汤而落入两汤来回循环
 test('轮换不会为了凑第三种而放宽45分钟范围、过敏原或人工保留项',()=>{
  let current=[],shown=[]
  for(let round=0;round<8;round++){
-  const next=recommendMenu(recipes,{seed:'constrained',round,manualIds:['fm-047'],excludedAllergens:['鸡蛋'],shownIds:shown,currentIds:current})
+  const next=recommendMenu(recipes.filter(r=>r.batch===1),{seed:'constrained',round,manualIds:['fm-047'],excludedAllergens:['鸡蛋'],shownIds:shown,currentIds:current})
   assert.ok(next.missingRoles.includes('soup'))
   assert.deepEqual(next.manualIds,['fm-047'])
   assert.ok(next.generatedIds.every(id=>{const r=recipes.find(r=>r.id===id);return r.minutes<=45&&!r.allergens.includes('鸡蛋')&&id!=='fm-047'}))
@@ -87,4 +88,21 @@ test('多人同类菜候选数不整除时，尾部未出现的候选仍必须�
   current=next.generatedIds;shown=next.shownIds
  }
  assert.equal(observed.size,3)
+})
+
+test('扩充后10种快手汤先轮完再重复，忌口仍为硬限制',()=>{
+ const pool=recipes.filter(r=>mealRole(r)==='soup'&&r.minutes<=45)
+ assert.equal(pool.length,10)
+ let current=[],shown=[];const sequence=[]
+ const other=recommendMenu(recipes,{meal:'lunch',seed:'expanded'}).generatedIds
+ for(let round=0;round<30;round++){
+  const result=recommendMenu(recipes,{seed:'expanded',meal:'dinner',round,currentIds:current,shownIds:shown,otherMealIds:other,maxSpice:0})
+  assert.equal(result.complete,true);current=result.generatedIds;shown=result.shownIds
+  sequence.push(current.find(id=>pool.some(r=>r.id===id)))
+ }
+ for(let offset=0;offset<30;offset+=10)assert.equal(new Set(sequence.slice(offset,offset+10)).size,10)
+ for(let i=1;i<sequence.length;i++)assert.notEqual(sequence[i],sequence[i-1])
+ const blocked=recommendMenu(recipes,{excludedAllergens:['鸡蛋','大豆','甲壳类']})
+ assert.equal(blocked.complete,true)
+ assert.ok(blocked.generatedIds.every(id=>!recipes.find(r=>r.id===id).allergens.some(a=>['鸡蛋','大豆','甲壳类'].includes(a))))
 })

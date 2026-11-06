@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import type { Recipe } from '../domain/recipe'
-import { useHousehold } from '../services/household'
 import {useTodayMenu} from '../services/menu'
 defineProps<{recipe:Recipe}>()
-const { total }=useHousehold()
-const {quantityFor,stepFor,partsFor}=useTodayMenu()
+const {total,quantityFor,stepFor,partsFor}=useTodayMenu()
 </script>
 <template><view class="recipe-detail">
   <view class="detail-intro"><text class="pill">{{ recipe.category }}</text><text class="muted">已按 {{ total }} 人调整用量</text></view>

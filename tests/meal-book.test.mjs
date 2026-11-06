@@ -1,0 +1,56 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {createMealPlanner} from '../src/domain/meal-book.mjs'
+import {defaultHousehold} from '../src/domain/household.mjs'
+import {normalizePreferences,isRecipeAllowed,blockedReasons} from '../src/domain/preferences.mjs'
+import {shoppingForContexts} from '../src/domain/menu.mjs'
+const catalog=JSON.parse(readFileSync(new URL('../data/catalog/recipes.json',import.meta.url),'utf8'))
+function fixture(){
+ const storage=new Map(),defaults={lunch:{...defaultHousehold},dinner:{...defaultHousehold}}
+ let prefs=normalizePreferences(),date='2026-11-06T10:00:00'
+ const open=()=>createMealPlanner({catalog,read:k=>structuredClone(storage.get(k)),write:(k,v)=>storage.set(k,structuredClone(v)),getDefaults:m=>defaults[m],getPreferences:()=>prefs,now:()=>new Date(date)})
+ return {open,storage,defaults,setPrefs:p=>prefs=normalizePreferences({...prefs,...p}),nextDay:()=>date='2026-11-07T10:00:00',prefs:()=>prefs}
+}
+test('修改晚餐人数保留已确认午餐、午餐勾选；重开后分别记住两餐',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch');p.confirm();p.toggleChecked('test-lunch');p.selectShoppingScope('day');p.toggleChecked('test-day')
+ const lunch=structuredClone(p.state.lunch),checks=structuredClone(p.state.checked.lunch)
+ p.updateHousehold('dinner',{adults:4});assert.deepEqual(p.state.lunch,lunch);assert.deepEqual(p.state.checked.lunch,checks);assert.deepEqual(p.state.checked.day,[])
+ assert.equal(p.state.dinner.generatedIds.length,4);assert.equal(p.state.dinner.household.adults,4)
+ const reloaded=f.open();reloaded.restore();assert.deepEqual(reloaded.state.lunch,lunch);assert.equal(reloaded.state.dinner.household.adults,4);assert.deepEqual(reloaded.state.checked.lunch,checks)
+})
+test('饭量只变当前餐用量；全天采购等于两餐各自计算之和',()=>{
+ const f=fixture(),p=f.open();p.restore();const dinner=structuredClone(p.state.dinner),ids=[...p.state.lunch.generatedIds]
+ p.updateHousehold('lunch',{appetite:1.2});assert.deepEqual(p.state.dinner,dinner);assert.deepEqual(p.state.lunch.generatedIds,ids)
+ p.updateHousehold('dinner',{adults:4})
+ const contexts=['lunch','dinner'].map(m=>({recipes:p.mealRecipes(m),household:p.state[m].household}))
+ const day=shoppingForContexts(contexts),singles=contexts.flatMap(c=>shoppingForContexts([c]))
+ for(const row of day)assert.equal(row.amount,singles.filter(s=>s.key===row.key&&s.unit===row.unit).reduce((sum,s)=>sum+s.amount,0))
+})
+test('V2迁移保留手动添加和确认；次日沿用两餐各自的默认人数',()=>{
+ const f=fixture();f.storage.set('familymenu:plans:v2:2026-11-06',{activeMeal:'lunch',lunch:{generatedIds:['fm-001'],manualIds:['fm-003'],confirmed:true,people:3},dinner:{generatedIds:['fm-044'],manualIds:[],people:4}})
+ const p=f.open();p.restore();assert.equal(p.state.lunch.confirmed,true);assert.deepEqual(p.state.lunch.manualIds,['fm-003']);assert.equal(p.state.lunch.household.adults,3);assert.equal(p.state.dinner.household.adults,4)
+ f.defaults.lunch.adults=3;f.defaults.dinner.adults=5;f.nextDay();p.restore();assert.equal(p.state.lunch.household.adults,3);assert.equal(p.state.dinner.household.adults,5);assert.equal(p.state.lunch.confirmed,false)
+})
+test('过敏原同时核对原料和汇总，手动加菜不能绕过；已确认不安全菜单重搭配',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch');p.addRecipe('fm-003');p.confirm();p.toggleChecked('old')
+ f.setPrefs({excludedAllergens:['鸡蛋']});p.applyPreferences();assert.equal(p.state.lunch.confirmed,false);assert.equal(p.addRecipe('fm-003'),false);assert.deepEqual(p.state.checked.lunch,[])
+ for(const meal of ['lunch','dinner'])assert.ok(p.mealRecipes(meal).every(r=>isRecipeAllowed(r,f.prefs())))
+ const egg={...catalog.find(r=>r.id==='fm-003'),allergens:[]};assert.ok(blockedReasons(egg,f.prefs()).includes('鸡蛋'))
+})
+test('只改软硬偏好不打乱已定好安全菜单，未定菜单更新；冷启动也应用新偏好',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch');p.confirm();const lunch=structuredClone(p.state.lunch),round=p.state.dinner.round
+ f.setPrefs({preferSoft:false});p.applyPreferences();assert.deepEqual(p.state.lunch,lunch);assert.ok(p.state.dinner.round>round)
+ f.setPrefs({preferSoft:true});const restored=f.open();restored.restore();assert.deepEqual(restored.state.lunch,lunch);assert.ok(restored.state.dinner.round>p.state.dinner.round)
+})
+test('所有原料都忌口时不放宽限制、不误确认空菜单，保存失败明确提示',()=>{
+ const f=fixture();f.setPrefs({excludedIngredientKeys:[...new Set(catalog.flatMap(r=>r.ingredients.map(i=>i.key)))]})
+ const p=f.open();p.restore();assert.equal(p.mealRecipes('lunch').length,0);p.confirm();assert.equal(p.state.lunch.confirmed,false);assert.ok(p.state.lunch.missingRoles.length)
+ const broken=createMealPlanner({catalog,read:()=>undefined,write:()=>{throw Error('full')}});broken.restore();assert.ok(broken.state.saveError)
+})
+test('不辣与微辣过滤及食材组是硬条件，软口感只排序不剔除',()=>{
+ const pepper=catalog.find(r=>r.ingredients.some(i=>i.key==='pepper'))
+ assert.equal(isRecipeAllowed(pepper,normalizePreferences()),false)
+ assert.equal(isRecipeAllowed(pepper,normalizePreferences({maxSpice:1,preferSoft:false})),true)
+ assert.equal(isRecipeAllowed(pepper,normalizePreferences({maxSpice:1,excludedIngredientKeys:['pork']})),false)
+})

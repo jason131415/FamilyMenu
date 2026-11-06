@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import type { Recipe } from '../domain/recipe'
-import { useHousehold } from '../services/household'
+import {useTodayMenu} from '../services/menu'
 defineProps<{ recipe: Recipe; showAdd?:boolean; showRemove?:boolean; selected?:boolean; compact?:boolean; mealRole?:string }>()
 defineEmits<{ (event: 'open'): void; (event:'add'):void; (event:'remove'):void }>()
+const {total}=useTodayMenu()
 const art: Record<string, string> = { 'fm-001': 'egg', 'fm-002': 'lettuce', 'fm-003': 'soup' }
 const categoryArt: Record<string,string> = { '猪牛羊肉类':'meat','鸡鸭类':'chicken','鱼虾海鲜类':'fish','蔬菜类':'lettuce','鸡蛋豆制品':'tofu','汤羹类':'soup','主食类':'rice' }
-const { total } = useHousehold()
 </script>
 <template>
   <view class="recipe-row" :class="{compact}"><button class="recipe-open" :aria-label="'查看' + recipe.name + '做法'" @click="$emit('open')">

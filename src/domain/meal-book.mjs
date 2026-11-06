@@ -1,0 +1,101 @@
+import {defaultHousehold,normalizeHousehold,householdTotal} from './household.mjs'
+import {normalizePreferences,preferenceSignature,isRecipeAllowed,blockedReasons} from './preferences.mjs'
+import {normalizeMenuIds} from './menu.mjs'
+import {defaultMeal,recommendMenu,mealRole} from './recommendation.mjs'
+const meals=['lunch','dinner']
+const blank=()=>({generatedIds:[],manualIds:[],shownIds:[],confirmed:false,round:0,missingRoles:[],household:{...defaultHousehold}})
+export function createEmptyMealBook(){return {schemaVersion:3,date:'',activeMeal:'dinner',shoppingScope:'dinner',lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},preferenceSignature:'',notice:'',saveError:''}}
+export function createMealPlanner({state=createEmptyMealBook(),catalog,read,write,getDefaults=()=>defaultHousehold,getPreferences=()=>({}),now=()=>new Date()}){
+ const ids=catalog.map(r=>r.id)
+ const dayKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`
+ const preferences=()=>normalizePreferences(getPreferences())
+ const selected=meal=>normalizeMenuIds([...state[meal].generatedIds,...state[meal].manualIds],ids)
+ const mealRecipes=meal=>selected(meal).map(id=>catalog.find(r=>r.id===id))
+ function save(){
+  const {notice,saveError,...stored}=state
+  try{write(`familymenu:plans:v3:${state.date}`,JSON.parse(JSON.stringify(stored)));state.saveError=''}
+  catch{state.saveError='暂时未能保存，当前菜单可使用，刷新后可能丢失。'}
+ }
+ function load(k){try{return read(k)}catch{state.notice='旧设置读取失败，已先帮你安排当前菜单。';return undefined}}
+ function normalizePlan(raw,fallback){
+  if(!raw||!Array.isArray(raw.generatedIds)||!Array.isArray(raw.manualIds))return null
+  let household=raw.household
+  if(!household){household={...fallback};if(Number.isInteger(raw.people)&&raw.people>0&&raw.people!==householdTotal(household))household={...defaultHousehold,adults:raw.people}}
+  const generatedIds=normalizeMenuIds(raw.generatedIds,ids)
+  return {generatedIds,manualIds:normalizeMenuIds(raw.manualIds,ids).filter(id=>!generatedIds.includes(id)),shownIds:normalizeMenuIds([...(Array.isArray(raw.shownIds)?raw.shownIds:[]),...generatedIds],ids),confirmed:raw.confirmed===true,round:Number.isInteger(raw.round)?Math.max(0,Math.min(raw.round,1000000)):0,missingRoles:Array.isArray(raw.missingRoles)?raw.missingRoles.filter(v=>typeof v==='string'):[],household:normalizeHousehold(household)}
+ }
+ function recent(){
+  const result=[]
+  for(let back=1;back<=7;back++){
+   const d=now();d.setDate(d.getDate()-back)
+   const old=load(`familymenu:plans:v3:${dayKey(d)}`)||load(`familymenu:plans:v2:${dayKey(d)}`)
+   for(const meal of meals)if(old?.[meal]?.confirmed)result.push(...normalizeMenuIds([...(old[meal].generatedIds||[]),...(old[meal].manualIds||[])],ids))
+  }
+  return result
+ }
+ function build(meal,household,round=0,currentIds=[],manualIds=[],shownIds=[]){
+  const p=preferences(),other=meal==='lunch'?'dinner':'lunch'
+  const safeManual=normalizeMenuIds(manualIds,ids).filter(id=>isRecipeAllowed(catalog.find(r=>r.id===id),p))
+  const result=recommendMenu(catalog,{...p,seed:state.date,meal,round,people:householdTotal(household),seniors:household.seniors,children:household.children,currentIds,manualIds:safeManual,shownIds,otherMealIds:selected(other),recentIds:recent()})
+  const {complete,...plan}=result
+  return {...plan,household:normalizeHousehold(household),round,confirmed:false}
+ }
+ function clearChecks(meal){state.checked[meal]=[];state.checked.day=[]}
+ function applyPreferencesInternal(){
+  const p=preferences()
+  let changed=false,unsafe=false
+  for(const meal of meals){
+   const plan=state[meal],invalid=mealRecipes(meal).some(r=>!isRecipeAllowed(r,p))
+   if(!plan.confirmed||invalid){
+    state[meal]=build(meal,plan.household,plan.round+1,selected(meal),plan.manualIds)
+    clearChecks(meal);changed=true;unsafe=unsafe||invalid
+   }
+  }
+  state.preferenceSignature=preferenceSignature(p)
+  state.notice=unsafe?'已避开新设置的忌口，并更新相关菜单，请重新确认。':changed?'口味已记住，新的搭配会照顾家里的喜欢。':'口味已记住，已定好的菜单保留。'
+ }
+ function restore(){
+  const today=dayKey(now()),signature=preferenceSignature(preferences())
+  if(state.date===today){if(state.preferenceSignature!==signature){applyPreferencesInternal();save()}return}
+  const saved=load(`familymenu:plans:v3:${today}`)||load(`familymenu:plans:v2:${today}`)
+  const active=meals.includes(saved?.activeMeal)?saved.activeMeal:defaultMeal(now().getHours())
+  Object.assign(state,{schemaVersion:3,date:today,activeMeal:active,shoppingScope:active,lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},notice:'',preferenceSignature:signature})
+  for(const meal of meals){const fallback=normalizeHousehold(getDefaults(meal));state[meal]=normalizePlan(saved?.[meal],fallback)||build(meal,fallback)}
+  for(const s of [...meals,'day'])if(Array.isArray(saved?.checked?.[s]))state.checked[s]=saved.checked[s].filter(k=>typeof k==='string')
+  if([...meals,'day'].includes(saved?.shoppingScope))state.shoppingScope=saved.shoppingScope
+  const unsafe=meals.filter(meal=>mealRecipes(meal).some(r=>!isRecipeAllowed(r,preferences())))
+  for(const meal of unsafe){const plan=state[meal];state[meal]=build(meal,plan.household,plan.round+1,selected(meal),plan.manualIds);clearChecks(meal)}
+  if(saved?.preferenceSignature&&saved.preferenceSignature!==signature)applyPreferencesInternal()
+  if(unsafe.length)state.notice='已按家里口味和忌口更新不合适的菜。'
+  save()
+ }
+ function selectMeal(meal){restore();if(!meals.includes(meal))return;state.activeMeal=meal;state.shoppingScope=meal;state.notice='';save()}
+ function selectShoppingScope(value){restore();if([...meals,'day'].includes(value)){state.shoppingScope=value;save()}}
+ function updateHousehold(meal,patch){
+  restore();const old=state[meal],next=normalizeHousehold({...old.household,...patch})
+  const foodChanged=['adults','children','seniors'].some(k=>old.household[k]!==next[k])
+  const amountChanged=foodChanged||old.household.appetite!==next.appetite
+  if(foodChanged)state[meal]=build(meal,next,old.round+1,selected(meal),old.manualIds)
+  else {old.household=next;if(amountChanged)old.confirmed=false}
+  if(amountChanged){clearChecks(meal);state.notice=`已更新${meal==='lunch'?'午餐':'晚餐'}人数和用量，另一餐保持不变。`}
+  save();return next
+ }
+ function regenerate(){restore();const meal=state.activeMeal,p=state[meal];state[meal]=build(meal,p.household,p.round+1,selected(meal),p.manualIds,normalizeMenuIds([...p.shownIds,...p.generatedIds],ids));clearChecks(meal);state.notice=p.manualIds.length?'手动加的菜已保留，其余重新搭配。':'';save()}
+ function addRecipe(id){
+  restore();const recipe=catalog.find(r=>r.id===id)
+  if(!recipe||selected(state.activeMeal).includes(id))return false
+  if(!isRecipeAllowed(recipe,preferences())){state.notice=`这道菜含有家里避开的${blockedReasons(recipe,preferences()).join('、')}，没有加入。`;return false}
+  const plan=state[state.activeMeal];plan.manualIds.push(id);plan.confirmed=false;state.notice='';clearChecks(state.activeMeal);save();return true
+ }
+ function removeRecipe(id){restore();const p=state[state.activeMeal];p.generatedIds=p.generatedIds.filter(v=>v!==id);p.manualIds=p.manualIds.filter(v=>v!==id);p.confirmed=false;state.notice='';clearChecks(state.activeMeal);save()}
+ function changeDish(id){
+  restore();const meal=state.activeMeal,p=state[meal],old=catalog.find(r=>r.id===id);if(!old)return false
+  const current=selected(meal),result=build(meal,p.household,p.round+1,current,current.filter(v=>v!==id),p.shownIds)
+  const replacement=result.generatedIds.find(v=>mealRole(catalog.find(r=>r.id===v))===mealRole(old)&&!current.includes(v))
+  if(!replacement){state.notice='暂时没有合适的替换，可以看看其他做法。';return false}
+  p.generatedIds=p.generatedIds.map(v=>v===id?replacement:v);p.manualIds=p.manualIds.map(v=>v===id?replacement:v);p.shownIds=normalizeMenuIds([...p.shownIds,replacement],ids);p.round++;p.confirmed=false;state.notice='';clearChecks(meal);save();return true
+ }
+ function confirm(){restore();if(selected(state.activeMeal).length){state[state.activeMeal].confirmed=true;state.shoppingScope=state.activeMeal;state.notice='';save()}}
+ function toggleChecked(k){restore();const current=state.checked[state.shoppingScope];state.checked[state.shoppingScope]=current.includes(k)?current.filter(v=>v!==k):[...current,k];save()}
+ return {state,restore,mealRecipes,selectMeal,selectShoppingScope,updateHousehold,regenerate,addRecipe,removeRecipe,changeDish,confirm,toggleChecked,applyPreferences(){restore()}}
+}

@@ -3,12 +3,10 @@ import { computed, ref } from 'vue'
 import { onShow } from '@dcloudio/uni-app'
 import BrandHeader from '../../components/BrandHeader.vue'
 import RecipePreview from '../../components/RecipePreview.vue'
-import { useHousehold } from '../../services/household'
 import { useTodayMenu } from '../../services/menu'
 import { mealRole } from '../../domain/recommendation.mjs'
 import type { Recipe } from '../../domain/recipe'
-const {total}=useHousehold()
-const {activeMeal,mealLabel,selectedRecipes,confirmed,complete,selectMeal,regenerate,removeRecipe,changeDish,confirm,selectShoppingScope,refresh,notice,saveError}=useTodayMenu()
+const {total,activeMeal,mealLabel,selectedRecipes,confirmed,complete,selectMeal,regenerate,removeRecipe,changeDish,confirm,selectShoppingScope,refresh,notice,saveError}=useTodayMenu()
 const editing=ref(false),todayLabel=ref('')
 const roleLabels:Record<string,string>={main:'荤菜',vegetable:'素菜',soup:'汤',staple:'主食'}
 const arrangement=computed(()=>{
@@ -34,10 +32,10 @@ function role(recipe:Recipe){return roleLabels[mealRole(recipe)]}
  <text class="title meal-heading">{{ mealLabel }}这样吃，就挺好</text><text class="meal-subtitle">已按{{ total }}人搭配，点菜名就能看做法。</text>
  <view class="menu-sheet"><view class="sheet-heading"><text>{{ arrangement }}<text v-if="confirmed" class="confirmed-mark"> · 已定好</text></text><button class="sheet-adjust" @click="editing=!editing">{{editing?'收起调整':'调整菜单 ›'}}</button></view>
  <template v-if="selectedRecipes.length"><view v-for="recipe in selectedRecipes" :key="recipe.id" class="menu-dish"><RecipePreview :recipe="recipe" compact :meal-role="role(recipe)" @open="open(recipe.id)" /><view v-if="editing" class="dish-adjust"><button :aria-label="'替换'+recipe.name" @click="changeDish(recipe.id)">换一道</button><button :aria-label="'移除'+recipe.name" @click="removeRecipe(recipe.id)">这道不做</button></view></view></template>
- <view v-else class="no-plan">先不用自己想，点下面的“换一套”，我来帮你搭配。</view>
+ <view v-else class="no-plan">当前忌口条件下，暂时没有合适搭配。可以到“我家”查看设置。</view>
  </view>
  <view class="main-actions"><button class="change-button" @click="changeAll">换一套</button><button class="primary accept-button" :disabled="!selectedRecipes.length" @click="choose">{{confirmed?'看买菜清单':'就做这些'}}</button></view>
- <view v-if="notice" class="small-message">{{ notice }}</view><view v-if="!complete&&selectedRecipes.length" class="small-message">这套暂时没有搭齐，可以换一套再看看。</view><view v-if="saveError" class="small-message">{{ saveError }}</view>
+ <view v-if="notice" class="small-message">{{ notice }}</view><view v-if="!complete&&selectedRecipes.length" class="small-message">符合当前口味和忌口的菜暂时不够，先安排这些；也可到“我家”查看设置。</view><view v-if="saveError" class="small-message">{{ saveError }}</view>
  <view v-if="editing" class="adjust-footer"><button class="secondary" @click="browse">给{{ mealLabel }}加一道菜</button><text>手动加的菜会保留，“换一套”只重搭其余菜。</text></view>
 </view></template>
 <style scoped>

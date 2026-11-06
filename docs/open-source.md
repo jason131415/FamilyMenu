@@ -8,8 +8,8 @@
 | --- | --- | --- |
 | dcloudio/uni-preset-vue vite-ts | CLI 配置、入口与 shim 模式，裁剪到微信/H5依赖 | 模板下载 commit f747e3b11c51b3bff6c05e2b54f9a3173a590044；仓库默认分支 API 标识 Apache-2.0，模板分支未随附 LICENSE；保留来源与许可证副本，公开前复核该历史提交适用许可和 NOTICE |
 | Vue / Vite / TypeScript / @dcloudio 等 | npm依赖 | 锁定实际安装版本，生成依赖许可清单；依赖内部混合许可，不能用模板许可一概覆盖。公开/商用前审核全部 transitive 项、缺失项、NOTICE及编译器/运行时条件 |
-| Anduin2017/HowToCook | 已作44篇实际来源/技法对照，固定commit 308cc8b7dab1da84b20e7fafdf836a715437f582；未复制成套文字或图片 | GitHub license API 标识 Unlicense；LICENSE blob fdddb29aa445bf3d6a5d843d6dd77e10a9f99657。正式抓取需保存具体内容 commit、文件路径、修改说明与许可快照 |
-| FamilyMenu 编写样例 | 原始样例/候选历史保留；当前50道editorial_reviewed目录含逐条来源记录 | 不是从 HowToCook 复制；未试做、未进行权利人许可确认；不可标为已审核或默认开源数据集 |
+| Anduin2017/HowToCook | 已作50篇实际来源/技法对照，固定commit 308cc8b7dab1da84b20e7fafdf836a715437f582；未复制成套文字或图片 | GitHub license API 标识 Unlicense；LICENSE blob fdddb29aa445bf3d6a5d843d6dd77e10a9f99657。正式抓取需保存具体内容 commit、文件路径、修改说明与许可快照 |
+| FamilyMenu 编写样例 | 原始样例/候选历史保留；当前57道editorial_reviewed目录含逐条来源记录 | 不是从 HowToCook 复制；未试做、未进行权利人许可确认；不可标为已审核或默认开源数据集 |
 
 ## 内容和图片
 
