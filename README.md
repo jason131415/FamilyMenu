@@ -22,7 +22,7 @@ npm run verify
 npm run dev:mp-weixin
 ```
 
-微信开发者工具导入 `dist/dev/mp-weixin`（生产构建为 `dist/build/mp-weixin`）。`src/manifest.json` 的 `mp-weixin.appid` 当前为空，需填写用户自己的 AppID 后才做身份、云端及手机预览验证。构建不需要真实 AppID。
+微信开发者工具可直接导入本仓库根目录，project.config.json已将小程序运行根目录映射到 `dist/build/mp-weixin`（需先运行微信构建）。开发时也可单独导入 `dist/dev/mp-weixin`。`src/manifest.json` 的 `mp-weixin.appid` 已配置为用户提供的 `wx371ed15ecdd59aba`。微信开发者工具导入后仍需核验当前登录微信的开发权限，扫码预览与真机结果单独记录。
 
 本地浏览器辅助预览：`npm run dev:h5`。H5 仅帮助检视页面，不代表微信运行验收。
 
