@@ -1,4 +1,5 @@
-import samples from '../../data/recipes.samples.json'
+import catalog from '../../data/catalog/recipes.json'
 import type { Recipe } from '../domain/recipe'
-// 仅用于骨架浏览，正式目录必须由审核导出流程生成。
-export const demoRecipes: Recipe[] = samples
+// 来源对照与编辑校核记录随目录保留；不冒充实际下厨试做。
+export const recipes: Recipe[] = catalog
+export const featuredRecipes = ['fm-001','fm-002','fm-003'].map(id=>recipes.find(r=>r.id===id)!).filter(Boolean)

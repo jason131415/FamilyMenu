@@ -22,7 +22,7 @@
 实际样例见 `data/recipes.samples.json`。必须包含 schemaVersion、id、revision、name、category、servings、minutes、difficulty、ingredients、steps、allergens、tips、safetyNotes、source、status、review。
 Ingredient 为 `{key,name,amount,unit}`；amount 正数，unit 标准化为 g/ml/个等；无法量化的“适量”应由编辑给参考区间再审核，不能自动以 0 代替。不同部位/干湿状态使用不同 key，禁止仅按显示名合并。调味料标识及缩放上限在业务阶段补充。
 Step 为 `{order,text}`，顺序从 1 连续；内容包含处理、切配、火力、时间/成熟状态、调味、出锅。不能只写“炒熟即可”。source 保存 kind、reference、license、commit；来源是仓库时必须固定 commit，不用浮动分支证明权利。
-review 保存 reviewer、reviewedAt、checks，允许状态 draft/in_review/approved/rejected/withdrawn。approved 必须同时有 structure、quantity、steps、safety、allergens、rights 六项记录。自动验证只检查字段和记录存在，无法证明人已试做。
+review 保存 reviewer、reviewedAt、checks，允许状态 draft/in_review/editorial_reviewed/approved/rejected/withdrawn。approved 必须同时有 structure、quantity、steps、safety、allergens、rights 六项记录。自动验证只检查字段和记录存在，无法证明人已试做。
 
 ## 索引及安全
 
@@ -32,3 +32,11 @@ review 保存 reviewer、reviewedAt、checks，允许状态 draft/in_review/appr
 ## 隐私及生命周期
 
 家庭偏好可能反映健康情况，只采集做饭必要的信息，避免采集诊断信息。退出家庭立即撤销权限；历史操作人可匿名化。删除个人资料、关闭家庭、备份保留期与清理任务须在正式体验前确定并向用户说明。导出仅限所属家庭 owner，排除 openId 与邀请哈希。
+
+## 当前本机模型补充
+
+Household为adults、children、seniors及选填males、females和appetite；年龄组不重复相加，总数1–12；性别数量不计入总数且不决定用量。appetite取0.8/1/1.2，按实际食量选择。
+TodayMenu按本机日期保存唯一recipeId数组；ShoppingChecked按同日保存食材key+unit。人数或菜单改变后清空勾选，避免误认已备数量。当前没有服务端用户身份或家庭共享。
+editorial_reviewed表示AI已做来源对照、编辑和安全检查，review.method必须明确，不要求人工逐道试做。原approved及旧人审/试做记录作为历史协议保留，不冒充当前已实测。
+
+当前本机餐次模型已升级：plans:v2按date保存lunch/dinner，每餐独立generatedIds/manualIds/confirmed/round/people。家庭人数变化重搭两餐并保留手动项；全天清单按两餐分别换算后合并。旧单日选菜键保留，不再作为当前推荐状态。确认采用不等于实际做过，实际做菜历史未实现。

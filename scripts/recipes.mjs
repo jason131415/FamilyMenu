@@ -28,7 +28,7 @@ export function validateRecipes(data) {
     if (!Number.isInteger(r.servings) || r.servings < 1 || r.servings > 12) fail('人数须为1–12整数')
     if (!positive(r.minutes) || r.minutes > 720) fail('烹饪时间无效')
     if (!['简单','中等','较难'].includes(r.difficulty)) fail('难度无效')
-    if (!['draft','in_review','approved','rejected','withdrawn'].includes(r.status)) fail('审核状态无效')
+    if (!['draft','in_review','editorial_reviewed','approved','rejected','withdrawn'].includes(r.status)) fail('审核状态无效')
     if (!Array.isArray(r.ingredients) || !r.ingredients.length) fail('缺少食材')
     else {
       const keys = new Set()
@@ -51,6 +51,7 @@ export function validateRecipes(data) {
       if (!nonempty(r.review?.reviewer) || !date(r.review?.reviewedAt) || !Array.isArray(r.review?.checks) || !checks.every(c=>r.review.checks.includes(c))) fail('approved 需完整人工审核记录')
       if (r.source?.license?.includes('待')) fail('approved 不得保留待确认许可')
     }
+    if(r.status === 'editorial_reviewed' && (!r.review?.method || !Array.isArray(r.references) || !r.references.length)) fail('编辑校核状态需标明方法和来源对照')
   })
   return errors
 }

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-06",
+  "scope": "H5 browser on isolated localhost storage, not WeChat device acceptance",
+  "viewport": "390x844",
+  "checks": {
+    "automaticMealOnOpen": true,
+    "oneCurrentMealOnHome": true,
+    "lunchDinnerIndependent": true,
+    "rerollChangesGeneratedMenu": true,
+    "manualAdditionPreserved": true,
+    "onePerson": {
+      "arrangement": "两道菜调整菜单 ›",
+      "count": 2,
+      "people": "1 人吃饭 ›"
+    },
+    "fourPeople": {
+      "arrangement": "三菜一汤调整菜单 ›",
+      "count": 4,
+      "names": [
+        "胡萝卜炒肉片",
+        "清蒸南瓜",
+        "手撕包菜",
+        "菠菜豆腐汤"
+      ],
+      "people": "4 人吃饭 ›"
+    },
+    "wholeDayForFour": {
+      "range": "今天两餐",
+      "summary": "8 道菜 · 18 种食材点一下标记已备好"
+    },
+    "portionDetailAndShoppingAgree": {
+      "ingredients": "南瓜（去皮去瓤）400 g",
+      "people": "4 人用餐4位大人",
+      "quantityNote": "这道用量已结合本餐菜数分摊，避免每道都做一大份。调味先少放，尝味再补；人数多时注意锅具容量。"
+    },
+    "mainButtonsVisible": true,
+    "internalReviewTasksHidden": true
+  },
+  "browserErrors": [],
+  "cloudDeployed": false,
+  "wechatDeviceTested": false
+}

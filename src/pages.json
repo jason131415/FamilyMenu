@@ -3,55 +3,78 @@
     {
       "path": "pages/today/index",
       "style": {
-        "navigationBarTitleText": "今天吃啥"
+        "navigationBarTitleText": "今天吃啥",
+        "navigationStyle": "custom"
       }
     },
     {
       "path": "pages/recipes/index",
       "style": {
-        "navigationBarTitleText": "家常菜谱"
+        "navigationBarTitleText": "家常菜谱",
+        "navigationStyle": "custom"
       }
     },
     {
       "path": "pages/shopping/index",
       "style": {
-        "navigationBarTitleText": "买菜清单"
+        "navigationBarTitleText": "买菜清单",
+        "navigationStyle": "custom"
       }
     },
     {
       "path": "pages/family/index",
       "style": {
-        "navigationBarTitleText": "我的家庭"
+        "navigationBarTitleText": "我的家庭",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/recipe-detail/index",
+      "style": {
+        "navigationBarTitleText": "菜谱详情",
+        "navigationStyle": "custom"
       }
     }
   ],
   "globalStyle": {
     "navigationBarTextStyle": "black",
-    "navigationBarBackgroundColor": "#F7F4EA",
-    "backgroundColor": "#F7F4EA"
+    "navigationBarBackgroundColor": "#FAF8F4",
+    "backgroundColor": "#FAF8F4"
   },
   "tabBar": {
-    "color": "#62685C",
-    "selectedColor": "#304C39",
-    "backgroundColor": "#FFFEF8",
+    "color": "#8C8173",
+    "selectedColor": "#DB613B",
+    "backgroundColor": "#FFFDFA",
     "borderStyle": "white",
     "list": [
       {
         "pagePath": "pages/today/index",
-        "text": "今天吃啥"
+        "text": "今天吃啥",
+        "iconPath": "static/tab/today.png",
+        "selectedIconPath": "static/tab/today-active.png"
       },
       {
         "pagePath": "pages/recipes/index",
-        "text": "家常菜谱"
+        "text": "家常菜谱",
+        "iconPath": "static/tab/recipes.png",
+        "selectedIconPath": "static/tab/recipes-active.png"
       },
       {
         "pagePath": "pages/shopping/index",
-        "text": "买菜清单"
+        "text": "买菜清单",
+        "iconPath": "static/tab/shopping.png",
+        "selectedIconPath": "static/tab/shopping-active.png"
       },
       {
         "pagePath": "pages/family/index",
-        "text": "我的家庭"
+        "text": "我的家庭",
+        "iconPath": "static/tab/family.png",
+        "selectedIconPath": "static/tab/family-active.png"
       }
-    ]
+    ],
+    "fontSize": "14px",
+    "height": "68px",
+    "iconWidth": "25px",
+    "spacing": "4px"
   }
 }
