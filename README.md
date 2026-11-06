@@ -10,7 +10,7 @@
 
 ## 本地运行
 
-工作目录：`D:\编程档案\My_Projects\FamilyMenu`，独立 Git 仓库，无远程仓库。
+工作目录：`D:\编程档案\My_Projects\FamilyMenu`，独立 Git 仓库，远程为私有仓库 `jason131415/FamilyMenu`。
 
 ```powershell
 npm ci
@@ -32,7 +32,7 @@ npm run dev:mp-weixin
 - [MVP 任务与验收](docs/mvp-plan.md)：开发顺序与实际验收条件。
 - [开源复用与许可](docs/open-source.md)：模板、依赖、内容与图片权利。
 - [CloudBase 配置说明](cloudbase/README.md)：占位配置与待执行步骤。
-- [仓库目标](docs/repository.md)：GitHub 尚待确认，无创建、推送或发布。
+- [仓库目标](docs/repository.md)：GitHub 私有仓库已按用户授权创建并推送；未公开发布。
 
 `npm run check:recipes` 检查待审样例结构；`npm run prepare:batch -- <累计审核文件.json> <累计数量50|100|150|200> <试做证据.json>` 对累计正式内容执行门禁，通过后生成本地审核导出文件。不会上传云端，不会把人工审核自动判为通过。
 
