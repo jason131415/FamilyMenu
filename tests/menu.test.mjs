@@ -14,11 +14,11 @@ test('清单按食材和单位合并，饮用水不列作买菜项',()=>{
  assert.equal(result.find(i=>i.unit==='g').amount,30)
  assert.deepEqual(result.find(i=>i.unit==='个').recipeNames,['菜A','菜B'])
 })
-test('同餐多道素菜分摊份量，全天合并按两餐相加而非再次分摊',()=>{
+test('每道菜保持家常一盘，全天合并按两餐相加',()=>{
  const a={name:'青菜',category:'蔬菜类',servings:2,ingredients:[{key:'lettuce',name:'生菜',amount:200,unit:'g'}]}
  const b={name:'包菜',category:'蔬菜类',servings:2,ingredients:[{key:'cabbage',name:'包菜',amount:200,unit:'g'}]}
  const household={...defaultHousehold,adults:4}
- assert.equal(shoppingIngredients([a],household)[0].amount,400)
+ assert.equal(shoppingIngredients([a],household)[0].amount,200)
  assert.equal(shoppingIngredients([a,b],household).reduce((n,i)=>n+i.amount,0),400)
- assert.equal(shoppingForMeals([[a],[a]],household)[0].amount,800)
+ assert.equal(shoppingForMeals([[a],[a]],household)[0].amount,400)
 })

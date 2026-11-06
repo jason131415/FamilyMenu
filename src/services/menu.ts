@@ -1,12 +1,14 @@
 import {computed,reactive} from 'vue'
 import {recipes} from '../data/catalog'
-import {shoppingForContexts,portionParts} from '../domain/menu.mjs'
+import {shoppingForContexts} from '../domain/menu.mjs'
 import {householdTotal,ingredientAmount,scaledStep} from '../domain/household.mjs'
 import type {Household} from '../domain/household.mjs'
 import {createEmptyMealBook,createMealPlanner} from '../domain/meal-book.mjs'
 import {isRecipeAllowed,blockedReasons} from '../domain/preferences.mjs'
 import type {Preferences} from '../domain/preferences.mjs'
 import type {Meal} from '../domain/recommendation.mjs'
+import {mealRole} from '../domain/recommendation.mjs'
+import {monthSeason,seasonLabels,recipeSeason,seasonNote} from '../domain/season.mjs'
 import type {Recipe} from '../domain/recipe'
 import {useHousehold} from './household'
 const state=reactive(createEmptyMealBook())
@@ -30,11 +32,14 @@ export function useTodayMenu(){
  const shoppingPeopleLabel=computed(()=>state.shoppingScope==='day'?`午餐${householdTotal(state.lunch.household)}人 · 晚餐${householdTotal(state.dinner.household)}人`:`按${householdTotal(state[state.shoppingScope].household)}人准备`)
  const ingredients=computed(()=>shoppingForContexts(contexts.value))
  const checkedKeys=computed(()=>state.checked[state.shoppingScope])
- const partsFor=(recipe:Recipe)=>isAdded(recipe.id)?portionParts(recipe,selectedRecipes.value):1
- const quantityFor=(recipe:Recipe,amount:number,unit:string)=>ingredientAmount(amount,unit,recipe.servings,profile.value,partsFor(recipe))
- const stepFor=(recipe:Recipe,text:string)=>scaledStep(text,recipe.servings,profile.value,partsFor(recipe))
+ const quantityFor=(recipe:Recipe,amount:number,unit:string)=>ingredientAmount(amount,unit,recipe.servings,profile.value,mealRole(recipe))
+ const stepFor=(recipe:Recipe,text:string)=>scaledStep(text,recipe.servings,profile.value,mealRole(recipe))
  const allowed=(recipe:Recipe)=>isRecipeAllowed(recipe,settings.preferences)
  const blocked=(recipe:Recipe)=>blockedReasons(recipe,settings.preferences)
+ const month=new Date().getMonth()+1
+ const seasonName=seasonLabels[monthSeason(month)]
+ const seasonOf=(recipe:Recipe)=>recipeSeason(recipe,month)
+ const seasonText=(recipe:Recipe)=>seasonNote(recipe,month)
  function updateMealHousehold(patch:Partial<Household>){const updated=controller.updateHousehold(state.activeMeal,patch);settings.updateMealDefault(state.activeMeal,updated)}
  function changePeople(key:'adults'|'children'|'seniors'|'males'|'females',delta:number){
   const next=profile.value[key]+delta
@@ -44,5 +49,5 @@ export function useTodayMenu(){
   updateMealHousehold({[key]:next})
  }
  function updatePreferences(patch:Partial<Preferences>){settings.updatePreferences(patch);controller.applyPreferences()}
- return {activeMeal,mealLabel,profile,total,summary,selectedRecipes,confirmed,complete,shoppingScope,shoppingRecipes,shoppingPeopleLabel,ingredients,checkedKeys,partsFor,quantityFor,stepFor,isAdded,allowed,blocked,preferences:settings.preferences,updatePreferences,updateMealHousehold,changePeople,selectMeal:controller.selectMeal,selectShoppingScope:controller.selectShoppingScope,regenerate:controller.regenerate,addRecipe:controller.addRecipe,removeRecipe:controller.removeRecipe,changeDish:controller.changeDish,confirm:controller.confirm,toggleChecked:controller.toggleChecked,saveError:computed(()=>state.saveError||settings.saveError.value),notice:computed(()=>state.notice),refresh:controller.restore}
+ return {activeMeal,mealLabel,profile,total,summary,selectedRecipes,confirmed,complete,shoppingScope,shoppingRecipes,shoppingPeopleLabel,ingredients,checkedKeys,quantityFor,stepFor,isAdded,allowed,blocked,seasonName,seasonOf,seasonText,preferences:settings.preferences,updatePreferences,updateMealHousehold,changePeople,selectMeal:controller.selectMeal,selectShoppingScope:controller.selectShoppingScope,regenerate:controller.regenerate,addRecipe:controller.addRecipe,removeRecipe:controller.removeRecipe,changeDish:controller.changeDish,confirm:controller.confirm,toggleChecked:controller.toggleChecked,saveError:computed(()=>state.saveError||settings.saveError.value),notice:computed(()=>state.notice),refresh:controller.restore}
 }

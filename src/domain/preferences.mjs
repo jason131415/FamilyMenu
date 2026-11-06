@@ -13,7 +13,8 @@ export function normalizePreferences(input={}){
  const ingredients=Array.isArray(v.excludedIngredientKeys)?v.excludedIngredientKeys:[]
  return {excludedAllergens:[...new Set(allergens.filter(a=>allergenOptions.includes(a)))].sort(),excludedIngredientKeys:[...new Set(ingredients.filter(k=>typeof k==='string'&&/^[a-z][a-z0-9_]{0,50}$/.test(k)))].sort(),maxSpice:v.maxSpice===1?1:0,preferSoft:v.preferSoft!==false}
 }
-export function recipeSpice(recipe){return Number.isInteger(recipe.spiceLevel)?recipe.spiceLevel:recipe.ingredients.some(i=>i.key==='pepper')?1:0}
+const spicyKeys=new Set(['chili','dried_chili','chili_oil','chili_paste','doubanjiang','chili_flakes','pickled_chili'])
+export function recipeSpice(recipe){return Number.isInteger(recipe.spiceLevel)?recipe.spiceLevel:recipe.ingredients.some(i=>spicyKeys.has(i.key))?1:0}
 export function blockedReasons(recipe,preferences){
  const p=normalizePreferences(preferences),reasons=[]
  const allergens=new Set([...(recipe.allergens||[]),...recipe.ingredients.flatMap(i=>i.allergens||[])])

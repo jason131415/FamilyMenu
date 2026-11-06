@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {createMealPlanner} from '../src/domain/meal-book.mjs'
+import {mealRole} from '../src/domain/recommendation.mjs'
 import {defaultHousehold} from '../src/domain/household.mjs'
 import {normalizePreferences,isRecipeAllowed,blockedReasons} from '../src/domain/preferences.mjs'
 import {shoppingForContexts} from '../src/domain/menu.mjs'
@@ -48,9 +49,22 @@ test('所有原料都忌口时不放宽限制、不误确认空菜单，保存�
  const p=f.open();p.restore();assert.equal(p.mealRecipes('lunch').length,0);p.confirm();assert.equal(p.state.lunch.confirmed,false);assert.ok(p.state.lunch.missingRoles.length)
  const broken=createMealPlanner({catalog,read:()=>undefined,write:()=>{throw Error('full')}});broken.restore();assert.ok(broken.state.saveError)
 })
-test('不辣与微辣过滤及食材组是硬条件，软口感只排序不剔除',()=>{
+test('辣味只认显式标注，青椒不判辣，忌口食材仍是硬条件',()=>{
  const pepper=catalog.find(r=>r.ingredients.some(i=>i.key==='pepper'))
- assert.equal(isRecipeAllowed(pepper,normalizePreferences()),false)
- assert.equal(isRecipeAllowed(pepper,normalizePreferences({maxSpice:1,preferSoft:false})),true)
+ assert.equal(isRecipeAllowed(pepper,normalizePreferences()),true)
+ assert.equal(isRecipeAllowed({...pepper,spiceLevel:1},normalizePreferences()),false)
+ assert.equal(isRecipeAllowed({...pepper,spiceLevel:1},normalizePreferences({maxSpice:1,preferSoft:false})),true)
  assert.equal(isRecipeAllowed(pepper,normalizePreferences({maxSpice:1,excludedIngredientKeys:['pork']})),false)
+})
+test('删掉一道菜会补回同类，人数对应的道数不减少',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner')
+ const before=p.mealRecipes('dinner')
+ const target=before.find(r=>mealRole(r)==='vegetable')
+ assert.ok(target)
+ assert.equal(p.removeRecipe(target.id),true)
+ const after=p.mealRecipes('dinner')
+ assert.equal(after.length,before.length)
+ assert.ok(!after.some(r=>r.id===target.id))
+ assert.equal(after.filter(r=>mealRole(r)==='vegetable').length,1)
+ assert.deepEqual(p.state.dinner.missingRoles,[])
 })

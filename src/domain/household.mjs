@@ -9,11 +9,19 @@ export function normalizeHousehold(input = {}) {
   return { adults: total ? adults : 1, children, seniors, males, females, appetite: [.8,1,1.2].includes(value.appetite) ? value.appetite : 1 }
 }
 export function householdTotal(profile) { return profile.adults+profile.children+profile.seniors }
-export function ingredientAmount(amount, unit, baseServings, profile, parts=1) {
+// 一道菜的目标份量：人多靠加菜，不靠把一盘炒成两大盘。
+// 普通菜封顶2人份（家常一盘），汤按人数加到6人份封顶（一锅的量），主食按人数线性。
+export function targetServings(profile, role = 'dish') {
+  const people = householdTotal(profile)
+  if (role === 'soup') return Math.min(Math.max(people, 1), 6)
+  if (role === 'staple') return Math.min(Math.max(people, 1), 12)
+  return people <= 1 ? 1 : 2
+}
+export function ingredientAmount(amount, unit, baseServings, profile, role = 'dish') {
   if (!(amount > 0) || !(baseServings > 0)) return 0
-  const scaled = amount * householdTotal(profile) / baseServings * profile.appetite / Math.max(parts,1)
+  const scaled = amount * targetServings(profile, role) / baseServings * profile.appetite
   return ['个','根','只','片','块'].includes(unit) ? Math.max(1,Math.ceil(scaled)) : Math.round(scaled*10)/10
 }
-export function scaledStep(text, baseServings, profile, parts=1) {
-  return text.replace(/(\d+(?:\.\d+)?)\s*(ml|g)\b/g, (_,amount,unit)=>`${ingredientAmount(Number(amount),unit,baseServings,profile,parts)} ${unit}`)
+export function scaledStep(text, baseServings, profile, role = 'dish') {
+  return text.replace(/(\d+(?:\.\d+)?)\s*(ml|g)\b/g, (_,amount,unit)=>`${ingredientAmount(Number(amount),unit,baseServings,profile,role)} ${unit}`)
 }

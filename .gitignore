@@ -7,3 +7,5 @@ project.private.config.json
 work/
 .DS_Store
 *.log
+.playwright-cli/
+.workbuddy/

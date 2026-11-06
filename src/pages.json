@@ -71,10 +71,6 @@
         "iconPath": "static/tab/family.png",
         "selectedIconPath": "static/tab/family-active.png"
       }
-    ],
-    "fontSize": "14px",
-    "height": "68px",
-    "iconWidth": "25px",
-    "spacing": "4px"
+    ]
   }
 }

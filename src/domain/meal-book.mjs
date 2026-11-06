@@ -1,7 +1,7 @@
 import {defaultHousehold,normalizeHousehold,householdTotal} from './household.mjs'
 import {normalizePreferences,preferenceSignature,isRecipeAllowed,blockedReasons} from './preferences.mjs'
 import {normalizeMenuIds} from './menu.mjs'
-import {defaultMeal,recommendMenu,mealRole} from './recommendation.mjs'
+import {defaultMeal,recommendMenu,mealRole,menuStructure} from './recommendation.mjs'
 const meals=['lunch','dinner']
 const blank=()=>({generatedIds:[],manualIds:[],shownIds:[],confirmed:false,round:0,missingRoles:[],household:{...defaultHousehold}})
 export function createEmptyMealBook(){return {schemaVersion:3,date:'',activeMeal:'dinner',shoppingScope:'dinner',lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},preferenceSignature:'',notice:'',saveError:''}}
@@ -36,7 +36,7 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
  function build(meal,household,round=0,currentIds=[],manualIds=[],shownIds=[]){
   const p=preferences(),other=meal==='lunch'?'dinner':'lunch'
   const safeManual=normalizeMenuIds(manualIds,ids).filter(id=>isRecipeAllowed(catalog.find(r=>r.id===id),p))
-  const result=recommendMenu(catalog,{...p,seed:state.date,meal,round,people:householdTotal(household),seniors:household.seniors,children:household.children,currentIds,manualIds:safeManual,shownIds,otherMealIds:selected(other),recentIds:recent()})
+  const result=recommendMenu(catalog,{...p,seed:state.date,month:Number(state.date.slice(5,7))||undefined,meal,round,people:householdTotal(household),seniors:household.seniors,children:household.children,currentIds,manualIds:safeManual,shownIds,otherMealIds:selected(other),recentIds:recent()})
   const {complete,...plan}=result
   return {...plan,household:normalizeHousehold(household),round,confirmed:false}
  }
@@ -87,7 +87,22 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
   if(!isRecipeAllowed(recipe,preferences())){state.notice=`这道菜含有家里避开的${blockedReasons(recipe,preferences()).join('、')}，没有加入。`;return false}
   const plan=state[state.activeMeal];plan.manualIds.push(id);plan.confirmed=false;state.notice='';clearChecks(state.activeMeal);save();return true
  }
- function removeRecipe(id){restore();const p=state[state.activeMeal];p.generatedIds=p.generatedIds.filter(v=>v!==id);p.manualIds=p.manualIds.filter(v=>v!==id);p.confirmed=false;state.notice='';clearChecks(state.activeMeal);save()}
+ function removeRecipe(id){
+  restore();const meal=state.activeMeal,p=state[meal],removed=catalog.find(r=>r.id===id)
+  p.generatedIds=p.generatedIds.filter(v=>v!==id);p.manualIds=p.manualIds.filter(v=>v!==id);p.confirmed=false;state.notice='';clearChecks(meal)
+  if(removed){
+   // 人数决定道数：删掉一道就补一道同类，补不上才如实提示。
+   const remaining=selected(meal),role=mealRole(removed),structure=menuStructure(householdTotal(p.household))
+   const needed=structure[role]||0,have=remaining.filter(v=>mealRole(catalog.find(r=>r.id===v))===role).length
+   if(have<needed){
+    const result=build(meal,p.household,p.round+1,remaining,[...remaining,id],p.shownIds)
+    const replacement=result.generatedIds.find(v=>!remaining.includes(v)&&mealRole(catalog.find(r=>r.id===v))===role)
+    if(replacement){p.generatedIds.push(replacement);p.shownIds=normalizeMenuIds([...p.shownIds,replacement],ids);p.missingRoles=(p.missingRoles||[]).filter(v=>v!==role)}
+    else{p.missingRoles=[...new Set([...(p.missingRoles||[]),role])];state.notice='符合当前口味和忌口的替换菜不够，先保留现有的。'}
+   }
+  }
+  p.round++;save();return true
+ }
  function changeDish(id){
   restore();const meal=state.activeMeal,p=state[meal],old=catalog.find(r=>r.id===id);if(!old)return false
   const current=selected(meal),result=build(meal,p.household,p.round+1,current,current.filter(v=>v!==id),p.shownIds)

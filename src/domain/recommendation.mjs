@@ -1,5 +1,6 @@
 const meatKeys=new Set(['pork','pork_belly','pork_ribs','pork_mince','beef','beef_braise','chicken_wing','chicken_leg','chicken_breast','duck','bass','fish_fillet','shrimp','whole_shrimp'])
 const boneHeavy=new Set(['fm-011','fm-014','fm-019','fm-020','fm-022','fm-024'])
+export const boneHeavyIds=boneHeavy
 const easyToEat=new Set(['fm-008','fm-009','fm-013','fm-016','fm-017','fm-018','fm-021','fm-025','fm-032','fm-038','fm-040','fm-042','fm-047'])
 const pantry=new Set(['oil','salt','sugar','water','ginger','garlic','scallion','light_soy','dark_soy','rice_vinegar','starch'])
 export function mealRole(recipe) {
@@ -13,8 +14,8 @@ export function menuStructure(people=2) {
  if(n===1)return {main:1,vegetable:1,soup:0}
  if(n<=3)return {main:1,vegetable:1,soup:1}
  if(n<=5)return {main:1,vegetable:2,soup:1}
- if(n<=8)return {main:2,vegetable:2,soup:1}
- return {main:2,vegetable:3,soup:1}
+ if(n<=8)return {main:3,vegetable:2,soup:1}
+ return {main:3,vegetable:3,soup:1}
 }
 function ingredientFamily(key) {
  if(['soft_tofu','firm_tofu','tofu_skin'].includes(key))return 'tofu'
@@ -28,7 +29,7 @@ export function recommendMenu(catalog,options={}) {
  const manualIds=Array.isArray(options.manualIds)?options.manualIds:[]
  const blockedIngredients=options.excludedIngredientKeys || []
  const blockedAllergens=options.excludedAllergens || []
- const eligible=catalog.filter(r=>['editorial_reviewed','approved'].includes(r.status)&&!manualIds.includes(r.id)&&!boneHeavy.has(r.id)&&r.minutes<=45&&!r.ingredients.some(i=>blockedIngredients.includes(i.key))&&![...r.allergens,...r.ingredients.flatMap(i=>i.allergens||[])].some(a=>blockedAllergens.includes(a))&&(options.maxSpice===undefined||recipeSpice(r)<=options.maxSpice))
+ const eligible=catalog.filter(r=>['editorial_reviewed','approved'].includes(r.status)&&!manualIds.includes(r.id)&&!boneHeavy.has(r.id)&&r.minutes<=45&&(options.month===undefined||recipeSeason(r,options.month).kind!=='off')&&!r.ingredients.some(i=>blockedIngredients.includes(i.key))&&![...r.allergens,...r.ingredients.flatMap(i=>i.allergens||[])].some(a=>blockedAllergens.includes(a))&&(options.maxSpice===undefined||recipeSpice(r)<=options.maxSpice))
  const structure=menuStructure(options.people)
  const slots=Object.entries(structure).flatMap(([role,n])=>Array(n).fill(role))
  const issues=[]
@@ -80,3 +81,4 @@ export function recommendMenu(catalog,options={}) {
 }
 export function defaultMeal(hour) { return hour<14 ? 'lunch' : 'dinner' }
 import {recipeSpice} from './preferences.mjs'
+import {recipeSeason} from './season.mjs'

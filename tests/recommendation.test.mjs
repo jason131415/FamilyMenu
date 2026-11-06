@@ -41,7 +41,7 @@ test('搭配会避开一餐里番茄或豆腐连续重复，而非只拼三个�
  }
 })
 test('人数决定菜数：1人两菜、2至3人两菜一汤、4至5人三菜一汤，继续随人数增加',()=>{
- for(const [people,expected] of [[1,2],[2,3],[3,3],[4,4],[5,4],[6,5],[8,5],[9,6],[12,6]]){
+ for(const [people,expected] of [[1,2],[2,3],[3,3],[4,4],[5,4],[6,6],[8,6],[9,7],[12,7]]){
   const result=recommendMenu(recipes,{seed:'family-size',people,seniors:1})
   assert.equal(result.generatedIds.length,expected)
   assert.equal(new Set(result.generatedIds).size,expected)
