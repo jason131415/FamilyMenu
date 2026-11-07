@@ -71,14 +71,29 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
  }
  function selectMeal(meal){restore();if(!meals.includes(meal))return;state.activeMeal=meal;state.shoppingScope=meal;state.notice='';save()}
  function selectShoppingScope(value){restore();if([...meals,'day'].includes(value)){state.shoppingScope=value;save()}}
+ // 人数对应的常规道数（不含主食）：手动加菜多出来的部分要能一眼看到，也要能一键退回。
+ function expectedCount(meal=state.activeMeal){const s=menuStructure(householdTotal(state[meal].household));return s.main+s.vegetable+s.soup}
  function updateHousehold(meal,patch){
   restore();const old=state[meal],next=normalizeHousehold({...old.household,...patch})
   const foodChanged=['adults','children','seniors'].some(k=>old.household[k]!==next[k])
   const amountChanged=foodChanged||old.household.appetite!==next.appetite
   if(foodChanged)state[meal]=build(meal,next,old.round+1,selected(meal),old.manualIds)
   else {old.household=next;if(amountChanged)old.confirmed=false}
-  if(amountChanged){clearChecks(meal);state.notice=`已更新${meal==='lunch'?'午餐':'晚餐'}人数和用量，另一餐保持不变。`}
+  if(amountChanged){
+   clearChecks(meal)
+   const extra=selected(meal).length-expectedCount(meal),kept=state[meal].manualIds.length
+   const base=`已更新${meal==='lunch'?'午餐':'晚餐'}人数和用量，另一餐保持不变。`
+   state.notice=extra>0&&kept?`${base}手动加的${kept}道不会自动删，现在比常规多${extra}道，可用“按${householdTotal(next)}人重搭”恢复。`:base
+  }
   save();return next
+ }
+ // 手动加的菜不随人数增减，加到十几道后菜单会一直很大：给一个明确的退出路径，不一刀切删。
+ function resetPlan(){
+  restore();const meal=state.activeMeal,p=state[meal],dropped=p.manualIds.length
+  state[meal]=build(meal,p.household,p.round+1,[],[])
+  clearChecks(meal)
+  state.notice=dropped?`已按${householdTotal(p.household)}人重搭，手动加的${dropped}道已清掉。`:`已按${householdTotal(p.household)}人重搭。`
+  save();return dropped
  }
  function regenerate(){restore();const meal=state.activeMeal,p=state[meal];state[meal]=build(meal,p.household,p.round+1,selected(meal),p.manualIds,normalizeMenuIds([...p.shownIds,...p.generatedIds],ids));clearChecks(meal);state.notice=p.manualIds.length?'手动加的菜已保留，其余重新搭配。':'';save()}
  function addRecipe(id){
@@ -112,5 +127,5 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
  }
  function confirm(){restore();if(selected(state.activeMeal).length){state[state.activeMeal].confirmed=true;state.shoppingScope=state.activeMeal;state.notice='';save()}}
  function toggleChecked(k){restore();const current=state.checked[state.shoppingScope];state.checked[state.shoppingScope]=current.includes(k)?current.filter(v=>v!==k):[...current,k];save()}
- return {state,restore,mealRecipes,selectMeal,selectShoppingScope,updateHousehold,regenerate,addRecipe,removeRecipe,changeDish,confirm,toggleChecked,applyPreferences(){restore()}}
+ return {state,restore,mealRecipes,selectMeal,selectShoppingScope,updateHousehold,expectedCount,resetPlan,regenerate,addRecipe,removeRecipe,changeDish,confirm,toggleChecked,applyPreferences(){restore()}}
 }

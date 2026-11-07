@@ -68,3 +68,23 @@ test('删掉一道菜会补回同类，人数对应的道数不减少',()=>{
  assert.equal(after.filter(r=>mealRole(r)==='vegetable').length,1)
  assert.deepEqual(p.state.dinner.missingRoles,[])
 })
+
+test('手动加到远超人数需要时，切人数不擅自删，可一键按人数重搭',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner')
+ const startManual=p.state.dinner.manualIds.length,startAuto=p.state.dinner.generatedIds.length
+ const added=catalog.slice(0,24).map(r=>r.id).filter(id=>p.addRecipe(id))
+ assert.ok(added.length>=10,'至少要能加进十道')
+ assert.equal(p.state.dinner.manualIds.length,startManual+added.length)
+ assert.equal(p.mealRecipes('dinner').length,startAuto+startManual+added.length)
+ p.updateHousehold('dinner',{adults:8})
+ assert.equal(p.state.dinner.manualIds.length,startManual+added.length,'切人数不擅自删手动菜')
+ assert.equal(p.state.dinner.generatedIds.length,6,'8人自动部分按3荤2素1汤补齐')
+ assert.ok(p.state.notice.includes('重搭'),'要提示还能按人数恢复')
+ const dropped=p.resetPlan()
+ assert.equal(dropped,startManual+added.length)
+ assert.equal(p.state.dinner.manualIds.length,0)
+ assert.equal(p.mealRecipes('dinner').length,6)
+ assert.ok(p.state.notice.includes('已清掉'))
+ p.updateHousehold('dinner',{adults:2})
+ assert.equal(p.mealRecipes('dinner').length,3,'2人回到一荤一素一汤')
+})

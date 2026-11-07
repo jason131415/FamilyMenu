@@ -26,6 +26,9 @@ export function useTodayMenu(){
  const isAdded=(id:string)=>selectedRecipes.value.some(r=>r.id===id)
  const confirmed=computed(()=>state[state.activeMeal].confirmed)
  const complete=computed(()=>!state[state.activeMeal].missingRoles.length&&selectedRecipes.value.length>0)
+ // 手动加的菜不会随人数变，菜单超出常规道数时界面要能说清楚并给一键恢复。
+ const manualCount=computed(()=>state[state.activeMeal].manualIds.length)
+ const expectedCount=computed(()=>controller.expectedCount())
  const shoppingScope=computed(()=>state.shoppingScope)
  const contexts=computed(()=>(state.shoppingScope==='day'?['lunch','dinner']:[state.shoppingScope]).map(meal=>({recipes:controller.mealRecipes(meal as Meal),household:state[meal as Meal].household})))
  const shoppingRecipes=computed(()=>contexts.value.flatMap(c=>c.recipes))
@@ -49,5 +52,5 @@ export function useTodayMenu(){
   updateMealHousehold({[key]:next})
  }
  function updatePreferences(patch:Partial<Preferences>){settings.updatePreferences(patch);controller.applyPreferences()}
- return {activeMeal,mealLabel,profile,total,summary,selectedRecipes,confirmed,complete,shoppingScope,shoppingRecipes,shoppingPeopleLabel,ingredients,checkedKeys,quantityFor,stepFor,isAdded,allowed,blocked,seasonName,seasonOf,seasonText,preferences:settings.preferences,updatePreferences,updateMealHousehold,changePeople,selectMeal:controller.selectMeal,selectShoppingScope:controller.selectShoppingScope,regenerate:controller.regenerate,addRecipe:controller.addRecipe,removeRecipe:controller.removeRecipe,changeDish:controller.changeDish,confirm:controller.confirm,toggleChecked:controller.toggleChecked,saveError:computed(()=>state.saveError||settings.saveError.value),notice:computed(()=>state.notice),refresh:controller.restore}
+ return {activeMeal,mealLabel,profile,total,summary,selectedRecipes,confirmed,complete,manualCount,expectedCount,shoppingScope,shoppingRecipes,shoppingPeopleLabel,ingredients,checkedKeys,quantityFor,stepFor,isAdded,allowed,blocked,seasonName,seasonOf,seasonText,preferences:settings.preferences,updatePreferences,updateMealHousehold,changePeople,selectMeal:controller.selectMeal,selectShoppingScope:controller.selectShoppingScope,regenerate:controller.regenerate,resetPlan:controller.resetPlan,addRecipe:controller.addRecipe,removeRecipe:controller.removeRecipe,changeDish:controller.changeDish,confirm:controller.confirm,toggleChecked:controller.toggleChecked,saveError:computed(()=>state.saveError||settings.saveError.value),notice:computed(()=>state.notice),refresh:controller.restore}
 }

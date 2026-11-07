@@ -5,7 +5,7 @@ import BrandHeader from '../../components/BrandHeader.vue'
 import RecipePreview from '../../components/RecipePreview.vue'
 import { recipes } from '../../data/catalog'
 import { useTodayMenu } from '../../services/menu'
-const { total,allowed,blocked,preferences,isAdded, addRecipe, refresh, selectedRecipes, mealLabel, seasonName, seasonOf }=useTodayMenu()
+const { total,allowed,blocked,preferences,isAdded, addRecipe, refresh, selectedRecipes, expectedCount, mealLabel, seasonName, seasonOf }=useTodayMenu()
 const keyword=ref(''),category=ref('全部'),onlySeason=ref(false)
 const categories=['全部','荤菜','蔬菜类','鸡蛋豆制品','汤羹类','主食类']
 const labels:Record<string,string>={'蔬菜类':'清爽蔬菜','鸡蛋豆制品':'鸡蛋豆腐','汤羹类':'暖心汤羹','主食类':'米面主食'}
@@ -20,6 +20,12 @@ const hiddenReasons=computed(()=>[...new Set(hiddenMatches.value.flatMap(r=>r.re
 const tasteLabel=computed(()=>preferences.maxSpice===1?'可以微辣':'清淡不辣')
 onShow(refresh)
 function clearFilters(){keyword.value='';category.value='全部';onlySeason.value=false}
+// 加菜后回一句“今天几道”，连点十几下时能马上看出已经超量。
+function add(id:string){
+ if(!addRecipe(id))return
+ const n=selectedRecipes.value.length
+ uni.showToast({title:n>expectedCount.value?`已加入${mealLabel.value} · 共${n}道，比常规多${n-expectedCount.value}道`:`已加入${mealLabel.value} · 共${n}道`,icon:'none',duration:1600})
+}
 function settings(){uni.switchTab({url:'/pages/family/index'})}
 function open(id:string){uni.navigateTo({url:'/pages/recipe-detail/index?id='+encodeURIComponent(id)})}
 function today(){uni.switchTab({url:'/pages/today/index',success:()=>uni.pageScrollTo({scrollTop:0,duration:0})})}
@@ -34,7 +40,7 @@ function today(){uni.switchTab({url:'/pages/today/index',success:()=>uni.pageScr
  <view class="result-heading"><text>厨房里的拿手好菜</text><text class="result-count">{{ filtered.length }} 道家常菜</text></view>
  <view v-if="!filtered.length && hiddenMatches.length" class="empty-panel"><image class="empty-art" src="/static/ui/empty-search.png" mode="aspectFit" /><view class="empty-title">{{ hiddenMatches.length }} 道菜被口味设置挡住了</view><view class="empty-description">{{ hiddenMatches[0].name }}等菜被挡住了：{{ hiddenReasons }}。现在口味是「{{ tasteLabel }}」，改成可以微辣就能看到。</view><button class="secondary" @click="settings">去「我家」调整口味</button></view>
  <view v-else-if="!filtered.length" class="empty-panel"><image class="empty-art" src="/static/ui/empty-search.png" mode="aspectFit" /><view class="empty-title">还没找到这道菜</view><view class="empty-description">换个菜名或食材试试，也可以看看全部菜谱。</view><button class="secondary" @click="clearFilters">看看全部菜谱</button></view>
- <RecipePreview v-for="recipe in filtered" :key="recipe.id" :recipe="recipe" show-add :selected="isAdded(recipe.id)" @open="open(recipe.id)" @add="addRecipe(recipe.id)" />
+ <RecipePreview v-for="recipe in filtered" :key="recipe.id" :recipe="recipe" show-add :selected="isAdded(recipe.id)" @open="open(recipe.id)" @add="add(recipe.id)" />
  <button v-if="selectedRecipes.length" class="menu-shortcut primary" @click="today">{{ mealLabel }} {{ selectedRecipes.length }} 道菜 · 回去看看 →</button>
 </view></template>
 <style scoped>
