@@ -8,3 +8,19 @@
 - 每个家庭数据带 familyId；服务端核验身份、成员关系和角色。严禁凭客户端传入 OPENID 授权。
 - 常规检查：npm run verify。微信工具编译、云端鉴权、安卓真机和人工试做另行验收，构建通过不代表这些完成。
 - 创建 GitHub 仓库、推送、部署、付费资源及正式发布按本次授权边界执行。
+
+## 改菜单逻辑前必读
+
+- 「这道不做」只删不加：`removeRecipe` 不得自动补同类顶上来，缺几道由 `structureGap()` 如实提示；替换只有 `changeDish()` 一条路径。
+- 缺口是派生量：`missingRoles` 由 `planRoles(plan)` 按「结构要几道 vs 实际选中几道」重算，读档时 `syncRoles()` 覆盖存档旧值。不要把它当可信状态写死。
+- `manualIds` 不随人数增删。超量时靠首页提示条 + `resetPlan()` 让用户自己决定，绝不静默删除他点的菜。
+- 菜谱页的选中状态可逆：`RecipePreview` 的加号点过变绿勾，再点发 `remove`；不要再加回 `:disabled`。
+- 首页编辑态的操作条走文档流（`.main-actions.inline`），底部不要再叠一层固定栏，否则会压住最后一道菜。
+- 领域逻辑写在 `src/domain/*.mjs` 纯函数里（配 `.d.mts` 类型声明），页面只做状态适配；改完跑 `npm run verify`。
+
+## 文档地图
+
+- `docs/recommendation.md`：推荐、换单菜、增删与人数关系的规则。
+- `docs/data-model.md`：本机存储结构、字段语义与兼容策略。
+- `docs/validation.md`：按日期追加的实测记录，改了行为就往末尾加一节（写清现象、根因、改法、实测数字）。
+- `docs/current-status.md`：当前完成度、测试数量与未验收项。
