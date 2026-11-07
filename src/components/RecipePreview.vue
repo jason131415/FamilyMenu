@@ -9,16 +9,16 @@ const art: Record<string, string> = { 'fm-001': 'egg', 'fm-002': 'lettuce', 'fm-
 const categoryArt: Record<string,string> = { '猪牛羊肉类':'meat','鸡鸭类':'chicken','鱼虾海鲜类':'fish','蔬菜类':'lettuce','鸡蛋豆制品':'tofu','汤羹类':'soup','主食类':'rice' }
 </script>
 <template>
-  <view class="recipe-row" :class="{compact}"><button class="recipe-open" :aria-label="'查看' + recipe.name + '做法'" @click="$emit('open')">
+  <view class="recipe-row" :class="{compact,picked:selected}"><button class="recipe-open" :aria-label="'查看' + recipe.name + '做法'" @click="$emit('open')">
     <image class="dish-art" :src="'/static/ui/dish-' + (art[recipe.id] || categoryArt[recipe.category] || 'rice') + '.png'" mode="aspectFit" />
     <view class="recipe-row-copy"><view class="recipe-row-title">{{ recipe.name }}</view><view class="recipe-row-meta"><template v-if="mealRole">{{ mealRole }} <text class="meta-dot">·</text> 约 {{ recipe.minutes }} 分钟</template><template v-else>{{ recipe.minutes }} 分钟 <text class="meta-dot">·</text> 按 {{ total }} 人准备</template><text v-if="seasonTag(recipe)==='off'" class="season-tag off">反季</text><text v-else-if="seasonTag(recipe)==='in'&&!compact" class="season-tag">当季</text><text v-if="recipe.minutes>45" class="slow-tag">慢炖 · 手动加</text></view></view>
     <text class="row-arrow">›</text>
-  </button><button v-if="showAdd" class="recipe-select" :class="{selected}" :disabled="selected" :aria-label="selected ? recipe.name+'已加入今日菜单' : '将'+recipe.name+'加入今日菜单'" @click="$emit('add')">{{ selected ? '✓' : '+' }}</button><button v-if="showRemove" class="recipe-remove" :aria-label="'从今日菜单移除'+recipe.name" @click="$emit('remove')">×</button></view>
+  </button><button v-if="showAdd" class="recipe-select" :class="{selected}" :aria-label="selected ? '把' + recipe.name + '从今日菜单去掉' : '将' + recipe.name + '加入今日菜单'" @click="selected ? $emit('remove') : $emit('add')">{{ selected ? '✓' : '+' }}</button><button v-if="showRemove" class="recipe-remove" :aria-label="'从今日菜单移除'+recipe.name" @click="$emit('remove')">×</button></view>
 </template>
 <style scoped>
 .recipe-row { width: 100%; display: flex; align-items: center; text-align: left; gap: 8px; padding: 12px; background: #fff; border: 1px solid #eee8df; border-radius: 19px; margin-top: 11px; }
 .recipe-open { flex:1; min-width:0; display:flex; align-items:center; gap:12px; background:transparent; padding:0; text-align:left; }
-.recipe-select,.recipe-remove { width:44px; min-width:44px; height:44px; padding:0; border-radius:13px; background:#fae8db; color:#b4512f; display:flex; align-items:center; justify-content:center; font-size:25px; }.recipe-select.selected { background:#edf1e3; color:#758557; }.recipe-remove { background:#f4efe8; color:#a18a72; font-size:23px; }
+.recipe-select,.recipe-remove { width:44px; min-width:44px; height:44px; padding:0; border-radius:13px; background:#fae8db; color:#b4512f; display:flex; align-items:center; justify-content:center; font-size:25px; }.recipe-select.selected { background:#edf1e3; color:#758557; }.recipe-select.selected:active { background:#e0e8d2; }.recipe-row.picked { background:#fbfdf6; border-color:#e3e9d2; }.recipe-remove { background:#f4efe8; color:#a18a72; font-size:23px; }
 .dish-art { width: 69px; height: 69px; flex-shrink: 0; border-radius: 14px; }
 .recipe-row-copy { flex: 1; min-width: 0; }
 .recipe-row-title { font-size: 18px; font-weight: 650; line-height: 1.5; }

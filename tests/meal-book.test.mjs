@@ -56,19 +56,49 @@ test('辣味只认显式标注，青椒不判辣，忌口食材仍是硬条件',
  assert.equal(isRecipeAllowed({...pepper,spiceLevel:1},normalizePreferences({maxSpice:1,preferSoft:false})),true)
  assert.equal(isRecipeAllowed(pepper,normalizePreferences({maxSpice:1,excludedIngredientKeys:['pork']})),false)
 })
-test('删掉一道菜会补回同类，人数对应的道数不减少',()=>{
+test('这道不做就是去掉，不偷偷补一道；差几道如实说，加回来缺口就消掉',()=>{
  const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner')
  const before=p.mealRecipes('dinner')
  const target=before.find(r=>mealRole(r)==='vegetable')
  assert.ok(target)
  assert.equal(p.removeRecipe(target.id),true)
  const after=p.mealRecipes('dinner')
- assert.equal(after.length,before.length)
+ assert.equal(after.length,before.length-1,'删一道就少一道，不能被同类顶上来')
  assert.ok(!after.some(r=>r.id===target.id))
- assert.equal(after.filter(r=>mealRole(r)==='vegetable').length,1)
+ assert.equal(after.filter(r=>mealRole(r)==='vegetable').length,0)
+ assert.deepEqual(p.state.dinner.missingRoles,['vegetable'])
+ assert.ok(p.state.notice.includes('少1道'),'要告诉用户比人数少了一道')
+ // 重新加回来，缺口随之消失，不会一直挂着“少一道”
+ assert.equal(p.addRecipe(target.id),true)
+ assert.equal(p.mealRecipes('dinner').length,before.length)
  assert.deepEqual(p.state.dinner.missingRoles,[])
 })
+test('换一道才替换同类，和这道不做是两条路',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner')
+ const before=p.mealRecipes('dinner'),target=before.find(r=>mealRole(r)==='main')||before[0]
+ assert.equal(p.changeDish(target.id),true)
+ const after=p.mealRecipes('dinner')
+ assert.equal(after.length,before.length,'换一道数量不变')
+ assert.ok(!after.some(r=>r.id===target.id))
+ assert.equal(after.filter(r=>mealRole(r)===mealRole(target)).length,before.filter(r=>mealRole(r)===mealRole(target)).length)
+})
 
+test('菜谱页选的能当场取消，反复加取消不留重复',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch')
+ const start=p.mealRecipes('lunch').length
+ let pick=null
+ for(const r of catalog)if(!p.state.lunch.generatedIds.includes(r.id)&&p.addRecipe(r.id)){pick=r;break}
+ assert.ok(pick)
+ assert.equal(p.mealRecipes('lunch').length,start+1)
+ assert.ok(p.state.lunch.manualIds.includes(pick.id))
+ assert.equal(p.addRecipe(pick.id),false,'同一道不能加两遍')
+ p.removeRecipe(pick.id)
+ assert.equal(p.mealRecipes('lunch').length,start,'取消后回到原来的道数')
+ assert.ok(!p.state.lunch.manualIds.includes(pick.id))
+ assert.ok(!p.state.lunch.generatedIds.includes(pick.id))
+ assert.equal(p.removeRecipe(pick.id),true,'再删一次不报错')
+ assert.equal(p.mealRecipes('lunch').length,start)
+})
 test('手动加到远超人数需要时，切人数不擅自删，可一键按人数重搭',()=>{
  const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner')
  const startManual=p.state.dinner.manualIds.length,startAuto=p.state.dinner.generatedIds.length

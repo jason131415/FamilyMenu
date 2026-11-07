@@ -41,6 +41,17 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
   return {...plan,household:normalizeHousehold(household),round,confirmed:false}
  }
  function clearChecks(meal){state.checked[meal]=[];state.checked.day=[]}
+// 缺口按“结构要几道 vs 实际有几道”反推，删了又加回来就不会一直挂着“少一道”。
+// 返回还差几道菜（不是几个类别），提示里直接说数。
+function structureGap(meal){
+ const p=state[meal],structure=menuStructure(householdTotal(p.household)),roles=['main','vegetable','soup']
+ const have={main:0,vegetable:0,soup:0}
+ for(const id of selected(meal)){const role=mealRole(catalog.find(r=>r.id===id));if(role in have)have[role]+=1}
+ const short=roles.reduce((sum,role)=>sum+Math.max(0,(structure[role]||0)-have[role]),0)
+ const missing=roles.filter(role=>have[role]<(structure[role]||0))
+ p.missingRoles=[...new Set([...missing,...(p.missingRoles||[]).filter(role=>!roles.includes(role))])]
+ return short
+}
  function applyPreferencesInternal(){
   const p=preferences()
   let changed=false,unsafe=false
@@ -100,22 +111,15 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
   restore();const recipe=catalog.find(r=>r.id===id)
   if(!recipe||selected(state.activeMeal).includes(id))return false
   if(!isRecipeAllowed(recipe,preferences())){state.notice=`这道菜含有家里避开的${blockedReasons(recipe,preferences()).join('、')}，没有加入。`;return false}
-  const plan=state[state.activeMeal];plan.manualIds.push(id);plan.confirmed=false;state.notice='';clearChecks(state.activeMeal);save();return true
+  const plan=state[state.activeMeal];plan.manualIds.push(id);plan.confirmed=false;state.notice='';clearChecks(state.activeMeal);structureGap(state.activeMeal);save();return true
  }
  function removeRecipe(id){
   restore();const meal=state.activeMeal,p=state[meal],removed=catalog.find(r=>r.id===id)
   p.generatedIds=p.generatedIds.filter(v=>v!==id);p.manualIds=p.manualIds.filter(v=>v!==id);p.confirmed=false;state.notice='';clearChecks(meal)
-  if(removed){
-   // 人数决定道数：删掉一道就补一道同类，补不上才如实提示。
-   const remaining=selected(meal),role=mealRole(removed),structure=menuStructure(householdTotal(p.household))
-   const needed=structure[role]||0,have=remaining.filter(v=>mealRole(catalog.find(r=>r.id===v))===role).length
-   if(have<needed){
-    const result=build(meal,p.household,p.round+1,remaining,[...remaining,id],p.shownIds)
-    const replacement=result.generatedIds.find(v=>!remaining.includes(v)&&mealRole(catalog.find(r=>r.id===v))===role)
-    if(replacement){p.generatedIds.push(replacement);p.shownIds=normalizeMenuIds([...p.shownIds,replacement],ids);p.missingRoles=(p.missingRoles||[]).filter(v=>v!==role)}
-    else{p.missingRoles=[...new Set([...(p.missingRoles||[]),role])];state.notice='符合当前口味和忌口的替换菜不够，先保留现有的。'}
-   }
-  }
+  // “这道不做”就是不做：不偷偷换一道顶上来，否则用户以为没删掉。
+  // 差几道如实写在提示里，补不补由用户点“加一道菜”或“换一套”决定。
+  const short=structureGap(meal)
+  if(removed)state.notice=short?`已把${removed.name}从这餐去掉，比${householdTotal(p.household)}人一桌少${short}道，要补的话点“加一道菜”。`:`已把${removed.name}从这餐去掉。`
   p.round++;save();return true
  }
  function changeDish(id){
