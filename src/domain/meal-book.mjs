@@ -41,15 +41,19 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
   return {...plan,household:normalizeHousehold(household),round,confirmed:false}
  }
  function clearChecks(meal){state.checked[meal]=[];state.checked.day=[]}
-// 缺口按“结构要几道 vs 实际有几道”反推，删了又加回来就不会一直挂着“少一道”。
+// 缺口按“结构要几道 vs 实际有几道”反推：删了又加回来、或者换了口味重搭，都不会挂着旧结论。
 // 返回还差几道菜（不是几个类别），提示里直接说数。
+const ROLE_KEYS=['main','vegetable','soup']
+function planRoles(plan){
+ const structure=menuStructure(householdTotal(plan.household)),have={main:0,vegetable:0,soup:0}
+ for(const id of normalizeMenuIds([...plan.generatedIds,...plan.manualIds],ids)){const role=mealRole(catalog.find(r=>r.id===id));if(role in have)have[role]+=1}
+ const missing=ROLE_KEYS.filter(role=>have[role]<(structure[role]||0))
+ const short=ROLE_KEYS.reduce((sum,role)=>sum+Math.max(0,(structure[role]||0)-have[role]),0)
+ return {missing,short}
+}
 function structureGap(meal){
- const p=state[meal],structure=menuStructure(householdTotal(p.household)),roles=['main','vegetable','soup']
- const have={main:0,vegetable:0,soup:0}
- for(const id of selected(meal)){const role=mealRole(catalog.find(r=>r.id===id));if(role in have)have[role]+=1}
- const short=roles.reduce((sum,role)=>sum+Math.max(0,(structure[role]||0)-have[role]),0)
- const missing=roles.filter(role=>have[role]<(structure[role]||0))
- p.missingRoles=[...new Set([...missing,...(p.missingRoles||[]).filter(role=>!roles.includes(role))])]
+ const plan=state[meal],{missing,short}=planRoles(plan)
+ plan.missingRoles=[...new Set([...missing,...(plan.missingRoles||[]).filter(role=>!ROLE_KEYS.includes(role))])]
  return short
 }
  function applyPreferencesInternal(){
@@ -65,9 +69,11 @@ function structureGap(meal){
   state.preferenceSignature=preferenceSignature(p)
   state.notice=unsafe?'已避开新设置的忌口，并更新相关菜单，请重新确认。':changed?'口味已记住，新的搭配会照顾家里的喜欢。':'口味已记住，已定好的菜单保留。'
  }
+ // 读盘后的缺口一律重算：旧版本可能把“少一道”写死进存档，菜单其实已经补齐。
+ const syncRoles=()=>{for(const meal of meals)state[meal].missingRoles=planRoles(state[meal]).missing}
  function restore(){
   const today=dayKey(now()),signature=preferenceSignature(preferences())
-  if(state.date===today){if(state.preferenceSignature!==signature){applyPreferencesInternal();save()}return}
+  if(state.date===today){if(state.preferenceSignature!==signature){applyPreferencesInternal();save()}syncRoles();return}
   const saved=load(`familymenu:plans:v3:${today}`)||load(`familymenu:plans:v2:${today}`)
   const active=meals.includes(saved?.activeMeal)?saved.activeMeal:defaultMeal(now().getHours())
   Object.assign(state,{schemaVersion:3,date:today,activeMeal:active,shoppingScope:active,lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},notice:'',preferenceSignature:signature})
@@ -78,6 +84,7 @@ function structureGap(meal){
   for(const meal of unsafe){const plan=state[meal];state[meal]=build(meal,plan.household,plan.round+1,selected(meal),plan.manualIds);clearChecks(meal)}
   if(saved?.preferenceSignature&&saved.preferenceSignature!==signature)applyPreferencesInternal()
   if(unsafe.length)state.notice='已按家里口味和忌口更新不合适的菜。'
+  syncRoles()
   save()
  }
  function selectMeal(meal){restore();if(!meals.includes(meal))return;state.activeMeal=meal;state.shoppingScope=meal;state.notice='';save()}

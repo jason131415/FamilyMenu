@@ -42,7 +42,7 @@ npm run dev:mp-weixin
 - [CloudBase 配置说明](cloudbase/README.md)：占位配置与待执行步骤。
 - [仓库目标](docs/repository.md)：GitHub 私有仓库已按用户授权创建并推送；未公开发布。
 
-`npm run verify` 核验类型、50项测试、常用目录、来源记录、文档及微信/H5构建。`npm run report:pool` 按月份和忌口场景统计各菜类还能推荐多少道，用于决定内容扩充优先级，不参与门禁。`npm run prepare:batch` 只在本地导出当前校核目录，不上传云端。`data/batch-01`及`npm run check:archive`保留旧方案历史，不再作为当前用户使用前置门禁。
+`npm run verify` 核验类型、51项测试、常用目录、来源记录、文档及微信/H5构建。`npm run report:pool` 按月份和忌口场景统计各菜类还能推荐多少道，用于决定内容扩充优先级，不参与门禁。`npm run prepare:batch` 只在本地导出当前校核目录，不上传云端。`data/batch-01`及`npm run check:archive`保留旧方案历史，不再作为当前用户使用前置门禁。
 
 ## 项目许可
 

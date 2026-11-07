@@ -83,6 +83,19 @@ test('换一道才替换同类，和这道不做是两条路',()=>{
  assert.equal(after.filter(r=>mealRole(r)===mealRole(target)).length,before.filter(r=>mealRole(r)===mealRole(target)).length)
 })
 
+test('旧存档里残留的“少一道”按实际菜单重算，不会一直提示菜不够',()=>{
+ const f=fixture(),seed=f.open();seed.restore()
+ const saved=JSON.parse(JSON.stringify({activeMeal:'dinner',shoppingScope:'dinner',lunch:seed.state.lunch,dinner:seed.state.dinner}))
+ saved.dinner.missingRoles=['vegetable','soup'] // 旧版本写死的残留
+ f.storage.set('familymenu:plans:v3:2026-11-06',saved)
+ const p=f.open();p.restore()
+ assert.equal(p.mealRecipes('dinner').filter(r=>mealRole(r)==='vegetable').length,1)
+ assert.deepEqual(p.state.dinner.missingRoles,[],'菜单齐了就该没有缺口')
+ // 真的缺一道时才保留
+ p.selectMeal('dinner')
+ p.removeRecipe(p.mealRecipes('dinner').find(r=>mealRole(r)==='soup').id)
+ assert.deepEqual(p.state.dinner.missingRoles,['soup'])
+})
 test('菜谱页选的能当场取消，反复加取消不留重复',()=>{
  const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch')
  const start=p.mealRecipes('lunch').length

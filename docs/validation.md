@@ -164,3 +164,11 @@
 - 顺带把编辑态的左按钮由「换一套」换成「加一道菜」（直接跳菜谱页），原来的 `.adjust-footer` 整块删除，少一层底部堆叠。要换整桌点「收起调整」回到非编辑态即可。
 - 实测（H5，430×900）：编辑态菜单卡底部 766、操作条 780–840，间隙 14px 无重叠；非编辑态操作条 746–818、提示文字 529–579，间隔 167px；两种状态 `scrollHeight` 分别为 1050 / 900，末道菜的两个按钮完整可点。零 console 报错。
 - 测试与构建：50 项测试、`npm run verify` 全绿。
+
+## 菜单已齐仍提示「菜暂时不够」（2026-11-07 20:45）
+
+- 用户发来截图：2 人晚餐一荤一素一汤摆在眼前，卡片下方却写着“符合当前口味和忌口的菜暂时不够，先安排这些”。复现：`complete` 取自 `missingRoles`，而 `missingRoles` 是存档里的旧结论——旧版本删除时补不上同类会写死一个缺口，之后手动加菜把菜单补齐，这个标记从不清除。
+- 改法：`meal-book.mjs` 抽出 `planRoles(plan)`，按“结构要几道 vs 实际选中几道”从菜单本身反推缺口；`structureGap` 用它，`restore()` 在读档（含同日再次 onShow）后调用 `syncRoles()` 把两餐的 `missingRoles` 重算一遍。旧存档里的残留自动消失，不需要迁移脚本。
+- 测试 +1（合计 51）：写入一份菜单齐全但 `missingRoles:['vegetable','soup']` 的存档，重开后缺口为空；真删掉汤后缺口才变成 `['soup']`。
+- H5 实测：把 localStorage 里的 `familymenu:plans:v3:2026-11-07` 手动改成 `dinner.missingRoles=['vegetable','soup']` 后刷新，页面显示“两菜一汤”、无灰色提示；改动前同样数据会出现该提示。
+- 顺带排查截图里的 `e15_c3` / `e14_e0`：源码、`dist/build/h5`、`dist/build/mp-weixin` 全量搜索均无此串；清空 `dist` 重新构建后，今日页 wxml 为 `{{E}}`（按钮文案）与 `{{J}}`（提示），与 index.js 里 `E: toDisplayString(...)` 一一对应。判断为微信开发者工具「编译热重载」（project.private.config.json 里 `compileHotReLoad: true`）在多次重建之间缓存错位，模板与数据映射不同步导致插值渲染成编译器内部变量名，非源码问题。处理：删除 dist 全量重建，建议在工具里清缓存后重新编译。
