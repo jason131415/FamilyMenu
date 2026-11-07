@@ -16,7 +16,9 @@
     "check:catalog": "node scripts/catalog.mjs",
     "check:archive": "node scripts/batch01.mjs",
     "check:mp-package": "node scripts/check-mp-package.mjs",
-    "report:pool": "node scripts/pool-report.mjs"
+    "report:pool": "node scripts/pool-report.mjs",
+    "devtools:reload": "node scripts/devtools-reload.mjs",
+    "devtools:refresh": "node scripts/devtools-reload.mjs --no-build"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5030420261029002",

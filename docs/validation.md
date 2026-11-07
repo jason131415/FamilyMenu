@@ -180,3 +180,12 @@
 - 连带布局调整：常驻操作让每道菜多 56px，固定底栏会重新压住最后一道菜（430×900 实测重叠 19px）。底部操作条改为跟随内容（去掉 `position:fixed`、`.main-actions.inline` 和微信端的 bottom 覆盖），页面 `padding-bottom` 由 160 降到 14。
 - 实测（H5，430×900）：2 人三菜——菜单卡底部 766、操作条 782–842、tabbar 起点 900，间隙 16px 无遮挡，`scrollHeight` 906（几乎一屏放下）；8 人六菜——操作条 1195–1255，页面 `scrollHeight` 1319 正常滚动，末道菜与按钮均可完整触达。零 console 报错。
 - 取舍：菜单变长（每道菜多一行按钮），换来“看到就能改”的一步操作；换整桌仍是底部「换一套」，不受影响。
+
+## 开发者工具编译缓存错位与复位脚本（2026-11-07 21:30）
+
+- 现象：首页出现菜卡空白（只有「换一道/这道不做」）、主按钮显示 `false`、文案跑到按钮外面。源码与 `dist` 均无异常：wxml 绑 `{{A}}`，JS 里 `A` 就是按钮文案；`recipe-preview` 的 `u-p` 属性对象正常生成。
+- 判定：模板与数据来自不同版本的编译结果（键名整体错位一位），WXML 里的 `wx:if="{{recipe.c}}"` 因此为假、菜卡消失，而 `{{A}}` 取到了布尔值被渲染成 `false`。成因是 `project.private.config.json` 的 `compileHotReLoad: true`：连续多次重建 `dist` 时它按文件增量打补丁，拼出了半新半旧的产物。
+- 处理：把 `compileHotReLoad` 改为 `false`（该文件不进仓库）；新增 `scripts/devtools-reload.mjs` 与两个 npm 脚本——`devtools:reload` 重建包后清编译缓存并关工程重开，`devtools:refresh` 只做重载。实跑输出：重建 ok → 检查状态 ok → 清缓存 ok → 关工程 ok → 重开 ok。
+- 脚本踩坑：`cmd.exe` 无法正确传递含中文的 cli 路径（被按控制台代码页转码成乱码），改为在工具安装目录下用相对名 `cli.bat` 调用、工程路径作为独立参数传入；输出加 `--lang en` 便于匹配错误信息。
+- 复核方式：`work/check-wxml.mjs` 扫描全部 9 个页面与组件，确认每个 `{{x}}` 绑定都能在对应 JS 中找到同名数据键，且模板里没有把标识符写成静态文字。当前 0 处问题。
+- 未完成：小程序模拟器的截图我没有拿到（`Add-Type` 被安全策略拦截；`miniprogram-automator` 连接报「target project window is opened with automation enabled」），这一步仍需人眼确认。
