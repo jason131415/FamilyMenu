@@ -37,6 +37,8 @@ review 保存 reviewer、reviewedAt、checks，允许状态 draft/in_review/edit
 
 Household为adults、children、seniors及选填males、females和appetite；年龄组不重复相加，总数1–12；性别数量不计入总数且不决定用量。appetite取0.8/1/1.2，按实际食量选择。
 TodayMenu按本机日期保存唯一recipeId数组；ShoppingChecked按同日保存食材key+unit。人数或菜单改变后清空勾选，避免误认已备数量。当前没有服务端用户身份或家庭共享。
+
+最近一次换单菜或去掉菜的撤销快照只保存在当前运行中，不写入 plans:v3。撤销只恢复对应餐次的菜单和单餐、全天勾选。跨日、变更菜单或忌口、确认被改动的菜单，以及更新对应单餐或全天的勾选时，旧快照失效。
 editorial_reviewed表示AI已做来源对照、编辑和安全检查，review.method必须明确，不要求人工逐道试做。原approved及旧人审/试做记录作为历史协议保留，不冒充当前已实测。
 
 当前本机餐次模型为plans:v3按date保存lunch/dinner，每餐独立generatedIds/manualIds/shownIds/confirmed/round/household/missingRoles；household含年龄分组、性别与饭量。missingRoles不是可信结论，只是上次算完的快照：它由`planRoles(plan)`按“结构要几道 vs 实际选中几道”重算，`restore()`读档后统一覆盖两餐，因此旧存档里的残留缺口会自动消失，不需要迁移。删菜只删不加（不自动补同类），手动加的菜（manualIds）不随人数增减。只改当前餐人数并重搭该餐，另一餐完整保留；全天清单按两餐各自人数、饭量和菜品角色（普通菜/汤/主食）计算后合并。household:v2存两餐默认人数及共用preferences（excludedAllergens/excludedIngredientKeys/maxSpice/preferSoft）；菜单存preferenceSignature，冷启动也复查新禁忌。兼容读取旧v1家庭设置/v2菜单，不删除历史。旧单日选菜键保留，不再作为当前推荐状态。确认采用不等于实际做过，实际做菜历史未实现。

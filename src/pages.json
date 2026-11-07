@@ -31,8 +31,7 @@
     {
       "path": "pages/recipe-detail/index",
       "style": {
-        "navigationBarTitleText": "菜谱详情",
-        "navigationStyle": "custom"
+        "navigationBarTitleText": "菜谱详情"
       }
     }
   ],

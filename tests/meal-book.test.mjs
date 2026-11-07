@@ -83,6 +83,52 @@ test('换一道才替换同类，和这道不做是两条路',()=>{
  assert.equal(after.filter(r=>mealRole(r)===mealRole(target)).length,before.filter(r=>mealRole(r)===mealRole(target)).length)
 })
 
+test('撤销换菜或去掉菜，恢复原菜单、确认和相关勾选，另一餐保持独立',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('dinner');p.toggleChecked('dinner-checked')
+ p.selectMeal('lunch');p.confirm();p.toggleChecked('lunch-checked');p.selectShoppingScope('day');p.toggleChecked('day-checked')
+ const lunch=structuredClone(p.state.lunch),dinner=structuredClone(p.state.dinner)
+ const target=p.mealRecipes('lunch').find(r=>mealRole(r)==='main')
+ for(const edit of [p.changeDish,p.removeRecipe]){
+  assert.equal(edit(target.id),true)
+  assert.equal(p.state.lunch.confirmed,false)
+  assert.deepEqual(p.state.checked,{lunch:[],dinner:['dinner-checked'],day:[]})
+  p.selectMeal('dinner')
+  assert.equal(p.undoDishEdit(),false)
+  p.selectMeal('lunch')
+  assert.equal(p.undoDishEdit(),true)
+  assert.deepEqual(p.state.lunch,lunch)
+  assert.deepEqual(p.state.dinner,dinner)
+  assert.deepEqual(p.state.checked,{lunch:['lunch-checked'],dinner:['dinner-checked'],day:['day-checked']})
+  assert.equal(p.undoDishEdit(),false)
+ }
+ const reopened=f.open();reopened.restore()
+ assert.deepEqual(reopened.state.lunch,lunch)
+ assert.deepEqual(reopened.state.checked,p.state.checked)
+})
+
+test('撤销只保留最近一次单菜改动，重新勾选和更改忌口后不能回滚',()=>{
+ const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch')
+ const [first,second]=p.mealRecipes('lunch')
+ p.removeRecipe(first.id)
+ const priorNotice=p.state.notice
+ const remaining=p.mealRecipes('lunch').map(r=>r.id)
+ p.removeRecipe(second.id)
+ assert.equal(p.undoDishEdit(),true)
+ assert.deepEqual(p.mealRecipes('lunch').map(r=>r.id),remaining)
+ assert.equal(p.state.notice,priorNotice)
+ p.removeRecipe(second.id)
+ const reopened=f.open();reopened.restore()
+ assert.equal(reopened.undoDishEdit(),false)
+ p.toggleChecked('new')
+ assert.equal(p.undoDishEdit(),false)
+ const last=p.mealRecipes('lunch')[0]
+ p.removeRecipe(last.id)
+ assert.equal(p.state.dishUndo.anchorId,null,'最后一道菜去掉后仍可撤销')
+ f.setPrefs({excludedIngredientKeys:[last.ingredients[0].key]})
+ assert.equal(p.undoDishEdit(),false)
+ assert.ok(p.mealRecipes('lunch').every(r=>isRecipeAllowed(r,f.prefs())))
+})
+
 test('旧存档里残留的“少一道”按实际菜单重算，不会一直提示菜不够',()=>{
  const f=fixture(),seed=f.open();seed.restore()
  const saved=JSON.parse(JSON.stringify({activeMeal:'dinner',shoppingScope:'dinner',lunch:seed.state.lunch,dinner:seed.state.dinner}))

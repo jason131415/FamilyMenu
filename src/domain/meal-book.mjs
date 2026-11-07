@@ -4,7 +4,7 @@ import {normalizeMenuIds} from './menu.mjs'
 import {defaultMeal,recommendMenu,mealRole,menuStructure} from './recommendation.mjs'
 const meals=['lunch','dinner']
 const blank=()=>({generatedIds:[],manualIds:[],shownIds:[],confirmed:false,round:0,missingRoles:[],household:{...defaultHousehold}})
-export function createEmptyMealBook(){return {schemaVersion:3,date:'',activeMeal:'dinner',shoppingScope:'dinner',lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},preferenceSignature:'',notice:'',saveError:''}}
+export function createEmptyMealBook(){return {schemaVersion:3,date:'',activeMeal:'dinner',shoppingScope:'dinner',lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},preferenceSignature:'',notice:'',saveError:'',dishUndo:null}}
 export function createMealPlanner({state=createEmptyMealBook(),catalog,read,write,getDefaults=()=>defaultHousehold,getPreferences=()=>({}),now=()=>new Date()}){
  const ids=catalog.map(r=>r.id)
  const dayKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`
@@ -12,7 +12,7 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
  const selected=meal=>normalizeMenuIds([...state[meal].generatedIds,...state[meal].manualIds],ids)
  const mealRecipes=meal=>selected(meal).map(id=>catalog.find(r=>r.id===id))
  function save(){
-  const {notice,saveError,...stored}=state
+  const {notice,saveError,dishUndo,...stored}=state
   try{write(`familymenu:plans:v3:${state.date}`,JSON.parse(JSON.stringify(stored)));state.saveError=''}
   catch{state.saveError='暂时未能保存，当前菜单可使用，刷新后可能丢失。'}
  }
@@ -40,7 +40,29 @@ export function createMealPlanner({state=createEmptyMealBook(),catalog,read,writ
   const {complete,...plan}=result
   return {...plan,household:normalizeHousehold(household),round,confirmed:false}
  }
- function clearChecks(meal){state.checked[meal]=[];state.checked.day=[]}
+ function clearChecks(meal){state.dishUndo=null;state.checked[meal]=[];state.checked.day=[]}
+ function snapshotDishEdit(meal,anchorId,message){
+  const plan=state[meal]
+  return {
+   meal,anchorId,message,previousNotice:state.notice,
+   plan:{...plan,generatedIds:[...plan.generatedIds],manualIds:[...plan.manualIds],shownIds:[...plan.shownIds],missingRoles:[...plan.missingRoles]},
+   mealChecks:[...state.checked[meal]],
+   dayChecks:[...state.checked.day]
+  }
+ }
+ function undoDishEdit(){
+  restore()
+  const edit=state.dishUndo
+  if(!edit||edit.meal!==state.activeMeal)return false
+  state[edit.meal]={...edit.plan,household:state[edit.meal].household}
+  state.checked[edit.meal]=edit.mealChecks
+  state.checked.day=edit.dayChecks
+  state.dishUndo=null
+  state.notice=edit.previousNotice
+  syncRoles()
+  save()
+  return true
+ }
 // 缺口按“结构要几道 vs 实际有几道”反推：删了又加回来、或者换了口味重搭，都不会挂着旧结论。
 // 返回还差几道菜（不是几个类别），提示里直接说数。
 const ROLE_KEYS=['main','vegetable','soup']
@@ -57,6 +79,7 @@ function structureGap(meal){
  return short
 }
  function applyPreferencesInternal(){
+  state.dishUndo=null
   const p=preferences()
   let changed=false,unsafe=false
   for(const meal of meals){
@@ -76,7 +99,7 @@ function structureGap(meal){
   if(state.date===today){if(state.preferenceSignature!==signature){applyPreferencesInternal();save()}syncRoles();return}
   const saved=load(`familymenu:plans:v3:${today}`)||load(`familymenu:plans:v2:${today}`)
   const active=meals.includes(saved?.activeMeal)?saved.activeMeal:defaultMeal(now().getHours())
-  Object.assign(state,{schemaVersion:3,date:today,activeMeal:active,shoppingScope:active,lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},notice:'',preferenceSignature:signature})
+  Object.assign(state,{schemaVersion:3,date:today,activeMeal:active,shoppingScope:active,lunch:blank(),dinner:blank(),checked:{lunch:[],dinner:[],day:[]},notice:'',dishUndo:null,preferenceSignature:signature})
   for(const meal of meals){const fallback=normalizeHousehold(getDefaults(meal));state[meal]=normalizePlan(saved?.[meal],fallback)||build(meal,fallback)}
   for(const s of [...meals,'day'])if(Array.isArray(saved?.checked?.[s]))state.checked[s]=saved.checked[s].filter(k=>typeof k==='string')
   if([...meals,'day'].includes(saved?.shoppingScope))state.shoppingScope=saved.shoppingScope
@@ -122,21 +145,32 @@ function structureGap(meal){
  }
  function removeRecipe(id){
   restore();const meal=state.activeMeal,p=state[meal],removed=catalog.find(r=>r.id===id)
+  const current=selected(meal),position=current.indexOf(id)
+  if(!removed||position<0)return true
+  const anchor=current[position+1]??current[position-1]??null
+  const edit=snapshotDishEdit(meal,anchor,`已去掉${removed.name}`)
   p.generatedIds=p.generatedIds.filter(v=>v!==id);p.manualIds=p.manualIds.filter(v=>v!==id);p.confirmed=false;state.notice='';clearChecks(meal)
   // “这道不做”就是不做：不偷偷换一道顶上来，否则用户以为没删掉。
   // 差几道如实写在提示里，补不补由用户点“加一道菜”或“换一套”决定。
   const short=structureGap(meal)
-  if(removed)state.notice=short?`已把${removed.name}从这餐去掉，比${householdTotal(p.household)}人一桌少${short}道，要补的话点“加一道菜”。`:`已把${removed.name}从这餐去掉。`
+  state.notice=short?`已把${removed.name}从这餐去掉，比${householdTotal(p.household)}人一桌少${short}道，要补的话点“加一道菜”。`:`已把${removed.name}从这餐去掉。`
+  if(short)edit.message+=`，这餐少${short}道`
+  state.dishUndo=edit
   p.round++;save();return true
  }
  function changeDish(id){
   restore();const meal=state.activeMeal,p=state[meal],old=catalog.find(r=>r.id===id);if(!old)return false
-  const current=selected(meal),result=build(meal,p.household,p.round+1,current,current.filter(v=>v!==id),p.shownIds)
+  const current=selected(meal)
+  if(!current.includes(id))return false
+  const result=build(meal,p.household,p.round+1,current,current.filter(v=>v!==id),p.shownIds)
   const replacement=result.generatedIds.find(v=>mealRole(catalog.find(r=>r.id===v))===mealRole(old)&&!current.includes(v))
   if(!replacement){state.notice='暂时没有合适的替换，可以看看其他做法。';return false}
-  p.generatedIds=p.generatedIds.map(v=>v===id?replacement:v);p.manualIds=p.manualIds.map(v=>v===id?replacement:v);p.shownIds=normalizeMenuIds([...p.shownIds,replacement],ids);p.round++;p.confirmed=false;state.notice='';clearChecks(meal);save();return true
+  const edit=snapshotDishEdit(meal,replacement,`已换成${catalog.find(r=>r.id===replacement).name}`)
+  p.generatedIds=p.generatedIds.map(v=>v===id?replacement:v);p.manualIds=p.manualIds.map(v=>v===id?replacement:v);p.shownIds=normalizeMenuIds([...p.shownIds,replacement],ids);p.round++;p.confirmed=false;state.notice='';clearChecks(meal)
+  state.dishUndo=edit
+  save();return true
  }
- function confirm(){restore();if(selected(state.activeMeal).length){state[state.activeMeal].confirmed=true;state.shoppingScope=state.activeMeal;state.notice='';save()}}
- function toggleChecked(k){restore();const current=state.checked[state.shoppingScope];state.checked[state.shoppingScope]=current.includes(k)?current.filter(v=>v!==k):[...current,k];save()}
- return {state,restore,mealRecipes,selectMeal,selectShoppingScope,updateHousehold,expectedCount,resetPlan,regenerate,addRecipe,removeRecipe,changeDish,confirm,toggleChecked,applyPreferences(){restore()}}
+ function confirm(){restore();if(selected(state.activeMeal).length){if(state.dishUndo?.meal===state.activeMeal)state.dishUndo=null;state[state.activeMeal].confirmed=true;state.shoppingScope=state.activeMeal;state.notice='';save()}}
+ function toggleChecked(k){restore();if(state.shoppingScope==='day'||state.shoppingScope===state.dishUndo?.meal)state.dishUndo=null;const current=state.checked[state.shoppingScope];state.checked[state.shoppingScope]=current.includes(k)?current.filter(v=>v!==k):[...current,k];save()}
+ return {state,restore,mealRecipes,selectMeal,selectShoppingScope,updateHousehold,expectedCount,resetPlan,regenerate,addRecipe,removeRecipe,changeDish,undoDishEdit,confirm,toggleChecked,applyPreferences(){restore()}}
 }
