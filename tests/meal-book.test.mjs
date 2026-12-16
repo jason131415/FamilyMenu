@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs'
 import {createMealPlanner} from '../src/domain/meal-book.mjs'
 import {mealRole} from '../src/domain/recommendation.mjs'
 import {defaultHousehold} from '../src/domain/household.mjs'
-import {normalizePreferences,isRecipeAllowed,blockedReasons} from '../src/domain/preferences.mjs'
+import {normalizePreferences,isRecipeAllowed,blockedReasons,preferenceSignature} from '../src/domain/preferences.mjs'
 import {shoppingForContexts} from '../src/domain/menu.mjs'
 const catalog=JSON.parse(readFileSync(new URL('../data/catalog/recipes.json',import.meta.url),'utf8'))
 function fixture(){
@@ -38,6 +38,34 @@ test('过敏原同时核对原料和汇总，手动加菜不能绕过；已确�
  f.setPrefs({excludedAllergens:['鸡蛋']});p.applyPreferences();assert.equal(p.state.lunch.confirmed,false);assert.equal(p.addRecipe('fm-003'),false);assert.deepEqual(p.state.checked.lunch,[])
  for(const meal of ['lunch','dinner'])assert.ok(p.mealRecipes(meal).every(r=>isRecipeAllowed(r,f.prefs())))
  const egg={...catalog.find(r=>r.id==='fm-003'),allergens:[]};assert.ok(blockedReasons(egg,f.prefs()).includes('鸡蛋'))
+})
+test('旧鸡肉和鱼忌口自动涵盖新食材，重开时替换旧菜单中的忌口菜',()=>{
+ const f=fixture()
+ const chickenKeys=['chicken_breast','chicken_leg','chicken_wing']
+ const fishKeys=['bass','fish_fillet']
+ const legacy={...f.prefs(),excludedIngredientKeys:[...fishKeys,...chickenKeys].sort()}
+ f.setPrefs(legacy)
+ const fish=catalog.find(r=>r.name==='红烧鱼')
+ const chicken=catalog.find(r=>r.name==='姜葱捞鸡')
+ const seed=f.open();seed.restore()
+ const saved=f.storage.get('familymenu:plans:v3:2026-11-06')
+ Object.assign(saved.lunch,{generatedIds:[fish.id],manualIds:[chicken.id],confirmed:true})
+ saved.checked.lunch=['fish:g']
+ saved.preferenceSignature=JSON.stringify(legacy)
+ f.storage.set('familymenu:plans:v3:2026-11-06',saved)
+ const reopened=f.open();reopened.restore()
+ assert.ok(['fish','chicken','chicken_feet'].every(k=>f.prefs().excludedIngredientKeys.includes(k)))
+ assert.deepEqual(blockedReasons(fish,legacy),['鲜鱼'])
+ assert.deepEqual(blockedReasons(chicken,legacy),['带骨鸡块'])
+ assert.equal(reopened.state.preferenceSignature,preferenceSignature(f.prefs()))
+ assert.equal(reopened.state.lunch.confirmed,false)
+ assert.deepEqual(reopened.state.checked.lunch,[])
+ assert.equal(reopened.addRecipe(fish.id),false)
+ assert.equal(reopened.addRecipe(chicken.id),false)
+ for(const meal of ['lunch','dinner']){
+  assert.ok(reopened.mealRecipes(meal).length)
+  assert.ok(reopened.mealRecipes(meal).every(r=>isRecipeAllowed(r,legacy)))
+ }
 })
 test('只改软硬偏好不打乱已定好安全菜单，未定菜单更新；冷启动也应用新偏好',()=>{
  const f=fixture(),p=f.open();p.restore();p.selectMeal('lunch');p.confirm();const lunch=structuredClone(p.state.lunch),round=p.state.dinner.round

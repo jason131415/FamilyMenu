@@ -5,9 +5,13 @@ import { recipes } from '../../data/catalog'
 import RecipeDetails from '../../components/RecipeDetails.vue'
 import { useTodayMenu } from '../../services/menu'
 const id=ref('')
+const initialSection=ref<'ingredients'|'steps'>('ingredients')
 const recipe=computed(()=>recipes.find(r=>r.id===id.value))
 const { total,summary,allowed,blocked,isAdded, addRecipe, saveError, mealLabel, seasonOf, seasonText }=useTodayMenu()
-onLoad(query=>{id.value=typeof query?.id==='string'?query.id:''})
+onLoad(query=>{
+ id.value=typeof query?.id==='string'?query.id:''
+ if(query?.section==='steps')initialSection.value='steps'
+})
 function back() { if(getCurrentPages().length>1) uni.navigateBack();else uni.switchTab({url:'/pages/recipes/index'}) }
 function today() { uni.switchTab({url:'/pages/today/index',success:()=>uni.pageScrollTo({scrollTop:0,duration:0})}) }
 function add() { if(recipe.value) addRecipe(recipe.value.id) }
@@ -16,7 +20,7 @@ function add() { if(recipe.value) addRecipe(recipe.value.id) }
  <template v-if="recipe"><text class="title recipe-title">{{ recipe.name }}</text><view class="recipe-meta">约 {{ recipe.minutes }} 分钟 · {{ recipe.difficulty || '家常做法' }}</view><view class="serving-banner"><text>{{ total }} 人用餐</text><text>{{ summary }}</text></view>
  <view v-if="seasonText(recipe)" class="season-note" :class="{off:seasonOf(recipe).kind==='off'}">{{ seasonText(recipe) }}</view>
  <button class="primary detail-add" :class="{added:isAdded(recipe.id)}" :disabled="isAdded(recipe.id)||!allowed(recipe)" @click="add">{{ !allowed(recipe) ? '已避开这道菜' : isAdded(recipe.id) ? '✓ 已在'+mealLabel+'菜单里' : '+ 加入今天'+mealLabel }}</button><view v-if="saveError" class="demo-note">{{ saveError }}</view>
- <view v-if="!allowed(recipe)" class="demo-note">含已设置避开的{{ blocked(recipe).join("、") }}，不会加入本餐。</view><RecipeDetails :recipe="recipe" />
+ <view v-if="!allowed(recipe)" class="demo-note">含已设置避开的{{ blocked(recipe).join("、") }}，不会加入本餐。</view><RecipeDetails :recipe="recipe" :initial-section="initialSection" />
  <view class="detail-bottom"><button class="secondary" @click="today">回到{{ mealLabel }}菜单 →</button></view></template>
  <view v-else class="empty-panel"><view class="empty-title">暂时找不到这道菜</view><view class="empty-description">回菜谱里看看其他家常菜吧。</view><button class="primary" @click="back">返回菜谱</button></view>
 </view></template>

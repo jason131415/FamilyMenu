@@ -2,9 +2,9 @@
 import {ref} from 'vue'
 import type { Recipe } from '../domain/recipe'
 import {useTodayMenu} from '../services/menu'
-defineProps<{recipe:Recipe}>()
+const props=defineProps<{recipe:Recipe;initialSection:'ingredients'|'steps'}>()
 const {total,quantityFor,stepFor}=useTodayMenu()
-const section=ref<'ingredients'|'steps'>('ingredients')
+const section=ref(props.initialSection)
 const cookingCue=/(约?\s*\d+(?:\.\d+)?(?:\s*[—–～~至到-]\s*\d+(?:\.\d+)?)?\s*(?:秒钟|分钟|小时|秒)|中小火|中大火|小火|中火|大火|微火|关火|熄火)/
 function stepParts(text:string){
  return text.split(cookingCue).map((part,index)=>({part,highlight:index%2===1}))

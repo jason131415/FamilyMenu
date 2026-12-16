@@ -1,4 +1,5 @@
 const meatKeys=new Set(['pork','pork_belly','pork_ribs','pork_mince','beef','beef_braise','chicken_wing','chicken_leg','chicken_breast','duck','bass','fish_fillet','shrimp','whole_shrimp'])
+const meatCategories=new Set(['猪牛羊肉类','鸡鸭类','鱼虾海鲜类'])
 const boneHeavy=new Set(['fm-011','fm-014','fm-019','fm-020','fm-022','fm-024'])
 export const boneHeavyIds=boneHeavy
 const easyToEat=new Set(['fm-008','fm-009','fm-013','fm-016','fm-017','fm-018','fm-021','fm-025','fm-032','fm-038','fm-040','fm-042','fm-047'])
@@ -6,7 +7,7 @@ const pantry=new Set(['oil','salt','sugar','water','ginger','garlic','scallion',
 export function mealRole(recipe) {
  if(recipe.category==='汤羹类') return 'soup'
  if(recipe.category==='主食类') return 'staple'
- return recipe.ingredients.some(i=>meatKeys.has(i.key)) ? 'main' : 'vegetable'
+ return meatCategories.has(recipe.category)||recipe.ingredients.some(i=>meatKeys.has(i.key)) ? 'main' : 'vegetable'
 }
 function hash(text) { let n=2166136261;for(const char of text){n^=char.charCodeAt(0);n=Math.imul(n,16777619)}return n>>>0 }
 export function menuStructure(people=2) {

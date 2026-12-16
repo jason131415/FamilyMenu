@@ -23,7 +23,7 @@ function show(){refresh();const d=new Date();todayLabel.value=`今天 · ${d.get
 onShow(show)
 function settings(){uni.switchTab({url:'/pages/family/index'})}
 function browse(){uni.switchTab({url:'/pages/recipes/index'})}
-function open(id:string){uni.navigateTo({url:'/pages/recipe-detail/index?id='+encodeURIComponent(id)})}
+function open(id:string){uni.navigateTo({url:'/pages/recipe-detail/index?section=steps&id='+encodeURIComponent(id)})}
 function choose(){
  confirm()
  selectShoppingScope(activeMeal.value)
@@ -63,7 +63,7 @@ function role(recipe:Recipe){return roleLabels[mealRole(recipe)]}
  <view v-else class="no-plan">这餐还没有菜。可以点「换一套」重新搭配，或点「加一道菜」。</view>
  </view>
  <view id="menu-actions" class="main-actions"><button class="change-button" @click="changeAll">换一套</button><button class="primary accept-button" :disabled="!selectedRecipes.length" @click="choose">{{confirmed?'看买菜清单':'就做这些'}}</button></view>
- <view v-if="notice&&!dishUndo" class="small-message">{{ notice }}</view><view v-else-if="!complete&&selectedRecipes.length&&!dishUndo" class="small-message">符合当前口味和忌口的菜暂时不够，先安排这些；也可到“我家”查看设置。</view><view v-if="saveError" class="small-message">{{ saveError }}</view>
+ <view v-if="notice&&!dishUndo" class="small-message">{{ notice }}</view><view v-else-if="!complete&&selectedRecipes.length&&!dishUndo" class="small-message">这餐的搭配还缺菜，可以先做这些，也可以点「换一套」。</view><view v-if="saveError" class="small-message">{{ saveError }}</view>
 </view></template>
 <style scoped>
 .recommendation-page { padding-bottom:14px; }
@@ -80,11 +80,17 @@ function role(recipe:Recipe){return roleLabels[mealRole(recipe)]}
 .sheet-heading { display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid #eee6da; font-size:17px; font-weight:650; }
 .sheet-adjust { display:flex; align-items:center; min-height:44px; padding:6px 0 6px 8px; color:#7a4c2b; font-size:15px; }
 .confirmed-mark { font-size:14px; color:#526436; }
+.menu-dish {
+ --menu-dish-icon:60px;
+ --menu-dish-gap:12px;
+ --menu-dish-inset:calc(var(--menu-dish-icon) + var(--menu-dish-gap));
+}
 .menu-dish + .menu-dish { border-top:1px solid #eee7dd; }
-.dish-adjust { display:flex; justify-content:flex-end; gap:12px; padding-bottom:9px; }
-.dish-adjust button { min-height:44px; padding:8px 14px; background:#f6efe4; color:#754927; border-radius:12px; font-size:16px; }
+.dish-adjust { display:flex; flex-wrap:wrap; gap:8px; margin-left:var(--menu-dish-inset); padding-bottom:10px; }
+.dish-adjust button { min-height:44px; display:flex; align-items:center; justify-content:center; padding:8px 10px; background:#f6efe4; color:#754927; border-radius:12px; font-size:16px; white-space:nowrap; }
 .dish-adjust .dish-skip { background:#fff; border:1px solid #ded2c1; color:#63564a; }
 .dish-feedback { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; padding:0 6px 0 10px; border-radius:12px; background:#fff1e1; color:#684322; font-size:16px; }
+.menu-dish .dish-feedback { margin-left:var(--menu-dish-inset); }
 .dish-feedback text { flex:1; padding:6px 0; }
 .dish-feedback button { display:flex; align-items:center; justify-content:center; min-height:44px; min-width:56px; color:#9d3c20; font-weight:700; }
 .empty-feedback { margin:12px 0; }

@@ -11,8 +11,14 @@ const categoryArt: Record<string,string> = { '猪牛羊肉类':'meat','鸡鸭类
 <template>
   <view class="recipe-row" :class="{compact,picked:selected}"><button class="recipe-open" :aria-label="'查看' + recipe.name + '做法'" @click="$emit('open')">
     <image class="dish-art" :src="'/static/ui/dish-' + (art[recipe.id] || categoryArt[recipe.category] || 'rice') + '.png'" mode="aspectFit" />
-    <view class="recipe-row-copy"><view class="recipe-row-title">{{ recipe.name }}</view><view class="recipe-row-meta"><template v-if="mealRole">{{ mealRole }} <text class="meta-dot">·</text> 约 {{ recipe.minutes }} 分钟</template><template v-else>{{ recipe.minutes }} 分钟 <text class="meta-dot">·</text> 按 {{ total }} 人准备</template><text v-if="seasonTag(recipe)==='off'" class="season-tag off">反季</text><text v-else-if="seasonTag(recipe)==='in'&&!compact" class="season-tag">当季</text><text v-if="recipe.minutes>45" class="slow-tag">慢炖 · 手动加</text></view></view>
-    <text class="row-arrow">›</text>
+    <view class="recipe-row-copy">
+      <view class="recipe-title-line">
+        <view class="recipe-row-title">{{ recipe.name }}</view>
+        <text v-if="compact" class="row-detail">看做法 ›</text>
+      </view>
+      <view class="recipe-row-meta"><template v-if="mealRole">{{ mealRole }} <text class="meta-dot">·</text> <text class="recipe-time">约 {{ recipe.minutes }} 分钟</text></template><template v-else>{{ recipe.minutes }} 分钟 <text class="meta-dot">·</text> 按 {{ total }} 人准备</template><text v-if="seasonTag(recipe)==='off'" class="season-tag off">反季</text><text v-else-if="seasonTag(recipe)==='in'&&!compact" class="season-tag">当季</text><text v-if="recipe.minutes>45" class="slow-tag">慢炖 · 手动加</text></view>
+    </view>
+    <text v-if="!compact" class="row-arrow">›</text>
   </button><button v-if="showAdd" class="recipe-select" :class="{selected}" :aria-label="selected ? '把' + recipe.name + '从今日菜单去掉' : '将' + recipe.name + '加入今日菜单'" @click="selected ? $emit('remove') : $emit('add')">{{ selected ? '✓' : '+' }}</button><button v-if="showRemove" class="recipe-remove" :aria-label="'从今日菜单移除'+recipe.name" @click="$emit('remove')">×</button></view>
 </template>
 <style scoped>
@@ -28,5 +34,12 @@ const categoryArt: Record<string,string> = { '猪牛羊肉类':'meat','鸡鸭类
 .season-tag { margin-left: 8px; padding: 2px 7px; border-radius: 6px; background: #eaf0e2; color: #63764a; font-size: 12px; }
 .season-tag.off { background: #f1ece6; color: #8d8171; }
 .row-arrow { font-size: 25px; color: #b6a38e; padding-right: 6px; font-weight: 400; }
-.recipe-row.compact { margin:0; border:0; border-radius:0; padding:10px 0; background:transparent; }.compact .dish-art { width:60px; height:60px; }.compact .recipe-row-title { font-size:20px; }.compact .recipe-row-meta { font-size:14px; }.compact .recipe-open { min-height:60px; }
+.recipe-row.compact { margin:0; border:0; border-radius:0; padding:10px 0 5px; background:transparent; }
+.compact .dish-art { width:var(--menu-dish-icon, 60px); height:var(--menu-dish-icon, 60px); }
+.compact .recipe-title-line { display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+.compact .recipe-row-title { min-width:0; font-size:20px; overflow-wrap:anywhere; }
+.compact .recipe-row-meta { font-size:14px; }
+.compact .recipe-open { min-height:var(--menu-dish-icon, 60px); gap:var(--menu-dish-gap, 12px); }
+.recipe-time { white-space:nowrap; }
+.row-detail { flex-shrink:0; color:#754927; font-size:15px; font-weight:650; white-space:nowrap; }
 </style>
