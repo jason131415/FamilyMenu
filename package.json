@@ -41,5 +41,6 @@
     "@types/wechat-miniprogram": "^3.4.8"
   },
   "private": true,
-  "description": "妈妈今天做啥菜 · 微信小程序基础工程"
+  "license": "MIT",
+  "description": "妈妈今天做啥菜 (FamilyMenu) — 面向长辈与家庭的适老化智能餐单微信小程序（uni-app + Vue 3 + TypeScript）"
 }

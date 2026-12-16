@@ -10,6 +10,6 @@
 
 Use case: photorealistic-natural. Asset type: hero photograph for a Chinese family meal planning app. A beautiful appetizing humble Chinese home cooked dinner photographed at a gentle 35 degree overhead angle, ceramic ivory shallow plate of vibrant tomato scrambled eggs in foreground, small off-white plate of glossy garlic lettuce beside it, small ceramic bowl of clear nori egg drop soup slightly behind. Warm off-white linen and light natural oak table. Comfortable real domestic food styling, soft side daylight, restrained terracotta and olive accents, detailed food texture, natural non-greasy shine, subtle depth of field. Three dishes only, no meat, no sesame, no peppers, no extra garnishes that imply added recipe ingredients. Wide 3:2 framing, food centered with comfortable breathing room; hero will crop to wide. High quality editorial food photography, no people, no hands, no text, no logos, no watermarks. This is a generated illustrative photograph, not documentation of an actual cook.
 
-生产方式为内建imagegen，不是CLI或另行调用付费Provider。使用来源、素材说明与提示词保留于本文件，新增部分发行许可仍按项目LICENSE-STATUS处理。
+生产方式为内建imagegen，不是CLI或另行调用付费Provider。使用来源、素材说明与提示词保留于本文件，原创素材遵循仓库根目录 [MIT License](../LICENSE)。
 
 当前推荐优先首页已移除独立菜品展示区，只显示当餐一份方案与分类插图；family-table-v2.jpg保留在docs/assets作为备用素材，不随小程序打包，不冒充当前推荐的实拍图。

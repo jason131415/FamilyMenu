@@ -1,15 +1,15 @@
 # 开源复用及许可证注意事项
 
-核验日期 2026-11-06。此文是来源核验与工程发布清单，不构成所有素材已获授权的结论。新工程尚未公开，也未选择新增代码的对外许可证。
+核验日期 2026-11-06（2026-12-16 开源前复核）。本项目原创代码、文档与结构化菜谱目录现基于根目录 [MIT License](../LICENSE) 开源；第三方模板、依赖与参考来源均保留各自原有许可，见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
 
 ## 可复用范围
 
-| 来源 | 本轮使用 | 核验与后续动作 |
+| 来源 | 本轮使用 | 核验与说明 |
 | --- | --- | --- |
-| dcloudio/uni-preset-vue vite-ts | CLI 配置、入口与 shim 模式，裁剪到微信/H5依赖 | 模板下载 commit f747e3b11c51b3bff6c05e2b54f9a3173a590044；仓库默认分支 API 标识 Apache-2.0，模板分支未随附 LICENSE；保留来源与许可证副本，公开前复核该历史提交适用许可和 NOTICE |
-| Vue / Vite / TypeScript / @dcloudio 等 | npm依赖 | 锁定实际安装版本，生成依赖许可清单；依赖内部混合许可，不能用模板许可一概覆盖。公开/商用前审核全部 transitive 项、缺失项、NOTICE及编译器/运行时条件 |
-| Anduin2017/HowToCook | 已作86篇实际来源/技法对照，固定commit 308cc8b7dab1da84b20e7fafdf836a715437f582；未复制成套文字或图片 | GitHub license API 标识 Unlicense；LICENSE blob fdddb29aa445bf3d6a5d843d6dd77e10a9f99657。正式抓取需保存具体内容 commit、文件路径、修改说明与许可快照 |
-| FamilyMenu 编写样例 | 原始样例/候选历史保留；当前100道editorial_reviewed目录含逐条来源记录 | 不是从 HowToCook 复制；未试做、未进行权利人许可确认；不可标为已审核或默认开源数据集 |
+| dcloudio/uni-preset-vue vite-ts | CLI 配置、入口与 shim 模式，裁剪到微信/H5依赖 | 模板下载 commit `f747e3b11c51b3bff6c05e2b54f9a3173a590044`；仓库默认分支声明 Apache-2.0，许可证全文副本保留在 `licenses/uni-preset-vue-Apache-2.0.txt` |
+| Vue / Vite / TypeScript / @dcloudio 等 | npm 依赖 | 锁定实际安装版本，依赖许可清单见 `docs/dependency-licenses.json`（主要为 MIT / Apache-2.0 / ISC / BSD，无 GPL/AGPL 强传染协议） |
+| Anduin2017/HowToCook | 已作 86 篇来源/技法对照，固定 commit `308cc8b7dab1da84b20e7fafdf836a715437f582`；未打包成套原文或图片 | 仓库采用 Unlicense；逐条参考 URL 与文件哈希记录在 `data/catalog/source-review.json` |
+| FamilyMenu 原创代码与 100 道结构化菜谱 | 面向家常做饭场景的推荐、分餐、采购引擎与 100 道 `editorial_reviewed` 结构化菜谱 | 基于 MIT License 开源；菜谱经来源对照与 AI 编辑校核，未逐道人工试做，实际烹饪与过敏原请以实物配料表为准 |
 
 ## 内容和图片
 

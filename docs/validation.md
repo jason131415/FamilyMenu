@@ -62,7 +62,7 @@
 
 ## 微信AppID接入准备
 
-2026-11-06：用户提供AppID wx371ed15ecdd59aba，仅写入mp-weixin.appid，未将其误填为DCloud appid。npm run verify通过26项测试、目录/文档检查与微信/H5构建；生成的project.config.json已由touristappid变为真实AppID。
+2026-11-06：接入真实个人 AppID（公开开源前已脱敏，仓库默认配置为 `touristappid`），仅写入 `mp-weixin.appid`，未将其误填为 DCloud appid。`npm run verify` 通过 26 项测试、目录/文档检查与微信/H5 构建；生成的 `project.config.json` 正常切换为对应 AppID。
 
 开发工具实际打开了源码根目录，出现“在项目根目录未找到app.json”；保留用户生成的project.config.json既有字段，补充miniprogramRoot=dist/build/mp-weixin/及项目名称后，模拟器已成功运行。
 
